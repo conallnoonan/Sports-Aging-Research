@@ -1,0 +1,28 @@
+# Unmatched players after all 9 passes (10)
+# These require manual bio lookup.
+
+A.J. Jiménez
+B. J. Upton
+B.J. Upton
+ByungHo Park
+Calvin Mitchell
+Frankie De La Cruz
+J.C. Gutiérrez
+J.C. Mejía
+Jose Campos
+Pete Hernandez
+
+
+For relatives: build search function to add new item
+
+Add index variable to json for id1
+
+Build second object to map relatives: string search for unique player ID's, if match with player
+
+for each relative check if relative id is in frealtives.csv if so save in form of ties, so write variable tie_id with id 2
+
+For second object keep just name, id1, biodata, career summary, and tie_id
+
+For city level uses ACS CensusCanada
+
+For census data: use most recent data? or use for loop to run through every available year and match to season key for each player (if available).
