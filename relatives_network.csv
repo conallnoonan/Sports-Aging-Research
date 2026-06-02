@@ -1,0 +1,1625 @@
+name,id1,birth_date,birth_city,birth_state,birth_country,bats,throws,height_in,weight_lbs,hall_of_fame,seasons_played,career_ops,career_g,career_ab,career_h,career_hr,career_rbi,career_bb,tie_lahman_id,tie_name,relation
+A. J. Jimenez,jimea001,1990-05-01,San Juan,,P.R.,R,R,72,195,,1,0.166,7,12,1,0,0,0,jimej003,Juan Jimenez,Brother
+Aaron Boone,boona001,1973-03-09,La Mesa,CA,USA,R,R,74,190,,12,0.865,1152,3871,1017,126,555,303,boonb001,Bob Boone,Son
+Aaron Boone,boona001,1973-03-09,La Mesa,CA,USA,R,R,74,190,,12,0.865,1152,3871,1017,126,555,303,boonb002,Bret Boone,Brother
+Aaron Boone,boona001,1973-03-09,La Mesa,CA,USA,R,R,74,190,,12,0.865,1152,3871,1017,126,555,303,boonr101,,Grandson
+Aaron Holbert,holba001,1973-01-09,Torrance,CA,USA,R,R,72,160,,2,0.564,23,30,6,0,2,3,holbr001,Ray Holbert,Brother
+Aaron Looper,loopa001,1976-09-07,Ada,OK,USA,R,R,74,180,,1,,6,0,0,0,0,0,loopb001,Braden Looper,Cousin
+Aaron Nola,nolaa002,1993-06-04,Baton Rouge,LA,USA,R,R,74,200,,11,0.267,286,271,24,0,12,21,nolaa001,Austin Nola,Brother
+Aaron Rowand,rowaa001,1977-08-29,Portland,OR,USA,R,R,72,210,,11,0.766,1358,4374,1193,136,536,261,shiej002,Jason Shiell,Cousin
+Adam LaRoche,laroa001,1979-11-06,Orange County,CA,USA,L,L,74,205,,12,0.964,1605,5593,1452,255,882,649,laroa002,Andy LaRoche,Brother
+Adam LaRoche,laroa001,1979-11-06,Orange County,CA,USA,L,L,74,205,,12,0.964,1605,5593,1452,255,882,649,larod101,Dave LaRoche,Son
+Adam Russell,russa101,1983-04-14,North Olmsted,OH,USA,R,R,80,280,,4,0.0,85,1,0,0,0,0,russl101,,Brother
+Adrian Garrett,garra101,1943-01-03,Brooksville,FL,USA,L,R,75,185,,7,0.81,159,273,51,11,37,31,garrw101,Wayne Garrett,Brother
+Adrian Houser,housa001,1993-02-02,Tahlequah,OK,USA,R,R,75,222,,9,0.29,173,64,4,2,2,4,davib101,Bill Davis,Cousin
+Al Jones,jonea901,1959-02-10,Charleston,MS,USA,R,R,76,210,,3,,27,0,0,0,0,0,jonet901,Timothy Jones,Brother
+Al Leiter,leita001,1965-10-23,Toms River,NJ,USA,L,L,74,200,,19,0.244,419,530,45,0,16,35,leitm001,Mark Leiter,Brother
+Al Leiter,leita001,1965-10-23,Toms River,NJ,USA,L,L,74,200,,19,0.244,419,530,45,0,16,35,leitj001,Jack Leiter,Father
+Al Leiter,leita001,1965-10-23,Toms River,NJ,USA,L,L,74,200,,19,0.244,419,530,45,0,16,35,leitm002,Mark Leiter Jr.,Uncle
+Al Martin,marta002,1967-11-24,West Covina,CA,USA,L,L,74,220,,11,0.864,1232,4242,1172,132,485,390,marta008,Anastacio Martinez,Father
+Al Montreuil,monta103,1943-08-23,New Orleans,LA,USA,R,R,65,158,,1,0.258,5,11,1,0,0,1,montr101,Rich Monteleone,Son
+Al Osuna,osuna002,1965-08-10,Inglewood,CA,USA,R,L,75,200,,6,0.0,218,3,0,0,1,0,osuna003,Antonio Osuna,Uncle
+Al Osuna,osuna002,1965-08-10,Inglewood,CA,USA,R,L,75,200,,6,0.0,218,3,0,0,1,0,osunr001,Roberto Osuna,Uncle
+Alan Ashby,ashba002,1951-07-08,Long Beach,CA,USA,B,R,74,185,,17,0.681,1370,4123,1010,90,513,461,ashba003,Andy Ashby,Uncle
+Alan Benes,benea002,1972-01-21,Evansville,IN,USA,R,R,77,215,,8,0.378,115,139,22,0,8,3,benea001,Andy Benes,Brother
+Alan Fowlkes,fowla101,1958-08-08,Brawley,CA,USA,R,R,74,190,,2,0.263,23,26,3,0,0,1,fowlj101,,Brother
+Alan Mills,milla101,1966-10-18,Lakeland,FL,USA,R,R,73,190,,12,0.167,474,5,0,0,1,1,millw101,Wade Miller,Son
+Albert Suarez,suara001,1989-10-08,San Felix,Bolívar,Venezuela,R,R,75,235,,4,0.435,77,23,4,0,2,0,suarr002,Robert Suarez,Brother
+Albert Williams,willa004,1954-05-06,Pearl Lagoon,Zelaya,Nicaragua,R,R,76,190,,5,,120,0,0,0,0,0,mitcr001,Russ Mitchell,Cousin
+Alex Cabrera,cabra001,1971-12-24,Caripito,Monagas,Venezuela,R,R,74,217,,1,0.799,31,80,21,5,14,4,cabrr001,Ramon Cabrera,Father
+Alex Colome,coloa001,1988-12-31,Santo Domingo,Distrito Nacional,D.R.,R,R,73,225,,11,0.0,450,2,0,0,0,0,coloj001,Jesus Colome,Nephew
+Alex Cora,coraa001,1975-10-18,Caguas,,P.R.,L,R,72,200,,14,0.723,1273,3408,828,35,286,248,coraj001,Joey Cora,Brother
+Alex Diaz,diaza004,1968-10-05,Brooklyn,NY,USA,B,R,71,175,,8,0.594,366,816,195,8,75,33,diaze006,Edgar Diaz,Brother
+Alex Faedo,faeda001,1995-11-12,Tampa,FL,USA,R,R,77,225,,3,,64,0,0,0,0,0,faedl001,Lenny Faedo,Cousin
+Alex Gonzalez,gonza003,1973-04-08,Miami,FL,USA,R,R,72,180,,13,0.761,1396,4977,1209,137,536,392,gonze003,Enrique Gonzalez,Brother
+Alex Trevino,treva001,1957-08-26,Monterrey,Nuevo León,México,R,R,70,165,,13,0.743,939,2430,604,23,244,205,trevb101,Bobby Trevino,Brother
+Alex White,whita102,1988-08-29,Greenville,NC,USA,R,R,75,220,,2,0.484,38,41,6,2,5,0,whitf102,Fred Whitfield,Brother
+Alfonso Soriano,soria001,1976-01-07,San Pedro de Macoris,San Pedro de Macorís,D.R.,R,R,73,195,,16,0.88,1975,7750,2095,412,1159,496,sorig001,George Soriano,Cousin
+Alfredo Figaro,figaa001,1984-07-07,Samana,Samaná,D.R.,R,R,72,190,,4,0.4,52,15,3,0,2,0,rodnf001,Fernando Rodney,Cousin
+Allen Ripley,ripla101,1952-10-18,Norwood,MA,USA,R,R,75,190,,5,0.304,101,108,15,0,5,1,riplw101,,Son
+Amalio Carreno,carra101,1964-04-11,Chacachacare,Nueva Esparta,Venezuela,R,R,72,170,,1,0.0,3,1,0,0,0,0,coloc001,Cris Colon,Great Uncle
+Amalio Carreno,carra101,1964-04-11,Chacachacare,Nueva Esparta,Venezuela,R,R,72,170,,1,0.0,3,1,0,0,0,0,carrc105,Chuck Carr,Uncle
+Amaury Garcia,garca004,1975-05-20,Santo Domingo,Distrito Nacional,D.R.,R,R,70,160,,1,0.916,10,24,6,2,2,3,garca005,Anderson Garcia,Brother
+Anastacio Martinez,marta008,1978-11-03,Villa Mella,Distrito Nacional,D.R.,R,R,74,180,,1,,11,0,0,0,0,0,marta002,Al Martin,Son
+Anderson Garcia,garca005,1981-03-23,Santo Domingo,Distrito Nacional,D.R.,R,R,74,180,,1,,1,0,0,0,0,0,garca004,Amaury Garcia,Brother
+Andrew Romine,romia001,1985-12-24,Winter Haven,FL,USA,B,R,73,190,,11,0.588,613,1262,294,11,86,86,romia002,Austin Romine,Brother
+Andrew Romine,romia001,1985-12-24,Winter Haven,FL,USA,B,R,73,190,,11,0.588,613,1262,294,11,86,86,romik001,Kevin Romine,Son
+Andujar Cedeno,cedea001,1969-08-21,La Romana,La Romana,D.R.,R,R,73,170,,7,0.83,616,2051,485,47,223,143,ceded001,Domingo Cedeno,Brother
+Andy Ashby,ashba003,1967-07-11,Kansas City,MO,USA,R,R,73,180,,14,0.392,313,521,70,1,26,16,ashba002,Alan Ashby,Nephew
+Andy Beene,beena001,1956-10-13,Freeport,TX,USA,R,R,75,205,,2,,6,0,0,0,0,0,beenf101,Fred Beene,Nephew
+Andy Benes,benea001,1967-08-20,Evansville,IN,USA,R,R,78,235,,14,0.39,405,741,106,8,50,34,benea002,Alan Benes,Brother
+Andy LaRoche,laroa002,1983-09-13,Fort Scott,KS,USA,R,R,72,205,,6,0.752,404,1184,267,22,113,121,laroa001,Adam LaRoche,Brother
+Andy LaRoche,laroa002,1983-09-13,Fort Scott,KS,USA,R,R,72,205,,6,0.752,404,1184,267,22,113,121,larod101,Dave LaRoche,Son
+Andy Mota,motaa001,1966-03-04,Santo Domingo,Distrito Nacional,D.R.,R,R,70,180,,1,0.442,27,90,17,1,6,1,motaj001,Jose Mota,Brother
+Andy Mota,motaa001,1966-03-04,Santo Domingo,Distrito Nacional,D.R.,R,R,70,180,,1,0.442,27,90,17,1,6,1,baezj101,Jose Baez,Cousin
+Andy Mota,motaa001,1966-03-04,Santo Domingo,Distrito Nacional,D.R.,R,R,70,180,,1,0.442,27,90,17,1,6,1,motam101,Manny Mota,Son
+Andy Sheets,sheea001,1971-11-19,Baton Rouge,LA,USA,R,R,74,180,,7,0.592,356,960,207,19,113,76,sheeb001,Ben Sheets,Cousin
+Angel Berroa,berra001,1978-01-27,Santo Domingo,Distrito Nacional,D.R.,R,R,72,195,,9,0.684,746,2575,665,46,254,117,silvl101,Luis Silverio,Son-in-Law
+Angel Escobar,escoa003,1965-05-12,La Sabana,Vargas,Venezuela,B,R,72,160,,1,0.666,3,3,1,0,0,0,acunl001,Luisangel Acuña,Cousin
+Angel Escobar,escoa003,1965-05-12,La Sabana,Vargas,Venezuela,B,R,72,160,,1,0.666,3,3,1,0,0,0,acunr001,Ronald Acuña Jr.,Cousin
+Angel Escobar,escoa003,1965-05-12,La Sabana,Vargas,Venezuela,B,R,72,160,,1,0.666,3,3,1,0,0,0,campv001,Vicente Campos,Cousin
+Angel Escobar,escoa003,1965-05-12,La Sabana,Vargas,Venezuela,B,R,72,160,,1,0.666,3,3,1,0,0,0,escoe002,Eduardo Escobar,Cousin
+Angel Escobar,escoa003,1965-05-12,La Sabana,Vargas,Venezuela,B,R,72,160,,1,0.666,3,3,1,0,0,0,escok001,Kelvim Escobar,Cousin
+Angel Escobar,escoa003,1965-05-12,La Sabana,Vargas,Venezuela,B,R,72,160,,1,0.666,3,3,1,0,0,0,escoj001,Jose Escobar,Nephew
+Angel Mangual,manga101,1947-03-19,Juana Diaz,,P.R.,R,R,70,178,,7,0.625,450,1241,304,22,125,59,mangp101,Pepe Mangual,Brother
+Angel Mangual,manga101,1947-03-19,Juana Diaz,,P.R.,R,R,70,178,,7,0.625,450,1241,304,22,125,59,laboc101,Coco Laboy,Cousin
+Antonio Osuna,osuna003,1973-04-12,Guasave,Sinaloa,México,R,R,71,160,,11,0.293,411,9,1,0,1,1,osunr001,Roberto Osuna,Brother
+Antonio Osuna,osuna003,1973-04-12,Guasave,Sinaloa,México,R,R,71,160,,11,0.293,411,9,1,0,1,1,osuna002,Al Osuna,Nephew
+Art Gardner,garda104,1952-09-21,Madden,MS,USA,L,L,71,175,,3,0.371,86,99,16,0,5,4,gardd101,,Brother
+Atlee Hammaker,hamma001,1958-01-24,Carmel,CA,USA,B,L,75,200,,12,0.33,249,305,36,0,10,10,gomey001,Yan Gomes,Father-in-Law
+Aurelio Rodriguez,rodra001,1947-12-28,Cananea,Sonora,México,R,R,70,180,,16,0.728,1988,6481,1539,123,640,322,dunaj001,Joe Dunand,Uncle
+Austin Barnes,barna001,1989-12-28,Fullerton,CA,USA,R,R,70,187,,11,0.66,612,1516,338,35,162,196,gallm001,Mike Gallego,Nephew
+Austin Meadows,meada001,1995-05-03,Atlanta,GA,USA,L,L,75,225,,6,0.891,417,1507,390,70,238,156,meadp001,Parker Meadows,Brother
+Austin Nola,nolaa001,1989-12-28,Baton Rouge,LA,USA,R,R,72,197,,6,0.804,360,1087,268,24,137,109,nolaa002,Aaron Nola,Brother
+Austin Romine,romia002,1988-11-22,Lake Forest,CA,USA,R,R,73,216,,11,0.701,485,1352,311,31,166,69,romia001,Andrew Romine,Brother
+Austin Romine,romia002,1988-11-22,Lake Forest,CA,USA,R,R,73,216,,11,0.701,485,1352,311,31,166,69,romik001,Kevin Romine,Son
+B. J. Surhoff,surhb001,1964-08-04,Bronx,NY,USA,L,R,73,185,,19,0.796,2313,8258,2326,188,1153,640,morab001,Bill Moran,Uncle
+B. J. Surhoff,surhb001,1964-08-04,Bronx,NY,USA,L,R,73,185,,19,0.796,2313,8258,2326,188,1153,640,morac001,Colin Moran,Uncle
+B. J. Surhoff,surhb001,1964-08-04,Bronx,NY,USA,L,R,73,185,,19,0.796,2313,8258,2326,188,1153,640,surhr001,Rich Surhoff,Brother
+B. J. Upton,uptob001,1984-08-21,Norfolk,VA,USA,R,R,75,185,,12,0.782,1469,5175,1260,164,586,589,uptoj001,Justin Upton,Brother
+Barbaro Garbey,garbb102,1956-12-04,Santiago de Cuba,Santiago de Cuba,Cuba,R,R,70,170,,3,0.679,226,626,167,11,86,36,garbm101,,Brother
+Barry Bonds,bondb101,1964-07-24,Riverside,CA,USA,L,L,73,185,,22,1.051,2986,9847,2935,762,1996,2558,bondb001,Bobby Bonds,Father
+Barry Larkin,larkb001,1964-04-28,Cincinnati,OH,USA,R,R,72,185,HOF,19,0.815,2180,7937,2340,198,960,939,larks001,Stephen Larkin,Brother
+Bart Johnson,johnb102,1950-01-03,Torrance,CA,USA,R,R,77,190,,8,0.495,185,93,20,0,11,3,johnr102,Randy Johnson,Brother
+Beau Sulser,sulsb001,1994-05-05,Escondido,CA,USA,R,R,74,195,,1,,10,0,0,0,0,0,sulsc001,Cole Sulser,Brother
+Ben Gamel,gameb001,1992-05-17,Neptune Beach,FL,USA,L,L,71,180,,9,0.82,723,2046,516,41,204,243,gamem001,Mat Gamel,Brother
+Ben Grieve,grieb001,1976-05-04,Arlington,TX,USA,L,R,76,200,,9,0.877,976,3215,864,118,492,466,griet101,Tom Grieve,Son
+Ben Lively,liveb101,1992-03-05,Pensacola,FL,USA,R,R,76,190,,6,0.546,84,33,6,2,8,0,livej101,,Son
+Ben Sheets,sheeb001,1978-07-18,Baton Rouge,LA,USA,R,R,73,195,,10,0.195,250,449,34,0,12,19,sheea001,Andy Sheets,Cousin
+Bernardo Brito,britb801,1963-12-04,San Cristobal,San Cristóbal,D.R.,R,R,73,190,,3,0.703,40,73,16,5,12,1,britz001,Zack Britton,Brother
+Bernie Williams,willb801,1948-10-08,Alameda,CA,USA,R,R,73,175,,4,0.588,102,172,33,4,15,21,willj107,Jim Williams,Son
+Bert Campaneris,campb101,1942-03-09,Pueblo Nuevo,Matanzas,Cuba,R,R,70,160,,15,0.659,1828,6663,1722,61,508,501,cardj101,Jose Cardenal,Cousin
+Bien Figueroa,figub001,1964-02-07,Santo Domingo,Distrito Nacional,D.R.,R,R,70,170,,1,0.523,12,11,2,0,4,1,figuc001,Cole Figueroa,Father
+Bill Davis,davib101,1942-06-06,Graceville,MN,USA,L,L,79,215,,1,0.481,31,57,10,0,1,8,housa001,Adrian Houser,Cousin
+Bill Fahey,faheb001,1950-06-14,Detroit,MI,USA,L,R,72,200,,11,0.591,383,934,225,7,83,74,faheb101,Brandon Fahey,Son
+Bill Hall,hallb101,1979-12-28,Tupelo,MS,USA,R,R,72,210,,11,0.828,1054,3334,827,125,440,286,hallb102,,Uncle
+Bill Landis,landb001,1942-10-08,Hanford,CA,USA,L,L,74,178,,2,0.15,84,17,0,0,0,3,landj101,,Son
+Bill Laxton,laxtb001,1948-01-05,Camden,NJ,USA,L,L,73,190,,5,0.533,121,5,1,0,0,1,laxtb101,Brett Laxton,Son
+Bill Lyons,lyonb101,1958-04-26,Alton,IL,USA,R,R,73,175,,2,0.492,88,133,26,0,6,10,lyonj101,,Brother
+Bill Mazeroski,mazeb101,1936-09-05,Wheeling,WV,USA,R,R,71,183,HOF,5,0.602,426,1357,324,14,125,105,roe-c001,,Uncle
+Bill Moran,morab001,1950-09-26,Portsmouth,VA,USA,R,R,76,210,,1,,15,0,0,0,0,0,morac001,Colin Moran,Brother
+Bill Moran,morab001,1950-09-26,Portsmouth,VA,USA,R,R,76,210,,1,,15,0,0,0,0,0,surhb001,B. J. Surhoff,Nephew
+Bill Moran,morab001,1950-09-26,Portsmouth,VA,USA,R,R,76,210,,1,,15,0,0,0,0,0,surhr001,Rich Surhoff,Nephew
+Bill Plummer,plumb101,1947-03-21,Oakland,CA,USA,R,R,73,190,,10,0.546,367,892,168,14,82,95,menec001,Conner Menez,Grandfather
+Bill Robinson,robib103,1943-06-26,McKeesport,PA,USA,R,R,74,189,,14,0.782,1350,4011,1057,159,609,235,stras101,Stephen Strasburg,Brother-in-Law
+Bill Spiers,spieb001,1966-06-05,Orangeburg,SC,USA,L,R,74,190,,13,0.711,1252,3408,922,37,388,355,spiec001,Carson Spiers,Uncle
+Bill Wilkinson,wilkb001,1964-08-10,Greybull,WY,USA,R,L,70,160,,3,,88,0,0,0,0,0,bluej101,,Great Grandfather
+Billy Conigliaro,conib101,1947-08-15,Revere,MA,USA,R,R,72,180,,5,0.74,347,1130,289,40,128,86,conit101,Tony Conigliaro,Brother
+Billy Harris,harrb117,1943-11-24,Hamlet,NC,USA,L,R,72,175,,2,0.573,43,101,22,0,3,8,harrn102,,Brother
+Billy Harris,harrb117,1943-11-24,Hamlet,NC,USA,L,R,72,175,,2,0.573,43,101,22,0,3,8,harrv102,Vic Harris,Brother
+Billy Ripken,ripkb001,1964-12-16,Havre de Grace,MD,USA,R,R,73,180,,12,0.612,912,2729,674,20,229,174,ripkc001,Cal Ripken,Brother
+Billy Ripken,ripkb001,1964-12-16,Havre de Grace,MD,USA,R,R,73,180,,12,0.612,912,2729,674,20,229,174,ripkc801,,Son
+Billy Wagner,wagnb001,1971-07-25,Marion,VA,USA,L,L,70,180,HOF,16,0.243,854,20,2,0,1,1,wagnw001,Will Wagner,Father
+Billy Williams,willb101,1938-06-15,Whistler,AL,USA,L,R,73,175,HOF,9,0.855,1342,4939,1428,228,813,595,willm102,Mark Williams,Son
+Blaze Alexander,alexb001,1999-06-11,Cape Coral,FL,USA,R,R,72,160,,2,0.688,135,396,94,10,49,37,alexc001,CJ Alexander,Brother
+Blaze Alexander,alexb001,1999-06-11,Cape Coral,FL,USA,R,R,72,160,,2,0.688,135,396,94,10,49,37,plesd001,Dan Plesac,Nephew
+Blaze Alexander,alexb001,1999-06-11,Cape Coral,FL,USA,R,R,72,160,,2,0.688,135,396,94,10,49,37,plesz001,Zach Plesac,Cousin
+Bo Bichette,bichb001,1998-03-05,Orlando,FL,USA,R,R,72,190,,7,0.806,748,3075,904,111,437,187,bichd001,Dante Bichette,Son
+Bo Jackson,jackb002,1962-11-30,Bessemer,AL,USA,R,R,73,220,,8,0.784,694,2393,598,141,415,200,jackd004,Darrell Jackson,Brother
+Bo McLaughlin,mclab103,1953-10-23,Oakland,CA,USA,R,R,77,210,,6,0.075,156,37,0,0,0,3,mclaf101,,Brother
+Bo Naylor,naylb001,2000-02-21,Mississauga,ON,CAN,L,R,72,205,,4,0.67,318,919,188,38,118,104,naylj001,Josh Naylor,Brother
+Bo Naylor,naylb001,2000-02-21,Mississauga,ON,CAN,L,R,72,205,,4,0.67,318,919,188,38,118,104,clard004,Doug Clarey,Cousin
+Bob Adams,adamb103,1952-01-06,Pittsburgh,PA,USA,R,R,74,200,,1,0.792,15,24,6,2,2,0,adamm102,Mike Adamson,Father
+Bob Adams,adamb103,1952-01-06,Pittsburgh,PA,USA,R,R,74,200,,1,0.792,15,24,6,2,2,0,adamd102,Doug Adams,Brother
+Bob Allison,allib102,1934-07-11,Raytown,MO,USA,R,R,75,205,,3,0.761,273,730,174,31,86,95,allia102,,Brother
+Bob Aspromonte,asprb101,1938-06-19,Brooklyn,NY,USA,R,R,74,170,,4,0.576,372,1076,246,9,110,90,asprk101,,Brother
+Bob Boone,boonb001,1947-11-19,San Diego,CA,USA,R,R,74,195,,19,0.661,2264,7245,1838,105,826,663,boona001,Aaron Boone,Father
+Bob Boone,boonb001,1947-11-19,San Diego,CA,USA,R,R,74,195,,19,0.661,2264,7245,1838,105,826,663,boonb002,Bret Boone,Father
+Bob Boone,boonb001,1947-11-19,San Diego,CA,USA,R,R,74,195,,19,0.661,2264,7245,1838,105,826,663,boonr101,,Son
+Bob Forsch,forsb001,1950-01-13,Sacramento,CA,USA,R,R,76,200,,16,0.573,509,893,190,12,84,27,forsk001,Ken Forsch,Brother
+Bob Gallagher,gallb101,1947-07-07,Newton,MA,USA,L,L,75,185,,4,0.541,213,255,56,2,13,16,colls101,,Grandson
+Bob Johnson,johnb101,1936-03-04,Omaha,NE,USA,R,R,70,175,,3,1.131,175,344,90,3,25,19,banke101,Ernie Banks,Nephew
+Bob Meyer,meyeb001,1939-08-04,Toledo,OH,USA,R,L,74,185,,2,0.286,16,14,2,0,0,0,meyej101,Joey Meyer,Nephew
+Bob Miller,millb110,1939-02-18,St. Louis,MO,USA,R,R,73,180,,7,0.435,322,93,7,0,3,6,millr102,Rick Miller,Brother
+Bob Molinaro,molib001,1950-05-21,Newark,NJ,USA,L,R,72,190,,8,0.781,401,803,212,14,90,65,molij001,Jose Molina,Brother
+Bob Molinaro,molib001,1950-05-21,Newark,NJ,USA,L,R,72,190,,8,0.781,401,803,212,14,90,65,moliy001,Yadier Molina,Brother
+Bob Myrick,myrib101,1952-10-01,Hattiesburg,MS,USA,R,L,73,195,,3,0.25,82,16,2,0,3,0,myerb103,,Great Nephew
+Bob Oliver,olivb101,1943-02-08,Shreveport,LA,USA,R,R,75,205,,7,0.883,844,2912,745,94,419,156,olivd001,Dave Oliver,Father
+Bob Spence,spenb101,1946-02-10,San Diego,CA,USA,L,R,76,215,,3,0.571,72,183,37,4,19,16,spenj101,Jim Spencer,Grandfather
+Bob Stanley,stanb102,1954-11-10,Portland,ME,USA,R,R,76,210,,13,,637,0,0,0,0,0,stanj103,Jason Stanford,Half Brother
+Bob Taylor,taylb106,1944-03-20,Leland,MS,USA,L,R,69,170,,1,0.582,63,84,16,2,10,12,taylh102,Hawk Taylor,Uncle
+Bobby Bonds,bondb001,1946-03-15,Riverside,CA,USA,R,R,73,190,,14,0.885,1849,7043,1886,332,1024,914,bondb101,Barry Bonds,Son
+Bobby Estalella,estab001,1974-08-23,Hialeah,FL,USA,R,R,73,200,,9,0.811,310,904,195,48,147,130,estab101,,Grandson
+Bobby Hill,hillb102,1978-04-03,San Jose,CA,USA,B,R,70,175,,4,0.704,249,523,137,6,58,48,hillh104,Herman Hill,Brother
+Bobby Thompson,thomb101,1953-11-03,Charlotte,NC,USA,B,R,71,175,,1,0.634,64,120,27,2,12,9,thomr101,Roy Thomas,Brother
+Bobby Trevino,trevb101,1945-08-15,Monterrey,Nuevo León,México,R,R,74,185,,1,0.512,17,40,9,0,1,2,treva001,Alex Trevino,Brother
+Bobby Wine,wineb101,1938-09-17,New York,NY,USA,R,R,73,187,,5,0.535,460,1300,274,9,99,98,winer001,Robbie Wine,Father
+Bobby Witt,wittb001,1964-05-11,Arlington,VA,USA,R,R,74,190,,16,0.407,438,64,9,1,5,2,wittb002,Bobby Witt Jr.,Father
+Bobby Witt,wittb001,1964-05-11,Arlington,VA,USA,R,R,74,190,,16,0.407,438,64,9,1,5,2,nealz001,Zach Neal,Father-in-Law
+Bobby Witt,wittb001,1964-05-11,Arlington,VA,USA,R,R,74,190,,16,0.407,438,64,9,1,5,2,russj003,Jeff Russell,Father-in-Law
+Bobby Witt,wittb001,1964-05-11,Arlington,VA,USA,R,R,74,190,,16,0.407,438,64,9,1,5,2,thomc003,Charles Thomas,Father-in-Law
+Bobby Witt Jr.,wittb002,2000-06-14,Colleyville,TX,USA,R,R,73,200,,4,0.844,626,2491,722,105,373,176,nealz001,Zach Neal,Brother-in-Law
+Bobby Witt Jr.,wittb002,2000-06-14,Colleyville,TX,USA,R,R,73,200,,4,0.844,626,2491,722,105,373,176,russj003,Jeff Russell,Brother-in-Law
+Bobby Witt Jr.,wittb002,2000-06-14,Colleyville,TX,USA,R,R,73,200,,4,0.844,626,2491,722,105,373,176,thomc003,Charles Thomas,Brother-in-Law
+Bobby Witt Jr.,wittb002,2000-06-14,Colleyville,TX,USA,R,R,73,200,,4,0.844,626,2491,722,105,373,176,wittb001,Bobby Witt,Son
+Boog Powell,poweb101,1941-08-17,Lakeland,FL,USA,L,R,76,230,,10,0.83,1231,3975,1070,196,716,645,taylc102,Chuck Taylor,Step Brother
+Brad Holman,holmb002,1968-02-09,Kansas City,MO,USA,R,R,77,205,,1,,19,0,0,0,0,0,holmb001,Brian Holman,Brother
+Brad Holman,holmb002,1968-02-09,Kansas City,MO,USA,R,R,77,205,,1,,19,0,0,0,0,0,lemad103,Denny Lemaster,Step Son
+Brad Snyder,snydb003,1982-05-25,Sandusky,OH,USA,L,L,75,220,,3,0.513,30,66,11,2,8,5,younm005,Matt Young,Cousin
+Brad Snyder,snydb003,1982-05-25,Sandusky,OH,USA,L,L,75,220,,3,0.513,30,66,11,2,8,5,snydb001,Brian Snyder,Son
+Braden Looper,loopb001,1974-10-28,Weatherford,OK,USA,R,R,76,210,,12,0.517,679,186,40,0,18,10,loopa001,Aaron Looper,Cousin
+Bradley Zimmer,zimmb001,1992-11-27,La Jolla,CA,USA,L,R,76,185,,6,0.726,372,859,183,21,91,76,zimmk001,Kyle Zimmer,Brother
+Branden Kline,klinb102,1991-09-29,Frederick,MD,USA,R,R,75,210,,2,,37,0,0,0,0,0,klinj101,Joe Klink,Brother
+Brandon Berger,bergb102,1975-02-21,Covington,KY,USA,R,R,71,205,,4,0.646,81,217,46,8,24,15,bergm102,,Brother
+Brandon Crawford,crawb001,1987-01-21,Mountain View,CA,USA,L,R,73,223,,14,0.713,1684,5646,1404,147,748,544,coleg001,Gerrit Cole,Brother-in-Law
+Brandon Dickson,dickb101,1984-11-03,Montgomery,AL,USA,R,R,77,190,,3,1.2,10,5,3,0,0,0,dickg101,,Brother
+Brandon Fahey,faheb101,1981-01-18,Dallas,TX,USA,L,R,74,160,,3,0.586,189,411,92,2,36,28,faheb001,Bill Fahey,Father
+Brandon Laird,lairb001,1987-09-11,Cypress,CA,USA,R,R,73,215,,3,0.626,53,127,25,6,16,8,lairg001,Gerald Laird,Brother
+Brandon Leibrandt,leibb001,1992-12-13,Alpharetta,GA,USA,L,L,76,190,,2,,7,0,0,0,0,0,leibc001,Charlie Leibrandt,Son
+Brandon Phillips,philb101,1981-06-28,Raleigh,NC,USA,R,R,72,211,,17,0.791,1902,7378,2029,211,951,420,wolfb102,Brian Wolfe,Half Brother
+Brent Lillibridge,lillb102,1983-09-18,Everett,WA,USA,R,R,71,185,,6,0.822,358,708,145,19,71,49,lillg101,,Brother
+Brenton Doyle,doylb801,1998-05-14,Warrenton,VA,USA,R,R,74,200,,3,0.677,413,1443,339,48,177,98,doylb101,Brian Doyle,Brother
+Brenton Doyle,doylb801,1998-05-14,Warrenton,VA,USA,R,R,74,200,,3,0.677,413,1443,339,48,177,98,doyld102,Denny Doyle,Brother
+Bret Barberie,barbb102,1967-08-16,Long Beach,CA,USA,B,R,71,185,,6,0.719,479,1434,388,16,133,164,barbl101,,Brother
+Bret Boone,boonb002,1969-04-06,El Cajon,CA,USA,R,R,70,180,,14,0.789,1780,6683,1775,252,1021,552,boona001,Aaron Boone,Brother
+Bret Boone,boonb002,1969-04-06,El Cajon,CA,USA,R,R,70,180,,14,0.789,1780,6683,1775,252,1021,552,allen002,Neil Allen,Father-in-Law
+Bret Boone,boonb002,1969-04-06,El Cajon,CA,USA,R,R,70,180,,14,0.789,1780,6683,1775,252,1021,552,boonb001,Bob Boone,Son
+Bret Boone,boonb002,1969-04-06,El Cajon,CA,USA,R,R,70,180,,14,0.789,1780,6683,1775,252,1021,552,boonr101,,Grandson
+Brett Hinchliffe,hincb101,1974-07-21,Detroit,MI,USA,R,R,77,190,,3,0.0,14,1,0,0,0,0,hinch101,,Brother
+Brett Kennedy,kennb002,1994-08-04,Pomona,NJ,USA,R,R,72,200,,2,0.0,11,8,0,0,0,0,moned101,Don Money,Grandson
+Brett Laxton,laxtb101,1973-10-05,Stratford,NJ,USA,L,R,74,205,,2,,9,0,0,0,0,0,laxtb001,Bill Laxton,Father
+Brett Myers,myerb101,1980-08-17,Jacksonville,FL,USA,R,R,76,240,,12,0.334,383,471,63,0,12,25,myerl101,,Brother
+Brett Pill,pillb001,1984-09-09,San Dimas,CA,USA,R,R,76,225,,3,0.683,111,240,56,9,32,13,pillt001,Tyler Pill,Brother
+Brett Sullivan,sullb102,1994-02-22,Stockton,CA,USA,L,R,73,195,,3,0.541,43,103,21,2,10,6,sullb103,,Father
+Brian Bannister,bannb001,1981-02-28,Scottsdale,AZ,USA,R,R,74,202,,5,0.713,117,29,8,0,4,0,bannf001,Floyd Bannister,Son
+Brian Bark,barkb002,1968-08-26,Baltimore,MD,USA,L,L,69,170,,1,,3,0,0,0,0,0,barkr101,Richie Barker,Grandson
+Brian Doyle,doylb101,1954-01-26,Glasgow,KY,USA,L,R,70,160,,4,0.392,110,199,32,1,13,10,doylb801,Brenton Doyle,Brother
+Brian Doyle,doylb101,1954-01-26,Glasgow,KY,USA,L,R,70,160,,4,0.392,110,199,32,1,13,10,doyld102,Denny Doyle,Brother
+Brian Falkenborg,falkb101,1978-01-18,Newport Beach,CA,USA,R,R,79,235,,6,0.166,64,5,0,0,0,1,falkc102,,Brother
+Brian Giles,gileb002,1960-04-27,Manhattan,KS,USA,R,R,73,165,,6,0.607,287,709,162,10,50,70,gilem001,Marcus Giles,Brother
+Brian Holman,holmb001,1965-01-25,Denver,CO,USA,R,R,76,185,,4,0.24,111,37,4,0,1,1,holmb002,Brad Holman,Brother
+Brian Holman,holmb001,1965-01-25,Denver,CO,USA,R,R,76,185,,4,0.24,111,37,4,0,1,1,lemad103,Denny Lemaster,Step Son
+Brian McRae,mcrab001,1967-08-27,Bradenton,FL,USA,B,R,72,175,,10,0.93,1354,5114,1336,103,532,488,mcrah001,Hal McRae,Son
+Brian Schmack,schmb102,1973-12-07,Chicago,IL,USA,R,R,74,190,,1,,11,0,0,0,0,0,schmw102,,Brother
+Brian Snyder,snydb001,1958-02-20,Flemington,NJ,USA,L,L,75,185,,2,,17,0,0,0,0,0,younm005,Matt Young,Cousin
+Brian Snyder,snydb001,1958-02-20,Flemington,NJ,USA,L,L,75,185,,2,,17,0,0,0,0,0,snydb003,Brad Snyder,Father
+Brian Turang,turab001,1967-06-14,Long Beach,CA,USA,R,R,70,170,,2,0.612,78,252,56,1,15,24,turab002,Brice Turang,Father
+Brian Wolfe,wolfb102,1980-11-29,Fullerton,CA,USA,R,R,74,230,,3,,72,0,0,0,0,0,philb101,Brandon Phillips,Half Brother
+Brice Matthews,mattb101,2002-03-16,Houston,TX,USA,R,R,71,190,,1,0.674,13,42,7,4,9,2,mattw101,,Son
+Brice Turang,turab002,1999-11-21,Corona,CA,USA,L,R,72,176,,3,0.693,448,1547,398,31,172,154,turab001,Brian Turang,Son
+Brock Stassi,stasb001,1989-08-07,Sacramento,CA,USA,L,L,73,190,,1,0.573,51,78,13,2,7,12,stasm001,Max Stassi,Brother
+Bronson Sardinha,sardb001,1983-04-06,Honolulu,HI,USA,L,R,73,220,,1,0.75,10,9,3,0,2,2,sardd001,Dane Sardinha,Brother
+Brooks Kieschnick,kiesb001,1972-06-06,Robstown,TX,USA,L,R,76,225,,6,0.76,260,306,76,16,46,30,kiesr001,Roger Kieschnick,Uncle
+Brooks Robinson,robib102,1937-05-18,Little Rock,AR,USA,R,R,73,180,HOF,10,0.685,1332,4808,1211,112,608,426,robid102,Dave Robinson,Brother
+Bruce Benedict,beneb001,1955-08-18,Birmingham,AL,USA,R,R,73,175,,12,0.619,982,2878,696,18,260,328,beneg801,,Father
+Bruce Berenyi,bereb001,1954-08-21,Bryan,OH,USA,R,R,75,205,,7,0.502,142,234,46,0,13,2,garvn102,,Nephew
+Bruce Bochte,bochb002,1950-11-12,Pasadena,CA,USA,L,L,75,195,,12,0.824,1538,5233,1478,100,658,653,bochb003,Bruce Bochy,Father
+Bruce Bochy,bochb003,1955-04-16,Landes de Bussac,Nouvelle-Aquitaine,France,R,R,75,205,,9,0.685,358,802,192,26,93,67,bochb002,Bruce Bochte,Son
+Bruce Brubaker,brubb101,1941-12-29,Harrisburg,PA,USA,R,R,73,198,,1,,1,0,0,0,0,0,rasmd001,Dennis Rasmussen,Grandfather
+Bruce Fields,fielb001,1960-10-06,Cleveland,OH,USA,L,R,72,185,,3,0.681,58,113,31,1,11,5,field001,Daniel Fields,Father
+Bruce Howard,howab101,1943-03-23,Salisbury,MD,USA,B,R,74,180,,1,1.232,23,23,2,1,2,1,howad001,Doug Howard,Father
+Bruce Look,lookb101,1943-06-09,Lansing,MI,USA,L,R,71,183,,1,0.633,59,118,29,0,9,20,lookd101,,Brother
+Bruce Ruffin,ruffb001,1963-10-04,Lubbock,TX,USA,B,L,74,205,,12,0.243,469,295,24,0,7,23,ruffc001,Chance Ruffin,Father
+Bruce Tanner,tannb001,1961-12-09,New Castle,PA,USA,L,R,75,220,,1,,10,0,0,0,0,0,tannc101,,Son
+Bruce Taylor,taylb108,1953-04-16,Holden,MA,USA,R,R,72,178,,3,,30,0,0,0,0,0,taylc104,Carl Taylor,Brother
+Bruce Taylor,taylb108,1953-04-16,Holden,MA,USA,R,R,72,178,,3,,30,0,0,0,0,0,taylj104,Josh Taylor,Brother
+Bruce Taylor,taylb108,1953-04-16,Holden,MA,USA,R,R,72,178,,3,,30,0,0,0,0,0,taylj105,,Brother
+Bryan Harvey,harvb001,1963-06-02,Soddy-Daisy,TN,USA,R,R,75,205,,9,,322,0,0,0,0,0,harvh001,Hunter Harvey,Father
+Bryan Little,littb001,1959-10-08,Houston,TX,USA,B,R,70,160,,5,0.675,327,922,226,3,77,120,littg801,Greg Litton,Brother
+Bubba Crosby,crosb002,1976-08-11,Houston,TX,USA,L,L,71,180,,4,0.555,205,250,54,4,20,10,crose101,Ed Crosby,Son
+Buck Martinez,martb104,1948-11-07,Redding,CA,USA,R,R,70,190,,17,0.626,1049,2743,618,58,321,230,martj001,J. C. Martin,Father
+Buddy Bell,bellb001,1951-08-27,Pittsburgh,PA,USA,R,R,73,180,,18,0.806,2405,8995,2514,201,1106,836,belld002,Derek Bell,Father
+Buddy Bell,bellb001,1951-08-27,Pittsburgh,PA,USA,R,R,73,180,,18,0.806,2405,8995,2514,201,1106,836,bellm003,Mike Bell,Father
+Buddy Bell,bellb001,1951-08-27,Pittsburgh,PA,USA,R,R,73,180,,18,0.806,2405,8995,2514,201,1106,836,bellg103,George Bell,Son
+Buddy Booker,bookb101,1942-05-28,Lynchburg,VA,USA,L,R,70,170,,1,0.167,5,5,0,0,0,1,bookg001,Greg Booker,Related To
+Buddy Hunter,huntb103,1947-08-09,Omaha,NE,USA,R,R,70,170,,3,0.89,22,17,5,0,2,5,huntg101,,Brother
+Buddy Kennedy,kennb104,1998-10-05,Millville,NJ,USA,R,R,73,190,,4,0.78,67,157,28,2,20,18,kennt001,Terry Kennedy,Father
+C. J. Cron,cronc002,1990-01-05,Fullerton,CA,USA,R,R,76,235,,10,0.83,1049,3670,953,187,604,268,cronk001,Kevin Cron,Brother
+C. J. Cron,cronc002,1990-01-05,Fullerton,CA,USA,R,R,76,235,,10,0.83,1049,3670,953,187,604,268,cronc001,Chris Cron,Son
+C. J. Cron,cronc002,1990-01-05,Fullerton,CA,USA,R,R,76,235,,10,0.83,1049,3670,953,187,604,268,moelc001,Chad Moeller,Cousin
+CJ Alexander,alexc001,1996-07-17,Merrillville,IN,USA,L,R,76,215,,2,0.319,10,25,4,0,0,0,alexb001,Blaze Alexander,Brother
+CJ Alexander,alexc001,1996-07-17,Merrillville,IN,USA,L,R,76,215,,2,0.319,10,25,4,0,0,0,plesd001,Dan Plesac,Nephew
+CJ Alexander,alexc001,1996-07-17,Merrillville,IN,USA,L,R,76,215,,2,0.319,10,25,4,0,0,0,plesz001,Zach Plesac,Cousin
+Cal Quantrill,quanc001,1995-02-10,Port Hope,ON,CAN,L,R,75,195,,7,0.254,187,27,3,0,1,1,quanp001,Paul Quantrill,Son
+Cal Ripken,ripkc001,1960-08-24,Havre de Grace,MD,USA,R,R,76,200,HOF,21,0.788,3001,11551,3184,431,1695,1129,ripkb001,Billy Ripken,Brother
+Cal Ripken,ripkc001,1960-08-24,Havre de Grace,MD,USA,R,R,76,200,HOF,21,0.788,3001,11551,3184,431,1695,1129,ripkc801,,Son
+Caleb Joseph,josec001,1986-06-18,Nashville,TN,USA,R,R,75,205,,7,0.621,425,1263,281,32,127,73,josec002,Corban Joseph,Brother
+Cam Bedrosian,bedrc001,1991-10-02,Senoia,GA,USA,R,R,73,225,,8,,311,0,0,0,0,0,bedrs001,Steve Bedrosian,Son
+Camilo Pascual,pascc101,1934-01-20,Havana,La Habana,Cuba,R,R,71,170,,4,0.455,72,87,19,0,6,1,pascc102,,Brother
+Carl Nichols,nichc001,1962-10-14,Los Angeles,CA,USA,R,R,72,184,,6,0.521,96,186,38,0,18,18,lankr001,Ray Lankford,Uncle
+Carl Taylor,taylc104,1944-01-20,Sarasota,FL,USA,R,R,74,200,,6,0.749,411,846,225,10,115,136,taylj104,Josh Taylor,Brother
+Carl Taylor,taylc104,1944-01-20,Sarasota,FL,USA,R,R,74,200,,6,0.749,411,846,225,10,115,136,taylj105,,Brother
+Carl Taylor,taylc104,1944-01-20,Sarasota,FL,USA,R,R,74,200,,6,0.749,411,846,225,10,115,136,taylb108,Bruce Taylor,Brother
+Carl Yastrzemski,yastc101,1939-08-22,Southampton,NY,USA,L,R,71,175,HOF,16,0.831,2244,7955,2218,313,1262,1314,yastm001,Mike Yastrzemski,Grandfather
+Carlos Crawford,crawc002,1971-10-04,Charlotte,NC,USA,R,R,73,190,,1,0.0,1,1,0,0,0,0,crawj002,Jim Crawford,Cousin
+Carlos Fisher,fishc103,1983-02-22,West Covina,CA,USA,R,R,76,220,,3,0.0,74,7,0,0,0,0,fisht102,,Brother
+Carlos Lezcano,lezcc101,1955-09-30,Arecibo,,P.R.,R,R,74,185,,2,0.6,49,102,19,3,14,11,lezcs001,Sixto Lezcano,Cousin
+Carlos Lopez,lopec001,1948-09-27,Mazatlan,Sinaloa,México,R,R,72,190,,3,0.682,237,500,130,12,54,25,lopet001,Tim Lopes,Brother
+Carlos Martinez,martc002,1965-08-11,La Guaira,Vargas,Venezuela,R,R,77,175,,7,0.652,465,1485,383,25,161,74,martj008,Jose Martinez,Father
+Carlos Perez,perec001,1971-04-14,Nigua,San Cristóbal,D.R.,L,L,75,195,,5,0.538,144,250,38,4,15,12,perem001,Marty Perez,Brother
+Carlos Perez,perec001,1971-04-14,Nigua,San Cristóbal,D.R.,L,L,75,195,,5,0.538,144,250,38,4,15,12,perep001,Pascual Perez,Brother
+Carmelo Martinez,martc001,1960-07-28,Dorado,,P.R.,R,R,74,190,,9,0.925,1003,2906,713,108,424,404,marte001,Edgar Martinez,Cousin
+Carney Lansford,lansc001,1957-02-07,San Jose,CA,USA,R,R,74,195,,15,0.753,1862,7158,2074,151,874,553,lansj101,Joe Lansford,Brother
+Carson Fulmer,fulmc102,1993-12-13,Lakeland,FL,USA,R,R,72,210,,9,0.0,127,3,0,0,0,0,fulmw101,,Brother
+Carson Kelly,kellc101,1994-07-14,Chicago,IL,USA,R,R,74,212,,10,0.828,669,1960,449,71,257,219,kellh103,,Brother
+Carson Spiers,spiec001,1997-11-11,Greenville,SC,USA,R,R,75,205,,3,,29,0,0,0,0,0,spieb001,Bill Spiers,Nephew
+Carter Kieboom,kiebc001,1997-09-03,Marietta,GA,USA,R,R,74,220,,5,0.596,136,450,90,12,43,52,kiebs001,Spencer Kieboom,Brother
+Casey Kelly,kellc001,1989-10-04,Sarasota,FL,USA,R,R,75,215,,6,0.222,31,18,2,0,0,0,kellp102,Pat Kelly,Son
+Casey McGehee,mcgec101,1982-10-12,Santa Cruz,CA,USA,R,R,73,220,,8,0.804,850,2798,721,67,380,249,mcged101,,Brother
+Casey Parsons,parsc001,1954-04-14,Wenatchee,WA,USA,L,R,73,180,,4,0.575,63,53,10,2,10,3,gehrc101,,Related To
+Cavan Biggio,biggc002,1995-04-11,Houston,TX,USA,L,R,74,200,,7,0.831,561,1627,363,52,190,262,biggc001,Craig Biggio,Son
+Cecil Fielder,fielc001,1963-09-21,Los Angeles,CA,USA,R,R,75,230,,13,0.954,1470,5157,1313,319,1008,693,fielp001,Prince Fielder,Father
+Cecil Upshaw,upshc101,1942-10-22,Spearsville,LA,USA,R,R,78,205,,7,0.351,317,68,10,1,1,1,stong102,Gene Stone,Cousin
+Cesar Crespo,cresc001,1979-05-23,Rio Piedras,,P.R.,B,R,71,170,,3,0.553,132,261,50,4,14,28,cresf001,Felipe Crespo,Brother
+Cesar Izturis,iztuc001,1980-02-10,Barquisimeto,Lara,Venezuela,B,R,69,180,,13,0.732,1310,4350,1103,17,312,226,iztum001,Maicer Izturis,Half Brother
+Chad Bell,bellc002,1989-02-28,Knoxville,TN,USA,R,L,75,200,,2,,31,0,0,0,0,0,bellc001,Clay Bellinger,Son
+Chad Moeller,moelc001,1975-02-18,Upland,CA,USA,R,R,75,207,,11,0.653,501,1392,315,29,132,108,cronc002,C. J. Cron,Cousin
+Chad Wallach,wallc001,1991-11-04,Yorba Linda,CA,USA,R,R,74,246,,8,0.59,156,400,79,11,39,33,wallt001,Ty Waller,Son
+Chan Perry,perrc001,1972-09-13,Live Oak,FL,USA,R,R,74,200,,2,0.16,18,25,2,0,3,0,perrh001,Herbert Perry,Brother
+Chance Ruffin,ruffc001,1988-09-08,Philadelphia,PA,USA,R,R,72,210,,2,,24,0,0,0,0,0,ruffb001,Bruce Ruffin,Son
+Charles Johnson,johnc003,1971-07-20,Fort Pierce,FL,USA,R,R,74,215,,12,0.958,1188,3836,940,167,570,475,johnr002,Ron Johnson,Son
+Charles Thomas,thomc003,1978-12-26,Fairfield,CA,USA,L,L,72,190,,2,0.739,113,282,73,7,32,26,wittb001,Bobby Witt,Son-in-Law
+Charles Thomas,thomc003,1978-12-26,Fairfield,CA,USA,L,L,72,190,,2,0.739,113,282,73,7,32,26,wittb002,Bobby Witt Jr.,Brother-in-Law
+Charley Smith,smitc007,1937-09-15,Charleston,SC,USA,R,R,73,170,,2,0.62,48,72,16,1,7,5,zaucn101,,Grandson
+Charlie Beamon,beamc101,1953-12-04,Oakland,CA,USA,L,L,73,183,,3,0.476,45,51,10,0,0,3,beamc102,,Son
+Charlie Culberson,culbc001,1989-04-10,Rome,GA,USA,R,R,73,200,,11,0.68,590,1212,301,30,145,68,culbl101,,Grandson
+Charlie Hayes,hayec001,1965-05-29,Hattiesburg,MS,USA,R,R,72,190,,14,0.807,1547,5262,1379,144,740,420,hayek001,Ke'Bryan Hayes,Father
+Charlie Leibrandt,leibc001,1956-10-04,Chicago,IL,USA,R,L,75,195,,14,0.305,394,267,32,0,14,13,leibb001,Brandon Leibrandt,Father
+Charlie Sands,sandc002,1947-12-17,Newport News,VA,USA,L,R,74,200,,5,0.769,92,144,31,6,23,36,sands002,Scott Sanderson,Son
+Chase d'Arnaud,darnc001,1987-01-21,Torrance,CA,USA,R,R,73,197,,7,0.881,236,550,122,5,40,36,darnt001,Travis d'Arnaud,Brother
+Chip Lang,langc101,1952-08-21,Pittsburgh,PA,USA,R,R,76,205,,2,0.334,30,6,1,0,1,0,walkt103,Tom Walker,Brother-in-Law
+Chip Lang,langc101,1952-08-21,Pittsburgh,PA,USA,R,R,76,205,,2,0.334,30,6,1,0,1,0,walkn001,Neil Walker,Uncle
+Chris Bando,bandc001,1956-02-04,Cleveland,OH,USA,B,R,72,195,,9,0.63,498,1284,292,27,142,138,bands101,Sal Bando,Brother
+Chris Barnwell,barnc102,1979-03-01,Jacksonville,FL,USA,R,R,70,180,,1,0.164,13,30,2,0,1,1,barnv102,,Father
+Chris Bourjos,bourc101,1954-10-16,Chicago,IL,USA,R,R,72,185,,1,0.701,13,22,5,1,2,2,bourp001,Pat Bourque,Father
+Chris Bourjos,bourc101,1954-10-16,Chicago,IL,USA,R,R,72,185,,1,0.701,13,22,5,1,2,2,denno101,,Nephew
+Chris Colabello,colac101,1983-10-24,Framingham,MA,USA,R,R,76,210,,4,0.74,225,727,187,28,111,58,colaj101,,Brother
+Chris Coletta,colec001,1944-08-02,Brooklyn,NY,USA,L,L,71,190,,1,0.756,14,30,9,1,7,1,colej101,Joe Coleman,Grandson
+Chris Coletta,colec001,1944-08-02,Brooklyn,NY,USA,L,L,71,190,,1,0.756,14,30,9,1,7,1,colej102,,Son
+Chris Cron,cronc001,1964-03-31,Albuquerque,NM,USA,R,R,74,200,,2,0.228,12,25,2,0,0,2,cronc002,C. J. Cron,Father
+Chris Cron,cronc001,1964-03-31,Albuquerque,NM,USA,R,R,74,200,,2,0.228,12,25,2,0,0,2,cronk001,Kevin Cron,Father
+Chris Gwynn,gwync001,1964-10-13,Los Angeles,CA,USA,L,L,72,200,,10,0.678,599,1007,263,17,118,71,gwynt002,,Uncle
+Chris Gwynn,gwync001,1964-10-13,Los Angeles,CA,USA,L,L,72,200,,10,0.678,599,1007,263,17,118,71,gwynt001,Tony Gwynn,Brother
+Chris Hammond,hammc001,1966-01-21,Atlanta,GA,USA,L,L,73,190,,14,0.574,444,238,48,4,14,28,hamms101,Steve Hammond,Brother
+Chris Haney,hanec001,1968-11-16,Baltimore,MD,USA,L,L,75,185,,11,0.222,197,36,4,0,4,0,cubbm101,Mike Cubbage,Cousin
+Chris Haney,hanec001,1968-11-16,Baltimore,MD,USA,L,L,75,185,,11,0.222,197,36,4,0,4,0,hanel101,Larry Haney,Son
+Chris Heisey,heisc102,1984-12-14,Mount Joy,PA,USA,R,R,73,220,,8,0.71,697,1594,380,62,178,110,heisj101,,Father
+Chris Johnson,johnc101,1984-10-01,Naples,FL,USA,R,R,75,225,,8,0.913,839,2811,773,63,339,144,johne105,Elliot Johnson,Brother
+Chris Marrero,marrc001,1988-07-02,Miami,FL,USA,R,R,75,229,,3,0.494,54,163,34,1,16,6,marrc801,,Brother
+Chris Marrero,marrc001,1988-07-02,Miami,FL,USA,R,R,75,229,,3,0.494,54,163,34,1,16,6,marrd001,Deven Marrero,Cousin
+Chris Marrero,marrc001,1988-07-02,Miami,FL,USA,R,R,75,229,,3,0.494,54,163,34,1,16,6,marre001,Eli Marrero,Nephew
+Chris Narveson,narvc002,1981-12-20,Englewood,CO,USA,L,L,75,205,,8,0.483,118,119,25,0,13,5,narvo001,Omar Narvaez,Cousin
+Chris Nichting,nichc101,1966-05-13,Cincinnati,OH,USA,R,R,73,205,,4,0.5,92,4,1,0,0,0,nichc102,,Father
+Chris Nyman,nymac101,1955-06-06,Pomona,CA,USA,R,R,76,200,,2,0.65,49,93,24,2,6,7,nyman101,Nyls Nyman,Brother
+Chris Perez,perec003,1985-07-01,Bradenton,FL,USA,R,R,76,225,,7,0.0,393,2,0,0,0,0,perec005,Cionel Perez,Brother
+Chris Roberson,robec002,1979-08-23,Oakland,CA,USA,B,R,74,180,,2,0.514,85,69,16,0,2,1,robed002,Dave Roberts,Brother
+Chris Speier,speic001,1950-06-28,Alameda,CA,USA,R,R,73,175,,19,0.73,2260,7156,1759,112,720,847,speij001,Justin Speier,Father
+Chris Valaika,valac001,1985-08-14,Santa Monica,CA,USA,R,R,71,205,,4,0.633,99,248,59,5,24,13,valap001,Pat Valaika,Brother
+Chuck Brinkman,brinc101,1944-09-16,Cincinnati,OH,USA,R,R,73,185,,6,0.473,148,267,46,1,12,23,brine101,Ed Brinkman,Brother
+Chuck Carr,carrc105,1967-08-10,San Bernardino,CA,USA,B,R,70,155,,8,0.711,507,1713,435,13,123,149,coloc001,Cris Colon,Uncle
+Chuck Carr,carrc105,1967-08-10,San Bernardino,CA,USA,B,R,70,155,,8,0.711,507,1713,435,13,123,149,carra101,Amalio Carreno,Nephew
+Chuck Scrivener,scric101,1947-10-03,Alexandria,VA,USA,R,R,69,170,,3,0.49,145,310,59,2,18,24,crouj101,,Nephew
+Chuck Taylor,taylc102,1942-04-18,Shelbyville,TN,USA,R,R,74,195,,8,0.43,305,101,16,0,10,3,poweb101,Boog Powell,Step Brother
+Cionel Perez,perec005,1996-04-21,Havana,La Habana,Cuba,R,L,71,162,,8,0.0,257,2,0,0,0,0,perec003,Chris Perez,Brother
+Cisco Carlos,carlc101,1940-09-17,Monrovia,CA,USA,R,R,75,205,,3,0.398,65,46,3,0,0,3,carlr101,,Brother
+Clay Bellinger,bellc001,1968-11-18,Oneonta,NY,USA,R,R,75,195,,4,0.621,183,311,60,12,35,22,bellc002,Chad Bell,Father
+Clay Carroll,carrc104,1941-05-02,Clanton,AL,USA,R,R,73,178,,11,0.365,586,155,23,1,6,6,carrm001,Matias Carrillo,Father
+Clete Boyer,boyec101,1937-02-09,Cossville,MO,USA,R,R,72,165,,4,0.675,379,1342,327,40,155,120,boyek101,Ken Boyer,Brother
+Clete Boyer,boyec101,1937-02-09,Cossville,MO,USA,R,R,72,165,,4,0.675,379,1342,327,40,155,120,boyec102,,Brother
+Cliff Johnson,johnc002,1947-07-22,San Antonio,TX,USA,R,R,76,215,,15,1.081,1369,3945,1016,196,699,568,mcgrf001,Fred McGriff,Cousin
+Cliff Johnson,johnc002,1947-07-22,San Antonio,TX,USA,R,R,76,215,,15,1.081,1369,3945,1016,196,699,568,mcgrt002,Tug McGraw,Nephew
+Cliff Pastornicky,pastc101,1958-11-18,Seattle,WA,USA,R,R,70,170,,1,0.437,10,32,4,2,5,0,pastt001,Tyler Pastornicky,Father
+Clint Barmes,barmc001,1979-03-06,Vincennes,IN,USA,R,R,73,200,,13,0.673,1186,3805,932,89,415,216,barmb101,,Nephew
+Clyde Mashore,mashc101,1945-05-29,Concord,CA,USA,R,R,72,182,,5,0.583,241,419,87,8,47,43,mashd001,Damon Mashore,Father
+Clyde Mashore,mashc101,1945-05-29,Concord,CA,USA,R,R,72,182,,5,0.583,241,419,87,8,47,43,mashj801,,Father
+Clyde Wright,wrigc102,1941-02-20,Jefferson City,TN,USA,R,L,73,180,,8,0.491,313,327,60,4,30,15,wrigj002,Jim Wright,Father
+Coco Laboy,laboc101,1940-07-03,Ponce,,P.R.,R,R,70,165,,5,0.643,420,1247,291,28,166,97,manga101,Angel Mangual,Cousin
+Coco Laboy,laboc101,1940-07-03,Ponce,,P.R.,R,R,70,165,,5,0.643,420,1247,291,28,166,97,mangp101,Pepe Mangual,Cousin
+Cody Bellinger,bellc101,1995-07-13,Scottsdale,AZ,USA,L,L,76,203,,9,0.817,1157,4230,1102,225,695,469,bellf101,,Brother
+Cody McKay,mckac001,1974-01-11,Vancouver,BC,CAN,L,R,72,212,,2,0.553,37,77,19,0,8,2,mckad101,Dave McKay,Son
+Colby Rasmus,rasmc001,1986-08-11,Columbus,GA,USA,L,L,74,195,,10,0.819,1092,3704,891,166,491,362,rasmc002,Cory Rasmus,Brother
+Cole Figueroa,figuc001,1987-06-30,Tallahassee,FL,USA,L,R,70,185,,3,0.536,48,77,16,0,9,5,figub001,Bien Figueroa,Son
+Cole Irvin,irvic101,1994-01-31,Yorba Linda,CA,USA,L,L,76,217,,6,0.49,134,11,2,0,1,2,irvim101,,Brother
+Cole Sulser,sulsc001,1990-03-12,Poway,CA,USA,R,R,73,190,,7,,157,0,0,0,0,0,sulsb001,Beau Sulser,Brother
+Colin Moran,morac001,1992-10-01,Port Chester,NY,USA,L,R,76,225,,7,0.742,502,1520,400,50,239,142,morab001,Bill Moran,Brother
+Colin Moran,morac001,1992-10-01,Port Chester,NY,USA,L,R,76,225,,7,0.742,502,1520,400,50,239,142,surhb001,B. J. Surhoff,Nephew
+Colin Moran,morac001,1992-10-01,Port Chester,NY,USA,L,R,76,225,,7,0.742,502,1520,400,50,239,142,surhr001,Rich Surhoff,Nephew
+Conner Capel,capec001,1997-05-19,Katy,TX,USA,L,L,73,185,,3,1.036,59,133,37,3,14,17,capem001,Mike Capel,Son
+Conner Menez,menec001,1995-05-29,Hollister,CA,USA,L,L,74,207,,4,0.0,25,3,0,0,0,0,plumb101,Bill Plummer,Grandson
+Corban Joseph,josec002,1988-10-28,Franklin,TN,USA,L,R,72,185,,3,1.013,44,88,15,1,10,5,josec001,Caleb Joseph,Brother
+Corey Patterson,pattc001,1979-08-13,Atlanta,GA,USA,L,R,70,180,,12,0.732,1230,4171,1050,118,431,206,patte001,Eric Patterson,Brother
+Corey Seager,seagc001,1994-04-27,Charlotte,NC,USA,L,R,76,215,,11,0.871,1131,4344,1254,221,667,473,seagk001,Kyle Seager,Brother
+Cory Rasmus,rasmc002,1987-11-06,Columbus,GA,USA,R,R,72,200,,4,0.0,84,1,0,0,0,0,rasmc001,Colby Rasmus,Brother
+Cory Vance,vancc101,1979-06-20,Dayton,OH,USA,L,L,73,195,,2,0.626,11,8,2,0,0,0,vancj101,,Brother
+Courtney Duncan,duncc002,1974-10-09,Mobile,AL,USA,L,R,72,185,,2,0.4,38,3,0,0,1,2,duncs001,Shelley Duncan,Brother
+Courtney Duncan,duncc002,1974-10-09,Mobile,AL,USA,L,R,72,185,,2,0.4,38,3,0,0,1,2,duncd101,Dave Duncan,Son
+Craig Biggio,biggc001,1965-12-14,Smithtown,NY,USA,R,R,71,185,HOF,20,0.797,2850,10876,3060,291,1175,1160,biggc002,Cavan Biggio,Father
+Craig Mitchell,mitcc001,1954-04-14,Santa Rosa,CA,USA,R,R,75,180,,3,,5,0,0,0,0,0,mitcj001,John Mitchell,Brother
+Cris Colon,coloc001,1969-01-03,La Guaira,Vargas,Venezuela,B,R,74,180,,1,0.356,14,36,6,0,1,1,carra101,Amalio Carreno,Great Nephew
+Cris Colon,coloc001,1969-01-03,La Guaira,Vargas,Venezuela,B,R,74,180,,1,0.356,14,36,6,0,1,1,carrc105,Chuck Carr,Nephew
+Curtis Brown,browc102,1945-09-14,Sacramento,CA,USA,R,R,71,180,,1,0.0,1,4,0,0,0,0,browl103,Larry Brown,Brother
+D. T. Cromer,cromd001,1971-03-19,Lake City,SC,USA,L,L,74,190,,2,0.904,85,104,32,7,20,4,cromt001,Tripp Cromer,Brother
+Dale Berra,berrd001,1956-12-13,Ridgewood,NJ,USA,R,R,72,180,,11,0.638,853,2553,603,49,278,210,berry101,,Son
+Dale Sveum,sveud001,1963-11-23,Richmond,CA,USA,B,R,74,185,,12,0.734,862,2526,597,69,340,227,olerj001,John Olerud,Cousin
+Dallas Williams,willd104,1958-02-28,Brooklyn,NY,USA,L,L,71,165,,2,0.226,20,38,3,0,1,3,willr801,Ron Willis,Father
+Dalton Guthrie,guthd001,1995-12-23,Sarasota,FL,USA,R,R,71,160,,2,0.726,37,45,11,1,5,9,guthm001,Mark Guthrie,Son
+Dalton Jones,joned105,1943-12-10,McComb,MS,USA,L,R,73,180,,5,0.609,473,1177,258,23,113,108,jonel001,Lynn Jones,Brother
+Damon Buford,bufod101,1970-06-12,Baltimore,MD,USA,R,R,70,170,,9,0.73,699,1853,448,54,218,173,bufod001,Don Buford,Father
+Damon Mashore,mashd001,1969-10-31,Ponce,,P.R.,R,R,71,195,,3,0.718,185,482,120,8,41,75,mashj801,,Brother
+Damon Mashore,mashd001,1969-10-31,Ponce,,P.R.,R,R,71,195,,3,0.718,185,482,120,8,41,75,mashc101,Clyde Mashore,Son
+Damon Minor,minod001,1974-01-05,Canton,OH,USA,L,L,79,230,,4,0.738,136,285,66,13,39,41,minor001,Ryan Minor,Brother
+Dan Driessen,dried001,1951-07-29,Hilton Head Island,SC,USA,L,R,71,187,,15,0.886,1732,5479,1464,153,763,761,perrg001,Gaylord Perry,Uncle
+Dan Ford,fordd002,1952-05-19,Los Angeles,CA,USA,R,R,73,185,,11,0.75,1153,4163,1123,121,566,303,fordt102,Ted Ford,Grandson
+Dan Plesac,plesd001,1962-02-04,Gary,IN,USA,L,L,77,205,,18,0.133,1064,15,1,0,0,0,alexb001,Blaze Alexander,Uncle
+Dan Plesac,plesd001,1962-02-04,Gary,IN,USA,L,L,77,205,,18,0.133,1064,15,1,0,0,0,alexc001,CJ Alexander,Uncle
+Dan Plesac,plesd001,1962-02-04,Gary,IN,USA,L,L,77,205,,18,0.133,1064,15,1,0,0,0,plesz001,Zach Plesac,Uncle
+Dan Whitmer,whitd102,1955-11-23,Redlands,CA,USA,R,R,75,195,,2,0.533,55,96,22,0,7,5,whitw103,Wally Whitehurst,Brother
+Dan Whitmer,whitd102,1955-11-23,Redlands,CA,USA,R,R,75,195,,2,0.533,55,96,22,0,7,5,white104,Ed Whitson,Cousin
+Dana Allison,allid101,1966-08-14,Front Royal,VA,USA,R,L,75,215,,1,,11,0,0,0,0,0,allia101,,Brother
+Dane Dunning,dunnd001,1994-12-20,Orange Park,FL,USA,R,R,76,225,,6,0.666,136,3,1,0,0,0,dunnj001,Jake Dunning,Brother
+Dane Iorg,iorgd001,1950-05-11,Eureka,CA,USA,L,R,72,180,,10,0.786,743,1647,455,14,216,107,iorgg001,Garth Iorg,Brother
+Dane Sardinha,sardd001,1979-04-08,Honolulu,HI,USA,R,R,72,215,,6,0.508,59,151,25,3,15,15,sardb001,Bronson Sardinha,Brother
+Daniel Bard,bardd001,1985-06-25,Houston,TX,USA,R,R,76,215,,9,0.667,408,3,1,0,0,0,bardl001,Luke Bard,Brother
+Daniel Barone,barod001,1983-04-24,San Jose,CA,USA,R,R,74,185,,1,0.222,16,9,1,0,0,0,barod101,,Grandson
+Daniel Fields,field001,1991-01-23,Detroit,MI,USA,L,R,74,225,,1,1.0,1,3,1,0,0,0,fielb001,Bruce Fields,Son
+Danny Bautista,bautd001,1972-05-24,Santo Domingo,Distrito Nacional,D.R.,R,R,71,170,,12,0.835,895,2517,685,62,319,149,delaj101,Jason Delay,Step Son
+Danny Boone,boond102,1954-01-14,Long Beach,CA,USA,L,L,68,150,,3,0.76,61,10,3,0,0,0,booni101,,Brother
+Danny Breeden,breed101,1942-06-27,Albany,GA,USA,R,R,71,185,,2,0.414,28,73,11,0,5,9,breeh101,Hal Breeden,Brother
+Danny Clyburn,clybd001,1974-04-06,Lancaster,SC,USA,R,R,75,220,,3,0.629,41,109,23,4,8,8,harrp001,Pep Harris,Cousin
+Danny Darwin,darwd001,1955-10-25,Bonham,TX,USA,R,R,75,185,,21,0.391,722,305,39,2,22,6,darwj001,Jeff Darwin,Brother
+Danny Garcia,garcd801,1954-04-29,Brooklyn,NY,USA,L,L,73,182,,1,0.286,12,14,2,0,0,0,garcg002,Guillermo Garcia,Grandfather
+Danny Goodwin,goodd001,1953-09-02,St. Louis,MO,USA,L,R,73,195,,7,0.674,252,636,150,13,81,61,shefg001,Gary Sheffield,Uncle
+Danny Heep,heepd001,1957-07-03,San Antonio,TX,USA,L,L,71,185,,13,0.688,883,1961,503,30,229,220,battm101,Matthew Batten,Nephew
+Danny Kolb,kolbd001,1975-03-29,Sterling,IL,USA,R,R,76,185,,9,0.0,290,1,0,0,0,0,kolbg101,Gary Kolb,Cousin
+Danny Tartabull,tartd001,1962-10-30,San Juan,,P.R.,R,R,73,185,,14,0.904,1406,5011,1366,262,925,768,tartj101,Jose Tartabull,Son
+Danny Thompson,thomd105,1947-02-01,Wichita,KS,USA,R,R,72,183,,7,0.671,694,2218,550,15,194,120,thomw103,,Brother
+Danny Young,yound003,1971-11-03,Smyrna,TN,USA,R,L,76,210,,1,,4,0,0,0,0,0,yound001,Don Young,Brother
+Dante Bichette,bichd001,1963-11-18,West Palm Beach,FL,USA,R,R,75,215,,14,0.912,1704,6381,1906,274,1141,355,bichb001,Bo Bichette,Father
+Darrell Brown,browd004,1955-10-29,Oklahoma City,OK,USA,B,R,72,184,,4,0.629,210,591,162,1,44,25,granj101,Jeff Granger,Nephew
+Darrell Jackson,jackd004,1956-04-03,Los Angeles,CA,USA,B,L,70,150,,5,,104,0,0,0,0,0,jackb002,Bo Jackson,Brother
+Darrell Sutherland,suthd102,1941-11-14,Glendale,CA,USA,R,R,76,169,,1,,3,0,0,0,0,0,suthg101,Gary Sutherland,Brother
+Darren Baker,baked101,1999-02-11,Redwood City,CA,USA,L,R,70,167,,1,1.143,9,14,7,0,0,0,baked001,Dusty Baker,Brother
+Darren Oliver,olivd101,1970-10-06,Kansas City,MO,USA,R,L,75,250,,20,0.609,775,217,48,1,20,8,olivc101,,Brother
+Darren Oliver,olivd101,1970-10-06,Kansas City,MO,USA,R,L,75,250,,20,0.609,775,217,48,1,20,8,rondg101,Gil Rondon,Father
+Darrin Fletcher,fletd001,1966-10-03,Elmhurst,IL,USA,L,R,74,195,,14,0.74,1245,3902,1048,124,583,255,flett101,,Son
+Daulton Varsho,varsd001,1996-07-02,Marshfield,WI,USA,L,R,70,207,,6,0.725,648,2150,487,99,295,198,varsg001,Gary Varsho,Son
+Dave Baker,baked002,1956-11-25,Lacona,IA,USA,L,R,72,185,,1,0.7,9,20,5,0,2,3,baked003,Doug Baker,Father
+Dave Burba,burbd001,1966-07-07,Dayton,OH,USA,R,R,76,220,,15,0.37,511,194,26,3,12,10,hathr101,,Nephew
+Dave Clark,clard102,1962-09-03,Tupelo,MS,USA,L,R,74,200,,13,0.81,905,1964,518,62,284,222,clarj102,Jack Clark,Brother
+Dave Clark,clard102,1962-09-03,Tupelo,MS,USA,L,R,74,200,,13,0.81,905,1964,518,62,284,222,clarw102,Will Clark,Brother
+Dave Clark,clard102,1962-09-03,Tupelo,MS,USA,L,R,74,200,,13,0.81,905,1964,518,62,284,222,hackm101,,Cousin
+Dave Clark,clard102,1962-09-03,Tupelo,MS,USA,L,R,74,200,,13,0.81,905,1964,518,62,284,222,hackw101,,Cousin
+Dave Coleman,coled001,1950-10-26,Dayton,OH,USA,R,R,75,195,,1,0.077,11,12,0,0,0,1,segoz001,Zack Segovia,Father-in-Law
+Dave Downs,downd101,1952-06-21,Logan,UT,USA,R,R,77,220,,1,0.5,4,8,2,0,2,0,downk001,Kelly Downs,Brother
+Dave Duncan,duncd101,1945-09-26,Dallas,TX,USA,R,R,74,190,,9,0.64,870,2731,589,103,325,246,duncc002,Courtney Duncan,Father
+Dave Duncan,duncd101,1945-09-26,Dallas,TX,USA,R,R,74,190,,9,0.64,870,2731,589,103,325,246,duncs001,Shelley Duncan,Father
+Dave Henderson,hendd001,1958-07-21,Merced,CA,USA,R,R,74,210,,14,0.831,1538,5130,1324,197,708,465,hendj102,Joe Henderson,Nephew
+Dave Johnson,johnd107,1948-10-04,Abilene,TX,USA,R,R,73,183,,4,,53,0,0,0,0,0,johnj107,Jerry Johnson,Brother
+Dave LaRoche,larod101,1948-05-14,Colorado Springs,CO,USA,L,L,74,200,,14,0.618,649,61,15,0,2,7,laroa001,Adam LaRoche,Father
+Dave LaRoche,larod101,1948-05-14,Colorado Springs,CO,USA,L,L,74,200,,14,0.618,649,61,15,0,2,7,laroa002,Andy LaRoche,Father
+Dave Leonhard,leond103,1941-01-22,Arlington,VA,USA,R,R,71,165,,5,0.415,122,72,12,0,2,5,klipj101,,Father-in-Law
+Dave Magadan,magad001,1962-09-30,Tampa,FL,USA,L,R,75,190,,16,0.847,1582,4159,1197,42,495,718,pinil001,Lou Piniella,Cousin
+Dave McDonald,mcdod001,1943-05-20,New Albany,IN,USA,L,R,75,215,,2,0.457,33,62,9,1,6,6,mcdod002,Donzell McDonald,Brother
+Dave McKay,mckad101,1950-03-14,Vancouver,BC,CAN,B,R,73,195,,8,0.58,645,1928,441,21,170,86,mckac001,Cody McKay,Father
+Dave Oliver,olivd001,1951-04-07,Stockton,CA,USA,L,R,71,175,,1,0.853,7,22,7,0,3,4,olivb101,Bob Oliver,Son
+Dave Owen,owend001,1958-04-25,Cleburne,TX,USA,B,R,74,170,,4,0.533,92,139,27,1,16,11,owens001,Spike Owen,Brother
+Dave Parker,parkd102,1951-06-09,Grenada,MS,USA,L,R,77,230,HOF,19,0.854,2466,9358,2712,339,1493,683,parkj101,Jarrod Parker,Brother
+Dave Rajsich,rajsd101,1951-09-28,Youngstown,OH,USA,L,L,77,175,,3,,55,0,0,0,0,0,rajsg001,Gary Rajsich,Brother
+Dave Ricketts,rickd101,1935-07-12,Pottstown,PA,USA,B,R,72,190,,3,0.495,64,77,17,0,6,5,rickd102,,Brother
+Dave Roberts,robed002,1944-09-11,Gallipolis,OH,USA,L,L,75,195,,13,0.48,452,531,103,7,46,8,robec002,Chris Roberson,Brother
+Dave Robinson,robid102,1946-05-22,Minneapolis,MN,USA,B,L,73,186,,2,0.814,22,44,12,2,6,6,robib102,Brooks Robinson,Brother
+Dave Smith,smitd007,1955-01-21,Richmond,CA,USA,R,R,73,195,,13,0.214,609,44,3,0,1,4,smitd003,Dick Smith,Son
+Dave Van Gorder,gordd002,1957-03-27,Los Angeles,CA,USA,R,R,74,205,,5,0.547,183,420,89,3,38,39,gordn001,Nick Gordon,Brother
+Dave Van Gorder,gordd002,1957-03-27,Los Angeles,CA,USA,R,R,74,205,,5,0.547,183,420,89,3,38,39,gordt001,Tom Gordon,Son
+Davey Johnson,johnd101,1943-01-30,Orlando,FL,USA,R,R,73,170,,10,0.794,1136,3739,989,119,488,464,johne102,Erik Johnson,Son
+David Eckstein,ecksd001,1975-01-20,Sanford,FL,USA,R,R,66,170,,10,0.741,1311,5041,1414,35,392,376,ecksr801,,Brother
+David Fletcher,fletd002,1994-05-31,Orange,CA,USA,R,R,69,185,,7,0.681,539,2026,560,16,170,135,fletd003,Dominic Fletcher,Brother
+David Howard,howad102,1967-02-26,Sarasota,FL,USA,B,R,72,165,,9,0.595,645,1583,362,11,148,137,howai101,,Brother
+David Segui,segud101,1966-07-19,Kansas City,KS,USA,B,L,73,170,,15,1.068,1456,4847,1412,139,684,524,segud001,Diego Segui,Father
+David Weathers,weatd001,1969-09-25,Lawrenceburg,TN,USA,R,R,75,205,,19,0.347,967,139,14,2,4,7,weatr001,Ryan Weathers,Father
+Daz Cameron,camed001,1997-01-15,McDonough,GA,USA,R,R,74,185,,5,0.585,160,435,87,11,42,31,camem001,Mike Cameron,Son
+Dee Brown,browd102,1978-03-27,Bronx,NY,USA,L,R,72,235,,8,0.613,271,814,190,14,89,50,browl104,Leon Brown,Brother
+Del Unser,unsed101,1944-12-09,Decatur,IL,USA,L,L,73,180,,15,0.736,1799,5215,1344,87,481,481,unsea101,,Son
+Delino DeShields,deshd001,1969-01-15,Seaford,DE,USA,L,R,73,170,,13,0.773,1615,5779,1548,80,561,754,deshd002,,Father
+Dell Alston,alstd101,1952-09-22,Valhalla,NY,USA,L,R,72,180,,4,0.612,189,332,79,3,35,28,alstg001,Garvin Alston,Cousin
+Delwyn Young,yound105,1982-06-30,Los Angeles,CA,USA,B,R,70,209,,5,0.709,344,710,183,17,81,58,yound104,Dmitri Young,Son
+Dennis Bennett,bennd101,1939-10-05,Oakland,CA,USA,L,L,75,192,,1,0.154,16,13,1,0,0,0,bennd102,,Brother
+Dennis Paepke,paepd101,1945-04-17,Long Beach,CA,USA,R,R,72,202,,4,0.477,80,197,36,2,14,12,paepj801,,Son
+Dennis Rasmussen,rasmd001,1959-04-18,Los Angeles,CA,USA,L,L,79,230,,12,0.59,258,259,50,0,14,13,brubb101,Bruce Brubaker,Grandson
+Denny Doyle,doyld102,1943-01-17,Glasgow,KY,USA,L,R,69,175,,8,0.632,944,3290,823,16,237,205,doylb801,Brenton Doyle,Brother
+Denny Doyle,doyld102,1943-01-17,Glasgow,KY,USA,L,R,69,175,,8,0.632,944,3290,823,16,237,205,doylb101,Brian Doyle,Brother
+Denny Lemaster,lemad103,1939-02-25,Corona,CA,USA,R,L,73,182,,5,0.373,165,207,27,2,16,18,holmb001,Brian Holman,Step Father
+Denny Lemaster,lemad103,1939-02-25,Corona,CA,USA,R,L,73,182,,5,0.373,165,207,27,2,16,18,holmb002,Brad Holman,Step Father
+Denny McLain,mclad101,1944-03-29,Chicago,IL,USA,R,R,73,185,,5,0.334,153,322,45,0,19,11,boudl101,,Son-in-Law
+Denny O'Toole,otood101,1949-03-13,Chicago,IL,USA,R,R,75,195,,5,,15,0,0,0,0,0,otooj101,,Brother
+Dereck Rodriguez,rodrd001,1992-06-05,Arlington,TX,USA,R,R,72,208,,5,0.278,58,61,8,0,1,0,rodri001,Ivan Rodriguez,Son
+Derek Bell,belld002,1968-12-11,Tampa,FL,USA,R,R,74,200,,11,0.756,1210,4578,1262,134,668,377,bellm003,Mike Bell,Brother
+Derek Bell,belld002,1968-12-11,Tampa,FL,USA,R,R,74,200,,11,0.756,1210,4578,1262,134,668,377,bellb001,Buddy Bell,Son
+Derek Bell,belld002,1968-12-11,Tampa,FL,USA,R,R,74,200,,11,0.756,1210,4578,1262,134,668,377,bellg103,George Bell,Grandson
+Derek Lowe,lowed101,1973-06-01,Dearborn,MI,USA,R,R,78,230,,17,0.387,682,436,65,1,25,29,brouc101,,Brother-in-Law
+Dernell Stenson,stend101,1978-06-17,LaGrange,GA,USA,L,L,73,230,,1,0.753,37,81,20,3,13,11,stenm001,Mike Stenhouse,Father
+Deron Johnson,johnd001,1938-07-17,San Diego,CA,USA,R,R,74,200,,9,1.112,1097,3657,862,147,536,416,johns001,Steve Johnson,Father
+Deven Marrero,marrd001,1990-08-25,Miami,FL,USA,R,R,72,190,,7,0.524,178,341,65,6,38,26,marrc001,Chris Marrero,Cousin
+Deven Marrero,marrd001,1990-08-25,Miami,FL,USA,R,R,72,190,,7,0.524,178,341,65,6,38,26,marrc801,,Cousin
+Deven Marrero,marrd001,1990-08-25,Miami,FL,USA,R,R,72,190,,7,0.524,178,341,65,6,38,26,marre001,Eli Marrero,Nephew
+Dick Allen,alled101,1942-03-08,Wampum,PA,USA,R,R,71,187,HOF,10,0.893,1153,4070,1145,239,754,610,aller101,Ron Allen,Brother
+Dick Allen,alled101,1942-03-08,Wampum,PA,USA,R,R,71,187,HOF,10,0.893,1153,4070,1145,239,754,610,alleh104,Hank Allen,Brother
+Dick Bosman,bosmd101,1944-02-17,Kenosha,WI,USA,R,R,74,205,,9,0.298,287,302,35,0,13,18,kuipd001,Duane Kuiper,Cousin
+Dick Davis,david101,1953-09-25,Long Beach,CA,USA,R,R,75,190,,6,0.838,403,1217,323,27,141,50,cabee001,Enos Cabell,Cousin
+Dick Dietz,dietd001,1941-09-18,Crawfordsville,IN,USA,R,R,73,195,,6,0.831,577,1686,450,62,282,356,demes101,Sam Demel,Grandson
+Dick Ellsworth,ellsd101,1940-03-22,Lusk,WY,USA,L,L,75,180,,4,0.196,121,125,10,0,5,3,ellss001,Steve Ellsworth,Father
+Dick Kelley,kelld001,1940-01-08,Brighton,MA,USA,R,L,71,174,,3,0.241,106,73,7,0,2,3,walkn001,Neil Walker,Brother-in-Law
+Dick Kelley,kelld001,1940-01-08,Brighton,MA,USA,R,L,71,174,,3,0.241,106,73,7,0,2,3,walkt103,Tom Walker,Son-in-Law
+Dick Schofield,schod001,1935-01-07,Springfield,IL,USA,B,R,69,163,,4,0.692,296,580,128,5,49,75,wertj001,Jayson Werth,Uncle
+Dick Schofield,schod001,1935-01-07,Springfield,IL,USA,B,R,69,163,,4,0.692,296,580,128,5,49,75,schod101,,Son
+Dick Smith,smitd003,1944-08-25,Lincolnton,NC,USA,R,R,77,200,,1,0.349,21,28,3,0,0,4,smitd007,Dave Smith,Father
+Didi Gregorius,gregd101,1990-02-18,Amsterdam,North Holland,Netherlands,L,R,75,205,,11,0.728,1077,3893,999,134,530,254,gregv101,,Brother
+Diego Segui,segud001,1937-08-17,Holguín,Holguín,Cuba,R,R,72,190,,9,0.306,427,150,16,1,10,6,segud101,David Segui,Son
+Dmitri Young,yound104,1973-10-11,Vicksburg,MS,USA,B,R,74,295,,13,0.825,1364,4762,1389,171,683,407,yound105,Delwyn Young,Father
+Doc Edwards,edwad101,1936-12-10,Red Jacket,WV,USA,R,R,74,215,,1,0.582,35,78,21,0,6,4,edwam101,Marshall Edwards,Brother
+Doc Edwards,edwad101,1936-12-10,Red Jacket,WV,USA,R,R,74,215,,1,0.582,35,78,21,0,6,4,edwam102,Mike Edwards,Brother
+Dock Ellis,ellid003,1945-03-11,Los Angeles,CA,USA,B,R,75,205,,12,0.32,388,489,65,0,23,27,ellir001,Rob Ellis,Son
+Domingo Cedeno,ceded001,1968-11-04,La Romana,La Romana,D.R.,B,R,73,170,,7,0.813,429,1219,306,15,121,83,cedea001,Andujar Cedeno,Brother
+Dominic Fletcher,fletd003,1997-09-02,Orange,CA,USA,L,L,66,185,,3,0.605,112,348,81,4,33,20,fletd002,David Fletcher,Brother
+Don Buford,bufod001,1937-02-02,Linden,TX,USA,B,R,67,160,,5,0.789,665,2341,632,67,252,420,bufod101,Damon Buford,Son
+Don Cooper,coopd101,1956-01-15,New York,NY,USA,R,R,73,185,,4,,44,0,0,0,0,0,coopa103,,Brother
+Don Kessinger,kessd101,1942-07-17,Forrest City,AR,USA,B,R,73,170,,12,0.666,1673,6217,1587,13,428,605,kessk001,Keith Kessinger,Father
+Don Kessinger,kessd101,1942-07-17,Forrest City,AR,USA,B,R,73,170,,12,0.666,1673,6217,1587,13,428,605,kessg001,Grae Kessinger,Grandfather
+Don Money,moned101,1947-06-07,Washington,DC,USA,R,R,73,170,,16,0.734,1720,6215,1623,176,729,600,kennb002,Brett Kennedy,Grandfather
+Don Reynolds,reynd101,1953-04-16,Arkadelphia,AR,USA,R,R,68,178,,2,0.644,87,132,32,0,16,22,reynh001,Harold Reynolds,Brother
+Don Wert,wertd101,1938-07-29,Strasburg,PA,USA,R,R,70,162,,4,0.593,430,1362,283,32,122,134,wertj001,Jayson Werth,Step Father
+Don Wilson,wilsd103,1945-02-12,Monroe,LA,USA,R,R,74,195,,7,0.369,236,529,80,1,34,8,wilse104,Earl Wilson,Brother
+Don Young,yound001,1945-10-18,Houston,TX,USA,R,R,74,185,,1,0.714,101,272,65,6,27,38,yound003,Danny Young,Brother
+Donell Nixon,nixod001,1961-12-31,Evergreen,NC,USA,R,R,73,185,,4,0.671,208,396,109,4,35,35,nixoo001,Otis Nixon,Brother
+Donnie Moore,moord001,1954-02-13,Lubbock,TX,USA,L,R,72,185,,13,0.703,416,57,16,0,11,3,brooh001,Hubie Brooks,Cousin
+Donovan Solano,solad001,1987-12-17,Barranquilla,Atlántico,Colombia,R,R,68,210,,12,0.712,987,2901,805,43,300,199,solaj002,Julio Solano,Brother
+Donzell McDonald,mcdod002,1975-02-20,Long Beach,CA,USA,B,R,71,180,,2,0.58,15,25,5,0,1,4,mcdod001,Dave McDonald,Brother
+Doug Adams,adamd102,1943-01-27,Blue River,WI,USA,L,R,75,185,,1,0.481,8,14,3,0,1,1,adamb103,Bob Adams,Brother
+Doug Adams,adamd102,1943-01-27,Blue River,WI,USA,L,R,75,185,,1,0.481,8,14,3,0,1,1,adamm102,Mike Adamson,Uncle
+Doug Baker,baked003,1961-04-03,Fullerton,CA,USA,B,R,69,165,,7,0.537,136,246,51,0,22,18,baked002,Dave Baker,Son
+Doug Camilli,camid101,1936-09-22,Philadelphia,PA,USA,R,R,71,195,,1,0.666,1,3,1,0,0,0,camid102,,Son
+Doug Clarey,clard004,1954-04-20,Los Angeles,CA,USA,R,R,72,180,,1,1.25,9,4,1,1,2,0,naylb001,Bo Naylor,Cousin
+Doug Clarey,clard004,1954-04-20,Los Angeles,CA,USA,R,R,72,180,,1,1.25,9,4,1,1,2,0,naylj001,Josh Naylor,Cousin
+Doug Drabek,drabd001,1962-07-25,Victoria,TX,USA,R,R,73,185,,13,0.399,412,716,119,2,46,17,drabk001,Kyle Drabek,Father
+Doug Howard,howad001,1948-02-06,Salt Lake City,UT,USA,R,R,75,185,,5,0.497,97,217,46,1,22,7,howab101,Bruce Howard,Son
+Drew Butera,buted001,1983-08-09,Evansville,IN,USA,R,R,73,212,,12,0.664,556,1337,262,19,123,88,butes001,Sal Butera,Son
+Drew Pomeranz,pomed001,1988-11-22,Memphis,TN,USA,R,L,77,246,,12,0.378,346,89,12,2,5,1,pomes001,Stu Pomeranz,Brother
+Drew Pomeranz,pomed001,1988-11-22,Memphis,TN,USA,R,L,77,246,,12,0.378,346,89,12,2,5,1,buckg101,Gary Buckels,Great Grandfather
+Duane Kuiper,kuipd001,1950-06-19,Racine,WI,USA,L,R,72,175,,12,0.641,1057,3379,917,1,263,248,bosmd101,Dick Bosman,Cousin
+Duane Walker,walkd101,1957-03-13,Pasadena,TX,USA,L,L,72,185,,5,0.806,392,861,197,24,99,103,walkh102,,Brother
+Duane Walker,walkd101,1957-03-13,Pasadena,TX,USA,L,L,72,185,,5,0.806,392,861,197,24,99,103,walkd102,,Son
+Duane Walker,walkd101,1957-03-13,Pasadena,TX,USA,L,L,72,185,,5,0.806,392,861,197,24,99,103,walke101,,Nephew
+Duane Ward,wardd002,1964-05-28,Park View,NM,USA,R,R,76,185,,9,0.0,462,1,0,0,0,0,wardg001,Gary Ward,Son
+Dusty Baker,baked001,1949-06-15,Riverside,CA,USA,R,R,74,183,,19,0.779,2039,7117,1981,242,1013,762,baked101,Darren Baker,Brother
+Dusty Brown,browd801,1982-06-19,Orange,CA,USA,R,R,72,195,,3,0.456,25,43,7,1,3,2,browj109,Jackie Brown,Nephew
+Dusty Brown,browd801,1982-06-19,Orange,CA,USA,R,R,72,195,,3,0.456,25,43,7,1,3,2,browp101,Paul Brown,Son
+Dusty Wathan,wathd001,1973-08-22,Jacksonville,FL,USA,R,R,76,215,,1,1.467,3,5,3,0,1,0,wathj001,John Wathan,Son
+Earl Wilson,wilse104,1934-10-02,Ponchatoula,LA,USA,R,R,75,216,,3,0.653,110,212,37,9,28,16,wilsd103,Don Wilson,Brother
+Ed Brinkman,brine101,1941-12-08,Cincinnati,OH,USA,R,R,72,170,,8,0.617,1089,3594,840,32,277,284,brinc101,Chuck Brinkman,Brother
+Ed Crosby,crose101,1949-05-26,Long Beach,CA,USA,L,R,74,175,,6,0.616,297,677,149,0,44,55,crosb002,Bubba Crosby,Father
+Ed Herrmann,herre102,1946-08-27,San Diego,CA,USA,L,R,73,195,,10,0.755,920,2726,652,80,319,259,herrm102,,Grandson
+Ed Jurak,jurae101,1957-10-24,Hollywood,CA,USA,R,R,74,185,,6,0.69,193,302,80,1,33,38,juraj101,,Brother
+Ed Spiezio,spiee101,1941-10-31,Joliet,IL,USA,R,R,71,180,,5,0.753,451,1336,322,34,149,122,spies001,Scott Spiezio,Father
+Ed Sprague,sprae001,1945-09-16,Boston,MA,USA,R,R,76,195,,8,0.136,198,22,1,0,0,0,sprae101,,Son
+Ed Whitson,white104,1955-05-19,Johnson City,TN,USA,R,R,75,195,,15,0.308,461,576,72,1,27,18,whitd102,Dan Whitmer,Cousin
+Ed Whitson,white104,1955-05-19,Johnson City,TN,USA,R,R,75,195,,15,0.308,461,576,72,1,27,18,whitw103,Wally Whitehurst,Cousin
+Eddie Bonine,bonie001,1981-06-06,Columbus,GA,USA,R,R,77,220,,3,0.0,62,2,0,0,0,0,bonij002,Juan Bonilla,Brother
+Eddie Milner,milne001,1955-05-21,Columbus,OH,USA,L,L,71,173,,9,0.709,804,2395,607,42,195,286,milnj101,John Milner,Cousin
+Eddie Murray,murre001,1956-02-24,Los Angeles,CA,USA,B,R,74,190,HOF,21,0.884,3026,11336,3255,504,1917,1333,murrr101,Rich Murray,Brother
+Eddie Perez,peree001,1968-05-04,Ciudad Ojeda,Zulia,Venezuela,R,R,73,175,,11,0.687,564,1525,386,40,172,84,peret001,Tony Perez,Son
+Eddie Zambrano,zambe001,1966-02-01,Maracaibo,Zulia,Venezuela,R,R,74,175,,2,0.802,75,133,35,6,20,17,odorr801,,Brother-in-Law
+Eddie Zambrano,zambe001,1966-02-01,Maracaibo,Zulia,Venezuela,R,R,74,175,,2,0.802,75,133,35,6,20,17,odorr001,Rougned Odor,Uncle
+Edgar Diaz,diaze006,1964-02-08,Santurce,,P.R.,R,R,72,155,,2,0.629,91,231,62,0,14,22,diaza004,Alex Diaz,Brother
+Edgar Gonzalez,gonze101,1983-02-23,San Nicolas de los Garza,Nuevo León,México,R,R,74,210,,10,0.38,121,72,12,0,3,2,gonzm101,Mike Gonzalez,Brother
+Edgar Martinez,marte001,1963-01-02,New York,NY,USA,R,R,72,175,HOF,18,0.933,2055,7213,2247,309,1261,1283,martc001,Carmelo Martinez,Cousin
+Edgard Clemente,cleme001,1975-12-15,Santurce,,P.R.,R,R,71,188,,3,0.689,114,257,64,8,32,9,clemr101,Roger Clemens,Nephew
+Eduard Bazardo,bazae001,1995-09-01,Maracay,Aragua,Venezuela,R,R,72,165,,5,,122,0,0,0,0,0,bazay001,Yorman Bazardo,Brother
+Eduardo Escobar,escoe002,1989-01-05,Villa de Cura,Aragua,Venezuela,B,R,70,199,,13,0.979,1364,4691,1185,164,636,351,acunl001,Luisangel Acuña,Cousin
+Eduardo Escobar,escoe002,1989-01-05,Villa de Cura,Aragua,Venezuela,B,R,70,199,,13,0.979,1364,4691,1185,164,636,351,acunr001,Ronald Acuña Jr.,Cousin
+Eduardo Escobar,escoe002,1989-01-05,Villa de Cura,Aragua,Venezuela,B,R,70,199,,13,0.979,1364,4691,1185,164,636,351,campv001,Vicente Campos,Cousin
+Eduardo Escobar,escoe002,1989-01-05,Villa de Cura,Aragua,Venezuela,B,R,70,199,,13,0.979,1364,4691,1185,164,636,351,escoa003,Angel Escobar,Cousin
+Eduardo Escobar,escoe002,1989-01-05,Villa de Cura,Aragua,Venezuela,B,R,70,199,,13,0.979,1364,4691,1185,164,636,351,escoj001,Jose Escobar,Son
+Eduardo Escobar,escoe002,1989-01-05,Villa de Cura,Aragua,Venezuela,B,R,70,199,,13,0.979,1364,4691,1185,164,636,351,escok001,Kelvim Escobar,Cousin
+Eduardo Jimenez,jimee101,1995-04-04,Cumana,Sucre,Venezuela,R,R,74,215,,1,,8,0,0,0,0,0,jimem101,Manny Jimenez,Brother
+Edward Olivares,olive101,1996-03-06,Caracas,Distrito Capital,Venezuela,R,R,74,190,,5,0.776,285,886,225,29,96,57,olivo001,Omar Olivares,Father
+Elehuris Montero,monte101,1998-08-17,Santo Domingo,Distrito Nacional,D.R.,R,R,75,235,,3,0.665,205,684,156,21,87,43,monte901,,Father
+Eli Marrero,marre001,1973-11-17,Havana,La Habana,Cuba,R,R,73,180,,10,0.803,724,1906,463,66,261,168,marrc001,Chris Marrero,Uncle
+Eli Marrero,marre001,1973-11-17,Havana,La Habana,Cuba,R,R,73,180,,10,0.803,724,1906,463,66,261,168,marrd001,Deven Marrero,Uncle
+Elliot Johnson,johne105,1984-03-09,Safford,AZ,USA,B,R,73,190,,5,0.787,318,749,161,12,69,54,johnc101,Chris Johnson,Brother
+Ellis Burks,burke001,1964-09-11,Vicksburg,MS,USA,R,R,74,175,,18,0.934,2000,7232,2107,352,1206,793,browr001,Randy Brown,Cousin
+Eloy Jimenez,jimee901,1996-11-27,Santo Domingo,Distrito Nacional,D.R.,R,R,76,240,,6,0.879,534,1966,528,95,298,138,jimee902,,Brother
+Emmet Sheehan,sheee101,1999-11-15,New York,NY,USA,R,R,77,220,,2,,28,0,0,0,0,0,sheeb101,,Father
+Enos Cabell,cabee001,1949-10-08,Fort Riley,KS,USA,R,R,76,170,,15,0.716,1688,5952,1647,60,596,259,david101,Dick Davis,Cousin
+Enos Cabell,cabee001,1949-10-08,Fort Riley,KS,USA,R,R,76,170,,15,0.716,1688,5952,1647,60,596,259,landk001,Ken Landreaux,Cousin
+Enrique Gonzalez,gonze003,1982-07-14,Ciudad Bolivar,Bolívar,Venezuela,R,R,70,225,,6,0.593,56,32,9,0,3,0,gonza003,Alex Gonzalez,Brother
+Enrique Romo,romoe101,1947-07-15,Santa Rosalia,Baja California Sur,México,R,R,71,185,,6,0.713,352,37,10,1,5,2,romov101,Vicente Romo,Brother
+Eric Anthony,anthe001,1967-11-08,San Diego,CA,USA,L,L,74,195,,9,0.78,682,1999,462,78,269,217,daviw102,Wade Davis,Son
+Eric Haase,haase101,1992-12-18,Westland,MI,USA,R,R,70,210,,8,0.789,383,1133,258,48,160,76,roofg101,Gene Roof,Cousin
+Eric Haase,haase101,1992-12-18,Westland,MI,USA,R,R,70,210,,8,0.789,383,1133,258,48,160,76,roofp101,Phil Roof,Cousin
+Eric Karros,karre001,1967-11-04,Hackensack,NJ,USA,R,R,76,205,,14,0.779,1755,6441,1724,284,1027,552,karrk001,Kyle Karros,Father
+Eric Ludwick,ludwe001,1971-12-14,Whiteman AFB,MO,USA,R,R,77,210,,4,0.0,31,11,0,0,0,0,ludwr001,Ryan Ludwick,Brother
+Eric Patterson,patte001,1983-04-08,Tallahassee,FL,USA,L,R,72,170,,5,1.04,226,508,110,10,50,57,pattc001,Corey Patterson,Brother
+Eric Young,youne001,1967-05-18,New Brunswick,NJ,USA,R,R,69,180,,15,0.883,1730,6119,1731,79,543,660,youne003,Ernie Young,Father
+Erick Aybar,aybae001,1984-01-14,Bani,Peravia,D.R.,B,R,70,195,,12,0.74,1454,5175,1402,58,473,285,franw002,Wayne Franklin,Uncle
+Erick Aybar,aybae001,1984-01-14,Bani,Peravia,D.R.,B,R,70,195,,12,0.74,1454,5175,1402,58,473,285,aybaw001,Willy Aybar,Brother
+Erik Bennett,benne001,1968-09-13,Yreka,CA,USA,R,R,74,205,,2,,25,0,0,0,0,0,bennd102,,Son
+Erik Goeddel,goede001,1988-12-20,San Mateo,CA,USA,R,R,75,191,,5,0.0,141,1,0,0,0,0,goedt001,Tyler Goeddel,Brother
+Erik Johnson,johne102,1965-10-11,Oakland,CA,USA,R,R,71,175,,2,0.556,9,18,4,0,0,0,johnd101,Davey Johnson,Father
+Ernie Banks,banke101,1931-01-31,Dallas,TX,USA,R,R,73,180,HOF,4,0.736,416,1422,351,70,239,95,johnb101,Bob Johnson,Uncle
+Ernie Riles,rilee001,1960-10-02,Cairo,GA,USA,L,R,73,180,,9,0.766,919,2504,637,48,284,244,harrw001,Willie Harris,Uncle
+Ernie Whitt,white101,1952-06-13,Detroit,MI,USA,L,R,74,200,,15,0.734,1328,3774,938,134,534,436,whitj103,Jerry White,Uncle
+Ernie Young,youne003,1969-07-08,Chicago,IL,USA,R,R,73,190,,8,0.688,288,796,179,27,90,90,youne001,Eric Young,Son
+Felipe Alou,alouf101,1935-05-12,Bajos de Haina,San Cristóbal,D.R.,R,R,72,195,,7,0.873,805,2837,801,43,281,168,alouj101,Jesus Alou,Brother
+Felipe Alou,alouf101,1935-05-12,Bajos de Haina,San Cristóbal,D.R.,R,R,72,195,,7,0.873,805,2837,801,43,281,168,aloum101,Moises Alou,Brother
+Felipe Alou,alouf101,1935-05-12,Bajos de Haina,San Cristóbal,D.R.,R,R,72,195,,7,0.873,805,2837,801,43,281,168,sosaj101,Jose Sosa,Cousin
+Felipe Alou,alouf101,1935-05-12,Bajos de Haina,San Cristóbal,D.R.,R,R,72,195,,7,0.873,805,2837,801,43,281,168,aloum001,Matty Alou,Father
+Felipe Alou,alouf101,1935-05-12,Bajos de Haina,San Cristóbal,D.R.,R,R,72,195,,7,0.873,805,2837,801,43,281,168,rojam801,Mel Rojas,Father
+Felipe Alou,alouf101,1935-05-12,Bajos de Haina,San Cristóbal,D.R.,R,R,72,195,,7,0.873,805,2837,801,43,281,168,rojam001,Minnie Rojas,Uncle
+Felipe Crespo,cresf001,1973-03-05,Rio Piedras,,P.R.,B,R,71,195,,5,0.851,262,445,109,10,68,50,cresc001,Cesar Crespo,Brother
+Fernando Hernandez,hernf001,1971-06-16,Santiago,Santiago,D.R.,R,R,74,185,,1,,2,0,0,0,0,0,hernj004,Jackie Hernandez,Father
+Fernando Rodney,rodnf001,1977-03-18,Santo Domingo,Distrito Nacional,D.R.,R,R,71,240,,17,0.0,951,1,0,0,0,0,figaa001,Alfredo Figaro,Cousin
+Fernando Tatis,tatif001,1975-01-01,San Pedro de Macoris,San Pedro de Macorís,D.R.,R,R,71,185,,11,0.921,949,3051,807,113,448,321,tatif002,Fernando Tatis Jr.,Father
+Fernando Tatis Jr.,tatif002,1999-01-02,San Pedro de Macoris,San Pedro de Macorís,D.R.,R,R,75,217,,6,0.868,671,2603,720,152,393,293,tatif001,Fernando Tatis,Son
+Floyd Bannister,bannf001,1955-06-10,Pierre,SD,USA,L,L,73,190,,15,0.383,431,80,14,0,1,2,bannb001,Brian Bannister,Father
+Floyd Robinson,robif102,1936-05-09,Prescott,AR,USA,L,R,69,175,,1,0.997,76,105,23,1,16,7,reynt101,Tommie Reynolds,Cousin
+Fran Healy,healf101,1946-09-06,Holyoke,MA,USA,R,R,77,220,,9,0.723,470,1326,332,20,141,154,healf102,,Uncle
+Francisco Lindor,lindf101,1993-11-14,Caguas,,P.R.,B,R,71,190,,11,0.817,1535,6086,1664,279,856,588,lindc102,,Father
+Francisco Peña,penaf001,1989-10-12,Santiago,Santiago,D.R.,R,R,74,230,,5,0.559,86,190,41,5,13,8,penar001,Roberto Peña,Nephew
+Francisco Peña,penaf001,1989-10-12,Santiago,Santiago,D.R.,R,R,74,230,,5,0.559,86,190,41,5,13,8,penat001,Tony Peña,Son
+Francisco Peña,penaf001,1989-10-12,Santiago,Santiago,D.R.,R,R,74,230,,5,0.559,86,190,41,5,13,8,penat002,,Brother
+Frank Robinson,robif101,1935-08-31,Beaumont,TX,USA,R,R,73,183,HOF,9,0.971,1022,3424,939,183,587,564,robiw101,,Brother
+Fred Beene,beenf101,1942-11-24,Angleton,TX,USA,B,R,69,155,,7,0.0,115,9,0,0,0,0,beena001,Andy Beene,Uncle
+Fred Kendall,kendf101,1949-01-31,Torrance,CA,USA,R,R,73,185,,12,0.597,877,2576,603,31,244,189,kendj001,Jason Kendall,Father
+Fred McGriff,mcgrf001,1963-10-31,Tampa,FL,USA,L,L,75,200,HOF,19,1.0,2460,8757,2490,493,1550,1305,johnc002,Cliff Johnson,Cousin
+Fred McGriff,mcgrf001,1963-10-31,Tampa,FL,USA,L,L,75,200,HOF,19,1.0,2460,8757,2490,493,1550,1305,mcgrt002,Tug McGraw,Cousin
+Fred Rath,rathf001,1943-09-01,Little Rock,AR,USA,R,R,75,200,,2,0.0,8,3,0,0,0,0,rathf101,,Son
+Fred Whitfield,whitf102,1938-01-07,Vandiver,AL,USA,L,L,73,190,,3,0.623,165,260,56,7,40,28,whita102,Alex White,Brother
+Freddy Peralta,peraf001,1996-06-04,Moca,Espaillat,D.R.,R,R,71,199,,8,0.177,213,84,7,0,2,1,peral001,Luis Peraza,Brother
+Gabe Molina,molig101,1975-05-03,Denver,CO,USA,R,R,71,190,,4,,46,0,0,0,0,0,molit101,,Brother
+Gabriel Guerrero,guerg001,1993-12-11,Nizao,Peravia,D.R.,R,R,75,215,,1,0.5,14,18,3,1,1,0,guerv002,Vladimir Guerrero Jr.,Cousin
+Gabriel Guerrero,guerg001,1993-12-11,Nizao,Peravia,D.R.,R,R,75,215,,1,0.5,14,18,3,1,1,0,guerv001,Vladimir Guerrero,Nephew
+Gabriel Guerrero,guerg001,1993-12-11,Nizao,Peravia,D.R.,R,R,75,215,,1,0.5,14,18,3,1,1,0,guerw001,Wilton Guerrero,Nephew
+Garin Cecchini,ceccg001,1991-04-20,Sulphur,LA,USA,L,R,75,220,,2,0.725,13,35,8,1,4,3,ceccg002,Gavin Cecchini,Brother
+Garrett Mitchell,mitcg101,1998-09-04,Orange,CA,USA,L,R,75,215,,4,0.766,141,390,99,13,40,45,mitcr103,,Brother
+Garry Maddox,maddg002,1949-09-01,Cincinnati,OH,USA,R,R,75,175,,15,0.767,1749,6331,1802,117,754,323,maddm002,Mike Madden,Brother
+Garth Iorg,iorgg001,1954-10-12,Arcata,CA,USA,R,R,71,170,,9,0.639,931,2450,633,20,238,114,iorgd001,Dane Iorg,Brother
+Garvin Alston,alstg001,1971-12-08,Mount Vernon,NY,USA,R,R,74,185,,1,0.0,6,1,0,0,0,0,alstd101,Dell Alston,Cousin
+Gary Bell,bellg001,1936-11-17,San Antonio,TX,USA,R,R,73,196,,2,0.575,71,78,16,0,8,3,bellj003,Jerry Bell,Brother
+Gary Buckels,buckg101,1965-07-22,La Mirada,CA,USA,R,R,72,185,,1,0.0,10,1,0,0,0,0,pomed001,Drew Pomeranz,Great Grandson
+Gary Buckels,buckg101,1965-07-22,La Mirada,CA,USA,R,R,72,185,,1,0.0,10,1,0,0,0,0,pomes001,Stu Pomeranz,Great Grandson
+Gary Green,greeg001,1962-01-14,Pittsburgh,PA,USA,R,R,75,175,,5,0.53,106,180,40,0,11,9,greef101,,Son
+Gary Ignasiak,ignag101,1949-09-01,Mount Clemens,MI,USA,L,L,71,185,,1,,3,0,0,0,0,0,ignam001,Mike Ignasiak,Brother
+Gary Jones,joneg102,1945-06-12,Huntington Park,CA,USA,L,L,72,191,,2,0.0,14,1,0,0,0,0,jones101,Steve Jones,Brother
+Gary Knotts,knotg101,1977-02-12,Decatur,AL,USA,R,R,76,235,,4,0.661,86,7,2,0,0,1,knotf101,,Brother
+Gary Kolb,kolbg101,1940-03-13,Rock Falls,IL,USA,L,R,72,194,,2,0.518,103,156,29,2,9,13,kolbd001,Danny Kolb,Cousin
+Gary Matthews,mattg001,1950-07-05,San Fernando,CA,USA,R,R,74,185,,16,0.817,2033,7147,2011,234,978,940,mattg002,,Father
+Gary Moore,moorg103,1945-02-24,Tulsa,OK,USA,R,L,70,175,,1,0.626,7,16,3,0,0,0,moorg104,,Father
+Gary Rajsich,rajsg001,1954-10-28,Youngstown,OH,USA,L,L,74,210,,4,0.673,149,296,70,3,27,39,rajsd101,Dave Rajsich,Brother
+Gary Roenicke,roeng001,1954-12-05,Covina,CA,USA,R,R,75,205,,12,0.785,1064,2708,670,121,410,406,roenr001,Ron Roenicke,Brother
+Gary Roenicke,roeng001,1954-12-05,Covina,CA,USA,R,R,75,205,,12,0.785,1064,2708,670,121,410,406,roenj001,Josh Roenicke,Father
+Gary Sheffield,shefg001,1968-11-18,Tampa,FL,USA,R,R,71,190,,22,0.996,2576,9217,2689,509,1676,1475,goodd001,Danny Goodwin,Nephew
+Gary Sutherland,suthg101,1944-09-27,Glendale,CA,USA,R,R,72,185,,11,0.64,925,2870,697,23,220,190,suthd102,Darrell Sutherland,Brother
+Gary Varsho,varsg001,1961-06-20,Marshfield,WI,USA,L,R,71,190,,8,0.649,571,837,204,10,84,55,varsd001,Daulton Varsho,Father
+Gary Ward,wardg001,1953-12-06,Los Angeles,CA,USA,R,R,74,195,,12,0.802,1287,4479,1236,130,597,351,wardd002,Duane Ward,Father
+Gavin Cecchini,ceccg002,1993-12-22,Lake Charles,LA,USA,R,R,74,200,,2,0.571,36,83,18,1,9,4,ceccg001,Garin Cecchini,Brother
+Gavin Sheets,sheeg001,1996-04-23,Lutherville,MD,USA,L,L,77,230,,5,0.698,580,1791,423,65,246,158,sheel001,Larry Sheets,Son
+Gaylord Perry,perrg001,1938-09-15,Williamston,NC,USA,R,R,76,205,HOF,16,0.312,569,748,92,6,37,18,dried001,Dan Driessen,Nephew
+Gene Roof,roofg101,1958-01-13,Paducah,KY,USA,B,R,74,180,,3,0.735,48,90,24,0,6,14,roofp101,Phil Roof,Brother
+Gene Roof,roofg101,1958-01-13,Paducah,KY,USA,B,R,74,180,,3,0.735,48,90,24,0,6,14,haase101,Eric Haase,Cousin
+Gene Schall,schag102,1970-06-05,Abington,PA,USA,R,R,75,190,,2,0.718,52,131,33,2,15,18,schaa103,,Brother
+Gene Stone,stong102,1944-01-16,Burbank,CA,USA,L,L,71,190,,1,0.598,18,28,6,0,0,4,upshc101,Cecil Upshaw,Cousin
+George Bell,bellg103,1959-10-21,San Pedro de Macoris,San Pedro de Macorís,D.R.,R,R,73,190,,12,0.785,1587,6123,1702,265,1002,331,bellb001,Buddy Bell,Father
+George Bell,bellg103,1959-10-21,San Pedro de Macoris,San Pedro de Macorís,D.R.,R,R,73,190,,12,0.785,1587,6123,1702,265,1002,331,belld002,Derek Bell,Grandfather
+George Bell,bellg103,1959-10-21,San Pedro de Macoris,San Pedro de Macorís,D.R.,R,R,73,190,,12,0.785,1587,6123,1702,265,1002,331,bellm003,Mike Bell,Grandfather
+George Brett,bretg001,1953-05-15,Glen Dale,WV,USA,L,R,72,185,HOF,21,0.857,2707,10349,3154,317,1596,1096,bretk101,Ken Brett,Brother
+George Soriano,sorig001,1999-03-24,San Pedro de Macoris,San Pedro de Macorís,D.R.,R,R,74,210,,3,,72,0,0,0,0,0,soria001,Alfonso Soriano,Cousin
+George Wright,wrigg101,1958-12-22,Oklahoma City,OK,USA,B,R,71,180,,5,0.706,627,2160,529,42,208,126,wrigh101,,Brother
+George Wright,wrigg101,1958-12-22,Oklahoma City,OK,USA,B,R,71,180,,5,0.706,627,2160,529,42,208,126,wrigs101,Steven Wright,Brother
+Gerald Laird,lairg001,1979-11-13,Westminster,CA,USA,R,R,73,230,,13,0.658,799,2452,597,38,238,193,lairb001,Brandon Laird,Brother
+Gerald Perry,perrg101,1960-10-30,Savannah,GA,USA,L,R,71,180,,13,0.708,1193,3144,832,59,396,328,perrj102,Jim Perry,Brother
+Gerald Williams,willg103,1966-08-10,New Orleans,LA,USA,R,R,74,190,,14,0.815,1168,3059,780,85,365,180,willh103,,Brother
+Geronimo Pena,penag001,1967-03-29,Los Alcarrizos,Distrito Nacional,D.R.,B,R,73,170,,7,0.772,378,1010,265,30,124,112,penaj004,Jose Peña,Father
+Gerrit Cole,coleg001,1990-09-08,Newport Beach,CA,USA,R,R,76,220,,12,0.393,320,251,41,3,15,6,crawb001,Brandon Crawford,Brother-in-Law
+Gil Rondon,rondg101,1953-11-18,Bronx,NY,USA,R,R,74,200,,2,0.572,23,14,4,0,1,0,olivc101,,Nephew
+Gil Rondon,rondg101,1953-11-18,Bronx,NY,USA,R,R,74,200,,2,0.572,23,14,4,0,1,0,olivd101,Darren Oliver,Son
+Glenn Beckert,beckg001,1940-10-12,Pittsburgh,PA,USA,R,R,73,190,,8,0.676,867,3341,971,13,231,176,flets001,Scott Fletcher,Son-in-Law
+Glenn Sparkman,sparg801,1992-05-11,Ganado,TX,USA,R,R,74,215,,4,0.0,52,2,0,0,0,0,sparj801,Joe Sparma,Son
+Gleyber Torres,torrg101,1996-12-13,Caracas,Distrito Capital,Venezuela,R,R,73,205,,8,0.771,1033,3813,1006,154,515,418,torrr102,Rusty Torres,Son
+Grae Kessinger,kessg001,1997-08-25,Oxford,MS,USA,R,R,73,204,,2,0.456,49,61,8,1,1,8,kessd101,Don Kessinger,Grandson
+Grae Kessinger,kessg001,1997-08-25,Oxford,MS,USA,R,R,73,204,,2,0.456,49,61,8,1,1,8,kessk001,Keith Kessinger,Nephew
+Graig Nettles,nettg001,1944-08-20,San Diego,CA,USA,L,R,72,180,,21,0.75,2697,8983,2224,390,1314,1088,nettj101,Jim Nettles,Brother
+Grant McCray,mccrg001,2000-12-07,Billings,MT,USA,L,R,73,190,,2,0.575,59,146,27,5,12,8,mccrr001,Rodney McCray,Son
+Greg Booker,bookg001,1960-06-22,Lynchburg,VA,USA,R,R,78,230,,8,0.435,161,23,4,0,1,0,bookb101,Buddy Booker,Related To
+Greg Booker,bookg001,1960-06-22,Lynchburg,VA,USA,R,R,78,230,,8,0.435,161,23,4,0,1,0,mckej801,Jim McKee,Son-in-Law
+Greg Litton,littg801,1964-07-13,New Orleans,LA,USA,R,R,72,175,,6,0.648,374,809,195,13,97,58,littb001,Bryan Little,Brother
+Greg Mahlberg,mahlg001,1952-08-08,Milwaukee,WI,USA,R,R,70,180,,2,0.478,8,18,2,1,1,2,mahlt001,Tyler Mahle,Brother
+Greg Smith,smitg101,1967-04-05,Baltimore,MD,USA,B,R,71,170,,3,0.538,27,52,11,0,7,2,smitq101,,Brother
+Greg Vaughn,vaugg001,1965-07-03,Sacramento,CA,USA,R,R,72,195,,15,0.878,1731,6103,1475,355,1072,865,vaugm001,Mo Vaughn,Cousin
+Greg Vaughn,vaugg001,1965-07-03,Sacramento,CA,USA,R,R,72,195,,15,0.878,1731,6103,1475,355,1072,865,roysj001,Jerry Royster,Cousin
+Greg Walker,walkg001,1959-10-06,Douglas,GA,USA,L,R,75,205,,9,0.781,855,2864,746,113,444,268,spilh001,Harry Spilman,Cousin
+Gregg Jefferies,jeffg101,1967-08-01,Burlingame,CA,USA,B,R,71,175,,14,0.846,1465,5520,1593,126,663,472,jeffh101,,Brother
+Gregg Zaun,zaung001,1971-04-14,Glendale,CA,USA,B,R,70,170,,16,0.855,1232,3489,878,88,446,479,dempr001,Rick Dempsey,Nephew
+Griffin Conine,conig001,1997-07-11,Plantation,FL,USA,L,R,73,210,,2,0.755,54,161,42,5,20,13,conij001,Jeff Conine,Son
+Guillermo Garcia,garcg002,1972-04-04,Santiago,Santiago,D.R.,R,R,75,215,,2,0.639,16,40,8,2,4,2,garcd801,Danny Garcia,Grandson
+Gus Varland,varlg001,1996-11-06,Maplewood,MN,USA,L,R,73,213,,2,,42,0,0,0,0,0,varll001,Louie Varland,Brother
+Gustavo Chacin,chacg001,1980-12-04,Maracaibo,Zulia,Venezuela,L,L,71,205,,5,0.625,102,8,1,1,1,0,narrj001,Jerry Narron,Cousin
+Guy Hoffman,hoffg001,1956-07-09,Ottawa,IL,USA,L,L,69,175,,6,0.245,138,60,6,0,6,2,hofft001,Trevor Hoffman,Brother
+Hagen Danner,dannh101,1998-09-30,Newport Beach,CA,USA,R,R,73,215,,1,,1,0,0,0,0,0,danni101,,Brother
+Hal Breeden,breeh101,1944-06-28,Albany,GA,USA,R,L,74,200,,5,0.734,273,608,148,21,76,69,breed101,Danny Breeden,Brother
+Hal Lanier,lanih101,1942-07-04,Denton,NC,USA,R,R,74,180,,6,0.51,639,1814,402,3,127,78,lanim101,,Son
+Hal McRae,mcrah001,1945-07-10,Avon Park,FL,USA,R,R,71,180,,19,0.806,2084,7218,2091,191,1097,648,mcrab001,Brian McRae,Father
+Hank Aaron,aaroh101,1934-02-05,Mobile,AL,USA,R,R,72,180,HOF,9,0.906,1179,4081,1153,274,756,600,aarot101,Tommie Aaron,Brother
+Hank Allen,alleh104,1940-07-23,Wampum,PA,USA,R,R,72,190,,5,0.685,264,558,132,2,34,33,alled101,Dick Allen,Brother
+Hank Allen,alleh104,1940-07-23,Wampum,PA,USA,R,R,72,190,,5,0.685,264,558,132,2,34,33,aller101,Ron Allen,Brother
+Hank Webb,webbh101,1950-05-21,Copiague,NY,USA,R,R,75,175,,6,0.456,55,40,8,0,4,3,webbr001,Ryan Webb,Father
+Harold Reynolds,reynh001,1960-11-26,Eugene,OR,USA,B,R,71,165,,12,0.668,1374,4782,1233,21,353,480,reynd101,Don Reynolds,Brother
+Harry Spilman,spilh001,1954-07-18,Albany,GA,USA,L,R,73,180,,12,0.83,563,810,192,18,117,81,walkg001,Greg Walker,Cousin
+Hawk Taylor,taylh102,1939-04-03,Metropolis,IL,USA,R,R,73,187,,2,0.638,121,144,33,3,27,12,taylb106,Bob Taylor,Nephew
+Hayden Penn,pennh101,1984-10-13,La Jolla,CA,USA,R,R,75,200,,4,0.667,33,1,0,0,0,2,colle102,,Father-in-Law
+Hector Wagner,wagnh101,1968-11-26,San Juan de la Maguana,San Juan,D.R.,R,R,75,185,,2,,7,0,0,0,0,0,wagnb103,,Brother
+Heliot Ramos,ramoh002,1999-09-07,Humacao,,P.R.,R,R,73,188,,4,0.737,312,1171,299,44,143,95,ramoh001,Henry Ramos,Brother
+Henry Blanco,blanh101,1971-08-29,Caracas,Distrito Capital,Venezuela,R,R,71,220,,16,0.674,971,2761,615,72,298,254,blant101,Tony Blanco,Brother
+Henry Cruz,cruzh101,1952-02-27,Christiansted,St. Croix,U.S. Virgin Islands,L,L,72,175,,4,0.652,171,280,64,8,34,25,cruzj001,Jose Cruz,Brother
+Henry Cruz,cruzh101,1952-02-27,Christiansted,St. Croix,U.S. Virgin Islands,L,L,72,175,,4,0.652,171,280,64,8,34,25,cruzj004,Julio Cruz,Uncle
+Henry Cruz,cruzh101,1952-02-27,Christiansted,St. Croix,U.S. Virgin Islands,L,L,72,175,,4,0.652,171,280,64,8,34,25,cruzt101,Tommy Cruz,Brother
+Henry Ramos,ramoh001,1992-04-15,Maunabo,,P.R.,B,R,72,215,,2,0.619,41,124,28,1,13,15,ramoh002,Heliot Ramos,Brother
+Herbert Perry,perrh001,1969-09-15,Live Oak,FL,USA,R,R,74,210,,9,0.9,529,1696,461,55,246,128,perrc001,Chan Perry,Brother
+Herman Hill,hillh104,1945-10-12,Tuskegee,AL,USA,L,R,74,190,,2,0.167,43,24,2,0,0,0,hillb102,Bobby Hill,Brother
+Howard Farmer,farmh001,1966-11-18,Gary,IN,USA,R,R,75,185,,1,0.8,6,5,2,0,0,0,farmm001,Mike Farmer,Brother
+Hubie Brooks,brooh001,1956-09-24,Los Angeles,CA,USA,R,R,72,178,,15,0.717,1645,5974,1608,149,824,387,moord001,Donnie Moore,Cousin
+Hunter Harvey,harvh001,1994-12-09,Catawba,NC,USA,R,R,74,225,,7,,182,0,0,0,0,0,harvb001,Bryan Harvey,Son
+Ian Desmond,desmi001,1985-09-20,Sarasota,FL,USA,R,R,75,217,,11,0.742,1478,5442,1432,181,711,387,roenj001,Josh Roenicke,Brother-in-Law
+Ike Brookens,brooi101,1949-01-03,Chambersburg,PA,USA,R,R,77,170,,1,,3,0,0,0,0,0,broot001,Tom Brookens,Cousin
+Ike Davis,davii001,1987-03-22,Edina,MN,USA,L,L,76,220,,7,0.876,667,2076,496,81,291,294,davir001,Ron Davis,Son
+Irving Falu,falui001,1983-06-06,Hato Rey,,P.R.,B,R,69,185,,3,0.717,47,119,33,0,8,8,alicl001,Luis Alicea,Cousin
+Ivan Rodriguez,rodri001,1971-11-27,Manati,,P.R.,R,R,69,205,HOF,21,0.853,2543,9592,2844,311,1332,513,rodrd001,Dereck Rodriguez,Father
+J. C. Martin,martj001,1936-12-13,Axton,VA,USA,L,R,74,188,,5,0.609,256,673,149,10,80,70,martb104,Buck Martinez,Son
+J. D. Drew,drewj001,1975-11-20,Tallahassee,FL,USA,L,R,73,200,,14,0.873,1566,5173,1437,242,795,862,drews001,Stephen Drew,Brother
+J. D. Drew,drewj001,1975-11-20,Tallahassee,FL,USA,L,R,73,200,,14,0.873,1566,5173,1437,242,795,862,drewt001,Tim Drew,Brother
+J. J. Thobe,thobj001,1970-11-19,Covington,KY,USA,R,R,78,200,,1,,4,0,0,0,0,0,thobt001,Tom Thobe,Brother
+J. R. House,housj103,1979-11-11,Charleston,WV,USA,R,R,72,215,,5,0.573,32,60,10,3,4,1,harrs105,,Brother-in-Law
+J. R. House,housj103,1979-11-11,Charleston,WV,USA,R,R,72,215,,5,0.573,32,60,10,3,4,1,harrv104,,Brother-in-Law
+J. R. Phillips,philj003,1970-04-29,West Covina,CA,USA,L,L,74,205,,7,0.754,242,501,94,23,67,38,philk001,Kyle Phillips,Brother
+JT Riddle,riddj101,1991-10-12,Frankfort,KY,USA,L,R,73,190,,6,0.616,252,745,166,19,80,39,ridde101,,Brother
+Jace Jung,jungj002,2000-10-04,San Antonio,TX,USA,L,R,72,205,,2,0.546,55,126,24,0,6,22,jungj001,Josh Jung,Brother
+Jack Billingham,billj101,1943-02-21,Orlando,FL,USA,R,R,76,195,,13,0.277,476,559,62,0,23,27,mathc102,,Cousin
+Jack Billingham,billj101,1943-02-21,Orlando,FL,USA,R,R,76,195,,13,0.277,476,559,62,0,23,27,mathh101,,Cousin
+Jack Clark,clarj102,1955-11-10,New Brighton,PA,USA,R,R,74,175,,18,0.854,1994,6847,1826,340,1180,1262,clarw102,Will Clark,Brother
+Jack Clark,clarj102,1955-11-10,New Brighton,PA,USA,R,R,74,175,,18,0.854,1994,6847,1826,340,1180,1262,hackm101,,Cousin
+Jack Clark,clarj102,1955-11-10,New Brighton,PA,USA,R,R,74,175,,18,0.854,1994,6847,1826,340,1180,1262,hackw101,,Cousin
+Jack Clark,clarj102,1955-11-10,New Brighton,PA,USA,R,R,74,175,,18,0.854,1994,6847,1826,340,1180,1262,clard102,Dave Clark,Brother
+Jack Dreyer,dreyj001,1999-02-27,Salt Lake City,UT,USA,R,L,74,205,,1,,67,0,0,0,0,0,dreys001,Steve Dreyer,Son
+Jack Leiter,leitj001,2000-04-21,Plantation,FL,USA,R,R,73,205,,2,0.0,39,1,0,0,0,0,leita001,Al Leiter,Son
+Jack Leiter,leitj001,2000-04-21,Plantation,FL,USA,R,R,73,205,,2,0.0,39,1,0,0,0,0,leitm001,Mark Leiter,Nephew
+Jack Leiter,leitj001,2000-04-21,Plantation,FL,USA,R,R,73,205,,2,0.0,39,1,0,0,0,0,leitm002,Mark Leiter Jr.,Cousin
+Jack Lind,lindj002,1946-06-08,Denver,CO,USA,B,R,72,170,,2,0.427,26,37,5,0,1,5,conco001,Onix Concepcion,Cousin
+Jack Wilson,wilsj006,1977-12-29,Westlake Village,CA,USA,R,R,72,200,,12,0.739,1370,4890,1294,61,426,270,wilsj002,Jim Wilson,Son
+Jackie Brown,browj109,1943-05-31,Holdenville,OK,USA,R,R,73,195,,7,0.272,214,84,11,0,2,1,browp101,Paul Brown,Brother
+Jackie Brown,browj109,1943-05-31,Holdenville,OK,USA,R,R,73,195,,7,0.272,214,84,11,0,2,1,browd801,Dusty Brown,Uncle
+Jackie Hernandez,hernj004,1940-09-11,Central Tinguaro,Matanzas,Cuba,R,R,71,165,,6,0.536,525,1423,301,12,115,92,hernf001,Fernando Hernandez,Son
+Jackson Wolf,wolfj901,1999-04-22,Gahanna,OH,USA,L,L,79,205,,1,,1,0,0,0,0,0,wolfr001,Randy Wolf,Brother
+Jaime Navarro,navaj101,1967-03-27,Bayamon,,P.R.,R,R,76,210,,12,0.34,361,152,22,0,10,1,navaj001,Julio Navarro,Father
+Jaime Schultz,schuj103,1991-06-20,Albany,NY,USA,R,R,70,205,,2,,26,0,0,0,0,0,schuj101,Jeff Schulz,Son
+Jake Dunning,dunnj001,1988-08-12,Fort Stewart,GA,USA,R,R,76,190,,2,,30,0,0,0,0,0,dunnd001,Dane Dunning,Brother
+Jake Esch,eschj101,1990-03-27,St. Paul,MN,USA,R,R,75,205,,2,0.4,4,5,1,0,0,0,eschl101,,Father
+Jake Westbrook,westj101,1977-09-29,Athens,GA,USA,R,R,75,210,,13,0.385,319,169,22,1,14,13,westw102,,Brother
+Jake Woods,woodj108,1981-09-03,Fresno,CA,USA,L,L,73,190,,4,,84,0,0,0,0,0,woodj104,Jason Wood,Father
+James McCann,mccaj002,1990-06-13,Santa Barbara,CA,USA,R,R,74,232,,12,0.677,961,3165,765,97,390,202,mccaj003,Joe McCarthy,Brother
+Jamie McAndrew,mcanj101,1967-09-02,Williamsport,PA,USA,R,R,74,190,,2,,15,0,0,0,0,0,mcanj001,Jim McAndrew,Father
+Jamie Walker,walkj101,1971-07-01,McMinnville,TN,USA,L,L,74,190,,10,,545,0,0,0,0,0,walkj102,Josh Walker,Cousin
+Jared Fernandez,fernj101,1972-02-02,Salt Lake City,UT,USA,R,R,74,223,,5,0.232,37,21,2,0,1,1,fernr101,Ryan Fernandez,Brother
+Jared Sandberg,sandj001,1978-03-02,Olympia,WA,USA,R,R,75,185,,3,0.703,196,630,139,25,92,65,sandr001,Reggie Sanders,Nephew
+Jarred Cosart,cosaj001,1990-05-25,League City,TX,USA,R,R,75,206,,5,0.343,75,58,7,0,1,0,donne101,,Grandson
+Jarrod Parker,parkj101,1988-11-24,Fort Wayne,IN,USA,R,R,73,195,,3,0.375,62,8,1,0,0,0,parkd102,Dave Parker,Brother
+Jason Alexander,alexj001,1993-03-01,Windsor,CA,USA,R,R,75,200,,2,,36,0,0,0,0,0,alexs001,Scott Alexander,Brother
+Jason Childers,chilj001,1975-01-13,Statesboro,GA,USA,R,R,72,160,,1,,5,0,0,0,0,0,chilm001,Matt Childers,Brother
+Jason Delay,delaj101,1995-03-07,Plano,TX,USA,R,R,71,200,,3,0.61,134,337,78,2,35,26,bautd001,Danny Bautista,Step Father
+Jason Giambi,giamj001,1971-01-08,West Covina,CA,USA,L,R,75,240,,20,0.956,2260,7267,2010,440,1441,1366,giamj002,Jeremy Giambi,Brother
+Jason Grilli,grilj001,1976-11-11,Royal Oak,MI,USA,R,R,77,235,,15,0.6,595,15,3,1,3,0,grils101,Steve Grilli,Son
+Jason Hirsh,hirsj901,1982-02-20,Santa Monica,CA,USA,R,R,80,250,,3,0.139,32,50,3,0,2,1,hirsm901,,Brother
+Jason Kendall,kendj001,1974-06-26,San Diego,CA,USA,R,R,72,181,,15,0.783,2085,7627,2195,75,744,721,kendf101,Fred Kendall,Son
+Jason Roach,roacj101,1976-04-20,Kinston,NC,USA,R,R,76,190,,1,2.0,2,2,2,0,0,0,roacm102,,Brother
+Jason Ryan,ryanj001,1976-01-21,Long Branch,NJ,USA,B,R,75,185,,2,,24,0,0,0,0,0,madje101,,Nephew
+Jason Shiell,shiej002,1976-10-19,Savannah,GA,USA,R,R,72,180,,3,0.2,24,4,0,0,0,1,rowaa001,Aaron Rowand,Cousin
+Jason Stanford,stanj103,1977-01-23,Tucson,AZ,USA,L,L,74,200,,3,0.0,23,2,0,0,0,0,stanb102,Bob Stanley,Half Brother
+Jason Wheeler,wheej001,1990-10-27,Torrance,CA,USA,L,L,78,255,,1,,2,0,0,0,0,0,wheer001,Ryan Wheeler,Brother
+Jason Wood,woodj104,1969-12-16,San Bernardino,CA,USA,R,R,74,200,,5,0.677,153,200,49,5,36,15,woodj108,Jake Woods,Son
+Jay Bell,bellj103,1965-12-11,Eglin AFB,FL,USA,R,R,73,180,,18,0.759,2063,7398,1963,195,860,853,bellf103,,Brother
+Jay Franklin,franj001,1953-03-16,Arlington,VA,USA,R,R,74,180,,1,0.0,3,1,0,0,0,0,pignj101,,Related To
+Jay Pettibone,pettj102,1957-06-21,Mount Clemens,MI,USA,R,R,76,182,,1,,4,0,0,0,0,0,pettj001,Joe Pettini,Father
+Jay Sborz,sborj001,1985-01-24,Washington,DC,USA,R,R,76,210,,1,,1,0,0,0,0,0,sborj002,Josh Sborz,Brother
+Jayson Durocher,duroj001,1974-08-18,Hartford,CT,USA,R,R,75,195,,2,0.0,45,2,0,0,0,0,durol101,,Cousin
+Jayson Werth,wertj001,1979-05-20,Springfield,IL,USA,R,R,77,235,,15,0.816,1583,5484,1465,229,799,764,schod001,Dick Schofield,Nephew
+Jayson Werth,wertj001,1979-05-20,Springfield,IL,USA,R,R,77,235,,15,0.816,1583,5484,1465,229,799,764,schod101,,Grandson
+Jayson Werth,wertj001,1979-05-20,Springfield,IL,USA,R,R,77,235,,15,0.816,1583,5484,1465,229,799,764,wertd101,Don Wert,Step Son
+Jazz Chisholm Jr.,chisj101,1998-02-01,Nassau,New Providence,Bahamas,L,R,71,184,,6,0.981,579,2109,522,108,308,197,chise101,,Brother
+Jeff Bailey,bailj101,1978-11-19,Longview,WA,USA,R,R,74,200,,3,0.774,56,136,31,6,16,19,baile101,,Brother
+Jeff Burroughs,burrj001,1951-03-07,Long Beach,CA,USA,R,R,73,200,,16,0.795,1689,5536,1443,240,882,831,burrs001,Sean Burroughs,Father
+Jeff Conine,conij001,1966-06-27,Tacoma,WA,USA,R,R,73,205,,17,0.927,2024,6957,1982,214,1071,671,conig001,Griffin Conine,Father
+Jeff DaVanon,davaj101,1973-12-08,San Diego,CA,USA,B,R,72,185,,8,0.787,528,1288,333,33,150,185,davaj001,Jerry DaVanon,Father
+Jeff Darwin,darwj001,1969-07-06,Sherman,TX,USA,R,R,75,180,,3,,38,0,0,0,0,0,darwd001,Danny Darwin,Brother
+Jeff Ferrell,ferrj101,1990-11-23,Charlotte,NC,USA,R,R,76,205,,2,,20,0,0,0,0,0,ferrc101,,Brother
+Jeff Frazier,frazj001,1982-08-10,Point Pleasant,NJ,USA,R,R,75,195,,1,0.511,9,23,5,0,1,1,frazt001,Todd Frazier,Brother
+Jeff Granger,granj101,1971-12-16,San Pedro,CA,USA,R,L,76,200,,4,,27,0,0,0,0,0,browd004,Darrell Brown,Uncle
+Jeff Holly,hollj003,1953-03-01,San Pedro,CA,USA,L,L,77,210,,3,,39,0,0,0,0,0,hollm001,Matt Holliday,Son
+Jeff Kubenka,kubej002,1974-08-24,Weimar,TX,USA,R,L,74,191,,2,2.0,12,1,1,0,0,0,tonkm001,Michael Tonkin,Brother-in-Law
+Jeff Kunkel,kunkj001,1962-03-25,West Palm Beach,FL,USA,R,R,74,180,,8,0.614,357,867,192,18,73,37,kunkb101,,Son
+Jeff Manship,mansj101,1985-01-16,San Antonio,TX,USA,R,R,74,205,,8,0.0,157,10,0,0,0,0,mansm101,,Brother
+Jeff Manship,mansj101,1985-01-16,San Antonio,TX,USA,R,R,74,205,,8,0.0,157,10,0,0,0,0,manst101,,Brother
+Jeff McKnight,mcknj001,1963-02-18,Conway,AR,USA,B,R,72,170,,6,0.588,218,404,94,5,34,28,mcknj101,,Son
+Jeff Parrett,parrj101,1961-08-26,Indianapolis,IN,USA,R,R,76,185,,10,0.783,491,38,4,0,1,3,parrt101,,Brother
+Jeff Robinson,robij103,1960-12-13,Santa Ana,CA,USA,R,R,76,195,,9,0.47,455,161,22,2,10,3,bookr001,Rod Booker,Related To
+Jeff Russell,russj003,1961-09-02,Cincinnati,OH,USA,R,R,76,200,,14,0.403,591,79,11,1,10,5,russj001,John Russell,Son
+Jeff Russell,russj003,1961-09-02,Cincinnati,OH,USA,R,R,76,200,,14,0.403,591,79,11,1,10,5,wittb001,Bobby Witt,Son-in-Law
+Jeff Russell,russj003,1961-09-02,Cincinnati,OH,USA,R,R,76,200,,14,0.403,591,79,11,1,10,5,wittb002,Bobby Witt Jr.,Brother-in-Law
+Jeff Schulz,schuj101,1961-06-02,Evansville,IN,USA,L,R,73,190,,3,0.631,40,78,19,0,7,6,schuj103,Jaime Schultz,Father
+Jeff Sellers,sellj001,1964-05-11,Compton,CA,USA,R,R,73,175,,4,,61,0,0,0,0,0,sellj002,Justin Sellers,Father
+Jeff Shaw,shawj001,1966-07-07,Washington Court House,OH,USA,R,R,74,185,,12,0.246,633,38,3,0,0,4,shawt001,Travis Shaw,Father
+Jeff Weaver,weavj003,1976-08-22,Northridge,CA,USA,R,R,77,200,,11,0.572,365,208,43,0,13,6,weavj002,Jim Weaver,Brother
+Jeff Zimmerman,zimmj002,1972-08-09,Kelowna,BC,CAN,R,R,73,200,,3,,196,0,0,0,0,0,zimmj001,Jerry Zimmerman,Brother
+Jemile Weeks,weekj001,1987-01-26,Orlando,FL,USA,B,R,69,170,,6,0.697,260,955,243,4,62,78,weekr001,Rickie Weeks,Brother
+Jerald Clark,clarj103,1963-08-10,Crockett,TX,USA,R,R,76,200,,7,0.709,516,1609,414,44,208,83,clarf101,,Brother
+Jeremy Giambi,giamj002,1974-09-30,San Jose,CA,USA,L,L,72,185,,6,1.014,510,1417,372,52,209,251,giamj001,Jason Giambi,Brother
+Jeromy Burnitz,burnj901,1969-04-15,Westminster,CA,USA,L,R,72,190,,14,0.916,1694,5710,1447,315,981,739,burnt101,Todd Burns,Brother
+Jerry Bell,bellj003,1947-10-06,Old Hickory,TN,USA,B,R,76,190,,4,0.142,69,14,1,0,0,0,bellg001,Gary Bell,Brother
+Jerry DaVanon,davaj001,1945-08-21,Oceanside,CA,USA,R,R,71,175,,8,0.767,262,499,117,3,50,68,davaj101,Jeff DaVanon,Son
+Jerry Don Gleaton,gleaj102,1957-09-14,Brownwood,TX,USA,L,L,75,205,,12,0.333,307,2,0,0,0,1,gleab102,,Brother
+Jerry Hairston,hairj002,1952-02-16,Birmingham,AL,USA,B,R,70,170,,14,0.767,859,1699,438,30,205,282,hairs001,Scott Hairston,Brother
+Jerry Hairston,hairj002,1952-02-16,Birmingham,AL,USA,B,R,70,170,,14,0.767,859,1699,438,30,205,282,hairj001,John Hairston,Son
+Jerry Hairston,hairj002,1952-02-16,Birmingham,AL,USA,B,R,70,170,,14,0.767,859,1699,438,30,205,282,hairj101,,Nephew
+Jerry Hairston,hairj002,1952-02-16,Birmingham,AL,USA,B,R,70,170,,14,0.767,859,1699,438,30,205,282,hairs101,,Grandson
+Jerry Johnson,johnj107,1943-12-03,Miami,FL,USA,R,R,75,200,,10,0.372,365,122,15,0,4,5,johnd107,Dave Johnson,Brother
+Jerry Kenney,kennj106,1945-06-30,St. Louis,MO,USA,L,R,73,170,,5,0.618,445,1311,307,6,98,174,kennj101,John Kennedy,Brother
+Jerry Manuel,manuj101,1953-12-23,Hahira,GA,USA,B,R,72,165,,5,0.498,96,127,19,3,13,10,whitr001,Roy White,Father-in-Law
+Jerry Narron,narrj001,1956-01-15,Goldsboro,NC,USA,L,R,75,205,,8,0.589,392,840,177,21,96,67,narrj801,,Brother
+Jerry Narron,narrj001,1956-01-15,Goldsboro,NC,USA,L,R,75,205,,8,0.589,392,840,177,21,96,67,chacg001,Gustavo Chacin,Cousin
+Jerry Narron,narrj001,1956-01-15,Goldsboro,NC,USA,L,R,75,205,,8,0.589,392,840,177,21,96,67,narrs101,,Nephew
+Jerry Royster,roysj001,1952-10-18,Sacramento,CA,USA,R,R,72,165,,16,0.686,1428,4208,1049,40,352,411,vaugg001,Greg Vaughn,Cousin
+Jerry Stephenson,stepj103,1943-10-06,Detroit,MI,USA,L,R,74,185,,3,0.702,28,18,6,0,2,1,stepj101,John Stephenson,Son
+Jerry White,whitj103,1952-08-23,Shirley,MA,USA,B,R,70,164,,11,0.761,646,1196,303,21,109,148,white101,Ernie Whitt,Nephew
+Jerry Zimmerman,zimmj001,1934-09-21,Omaha,NE,USA,R,R,74,185,,1,0.313,24,45,5,0,2,3,zimmj002,Jeff Zimmerman,Brother
+Jesse Barfield,barfj001,1959-10-29,Joliet,IL,USA,R,R,73,200,,12,0.88,1428,4759,1219,241,716,551,barfj003,John Barfield,Father
+Jesus Alou,alouj101,1942-03-24,Bajos de Haina,San Cristóbal,D.R.,R,R,74,190,,10,0.696,867,2522,700,14,242,89,aloum101,Moises Alou,Brother
+Jesus Alou,alouj101,1942-03-24,Bajos de Haina,San Cristóbal,D.R.,R,R,74,190,,10,0.696,867,2522,700,14,242,89,sosaj101,Jose Sosa,Cousin
+Jesus Alou,alouj101,1942-03-24,Bajos de Haina,San Cristóbal,D.R.,R,R,74,190,,10,0.696,867,2522,700,14,242,89,aloum001,Matty Alou,Uncle
+Jesus Alou,alouj101,1942-03-24,Bajos de Haina,San Cristóbal,D.R.,R,R,74,190,,10,0.696,867,2522,700,14,242,89,rojam001,Minnie Rojas,Uncle
+Jesus Alou,alouj101,1942-03-24,Bajos de Haina,San Cristóbal,D.R.,R,R,74,190,,10,0.696,867,2522,700,14,242,89,alouf101,Felipe Alou,Brother
+Jesus Colome,coloj001,1977-12-23,San Pedro de Macoris,San Pedro de Macorís,D.R.,R,R,74,240,,10,0.0,341,2,0,0,0,0,coloa001,Alex Colome,Uncle
+Jim Adduci,adduj001,1959-08-09,Chicago,IL,USA,L,L,77,200,,4,0.568,70,144,34,1,15,2,adduj002,,Father
+Jim Britton,britj001,1944-03-25,North Tonawanda,NY,USA,R,R,77,225,,3,0.294,74,51,7,0,0,0,britj002,Jorge Brito,Brother
+Jim Bullinger,bullj001,1965-08-21,New Orleans,LA,USA,R,R,74,185,,7,0.563,188,165,31,4,19,13,bullk001,Kirk Bullinger,Brother
+Jim Campbell,campj105,1943-01-10,Hartsville,SC,USA,L,R,72,205,,1,0.462,13,13,3,0,1,0,campa101,,Son
+Jim Clark,clarj002,1947-04-30,Kansas City,KS,USA,R,R,73,190,,1,0.528,13,18,3,0,0,2,clarp001,Phil Clark,Brother
+Jim Crawford,crawj002,1950-09-29,Chicago,IL,USA,L,L,75,200,,5,0.667,181,30,8,0,3,3,crawc002,Carlos Crawford,Cousin
+Jim Farr,farrj001,1956-05-18,Waverly,NY,USA,R,R,73,195,,1,,5,0,0,0,0,0,farrl001,Luke Farrell,Father
+Jim Hannan,hannj104,1939-01-07,Jersey City,NJ,USA,R,R,75,205,,4,0.231,130,135,13,0,3,5,hannl102,,Father
+Jim Maloney,maloj901,1940-06-02,Fresno,CA,USA,L,R,74,190,,4,0.653,88,137,30,5,12,9,malol101,,Father
+Jim McAndrew,mcanj001,1944-01-11,Lost Nation,IA,USA,R,R,74,185,,7,0.314,162,201,20,0,9,20,mcanj101,Jamie McAndrew,Son
+Jim McKee,mckej801,1947-02-01,Columbus,OH,USA,R,R,79,215,,2,0.0,17,4,0,0,0,0,bookg001,Greg Booker,Father-in-Law
+Jim Morrison,morrj105,1952-09-23,Pensacola,FL,USA,R,R,71,175,,12,0.887,1089,3375,876,112,435,213,morrp101,,Brother
+Jim Nettles,nettj101,1947-03-02,San Diego,CA,USA,L,L,72,186,,6,0.644,240,587,129,16,57,70,nettg001,Graig Nettles,Brother
+Jim Paciorek,pacij001,1960-06-07,Detroit,MI,USA,R,R,75,203,,1,0.639,48,101,23,2,10,12,pacij101,,Brother
+Jim Paciorek,pacij001,1960-06-07,Detroit,MI,USA,R,R,75,203,,1,0.639,48,101,23,2,10,12,pacit001,Tom Paciorek,Brother
+Jim Perry,perrj102,1935-10-30,Williamston,NC,USA,B,R,76,190,,8,0.458,289,395,74,3,24,16,perrg101,Gerald Perry,Brother
+Jim Sadowski,sadoj101,1951-08-07,Pittsburgh,PA,USA,R,R,75,195,,1,0.5,4,1,0,0,0,1,sadob102,,Nephew
+Jim Sadowski,sadoj101,1951-08-07,Pittsburgh,PA,USA,R,R,75,195,,1,0.5,4,1,0,0,0,1,sadoe101,,Nephew
+Jim Sadowski,sadoj101,1951-08-07,Pittsburgh,PA,USA,R,R,75,195,,1,0.5,4,1,0,0,0,1,sadot101,,Nephew
+Jim Shellenback,shelj001,1943-11-18,Riverside,CA,USA,L,L,74,200,,7,0.315,158,98,13,0,7,3,harrj002,John Harrell,Uncle
+Jim Spencer,spenj101,1947-07-30,Hanover,PA,USA,L,L,74,195,,15,0.783,1553,4908,1227,146,599,407,spenb101,Bob Spence,Grandson
+Jim Tyrone,tyroj101,1949-01-29,Alice,TX,USA,R,R,73,185,,4,0.609,177,405,92,8,32,32,tyrow101,Wayne Tyrone,Brother
+Jim Weaver,weavj002,1939-02-19,Lancaster,PA,USA,L,L,72,178,,1,0.0,14,1,0,0,0,0,weavj003,Jeff Weaver,Brother
+Jim Williams,willj107,1947-04-29,Zachary,LA,USA,R,R,74,190,,2,0.649,24,39,11,0,2,4,willb801,Bernie Williams,Father
+Jim Wilson,wilsj002,1960-12-29,Corvallis,OR,USA,R,R,75,230,,2,0.488,9,22,5,0,4,1,wilsj006,Jack Wilson,Father
+Jim Wright,wrigj002,1950-12-21,Reed City,MI,USA,R,R,73,165,,2,,35,0,0,0,0,0,wrigc102,Clyde Wright,Son
+Jimmy Rollins,rollj001,1978-11-27,Oakland,CA,USA,B,R,67,175,,17,0.743,2275,9294,2455,231,936,813,tarat001,Tony Tarasco,Cousin
+Joc Pederson,pedej001,1992-04-21,Palo Alto,CA,USA,L,L,73,220,,12,0.877,1368,3952,935,218,575,531,pedes001,Stu Pederson,Son
+Jody Davis,davij001,1956-11-12,Gainesville,GA,USA,R,R,76,192,,10,0.773,1082,3585,877,127,490,333,daviw001,Willie Davis,Cousin
+Joe Ausanio,ausaj001,1965-12-09,Kingston,NY,USA,R,R,73,205,,2,,41,0,0,0,0,0,rungp001,Paul Runge,Half Brother
+Joe Beckwith,beckj104,1955-01-28,Opelika,AL,USA,L,R,75,200,,7,0.153,229,19,1,0,0,1,becks101,,Brother
+Joe Boyle,boylj102,1999-08-14,O'Fallon,MD,USA,R,R,79,240,,3,,29,0,0,0,0,0,boyle101,,Brother
+Joe Coleman,colej101,1947-02-03,Boston,MA,USA,R,R,75,175,,12,0.302,454,417,47,0,20,29,colej102,,Father
+Joe Coleman,colej101,1947-02-03,Boston,MA,USA,R,R,75,175,,12,0.302,454,417,47,0,20,29,colec001,Chris Coletta,Grandfather
+Joe Crawford,crawj901,1970-05-02,Gainesville,FL,USA,L,L,75,225,,1,0.0,19,11,0,0,0,0,craws901,Steve Crawford,Son
+Joe Dillon,dillj101,1975-08-02,Modesto,CA,USA,R,R,74,210,,4,0.722,137,217,57,3,19,22,dillp102,,Brother
+Joe Dunand,dunaj001,1995-09-20,Miami,FL,USA,R,R,74,205,,1,1.064,3,10,3,1,1,0,rodra001,Aurelio Rodriguez,Nephew
+Joe Gibbon,gibbj103,1935-04-10,Hickory,MS,USA,R,L,76,200,,5,0.0,182,13,0,0,0,0,gibbw101,,Brother
+Joe Gilbert,gilbj102,1952-04-20,Jasper,TX,USA,R,L,73,167,,2,0.166,43,5,0,0,0,1,gilbh101,,Brother
+Joe Grahe,grahj101,1967-08-14,West Palm Beach,FL,USA,R,R,73,196,,7,0.719,187,19,6,0,2,1,grahp101,,Son
+Joe Henderson,hendj102,1946-07-04,Lake Cormorant,MS,USA,L,R,74,195,,3,0.0,16,2,0,0,0,0,hendd001,Dave Henderson,Uncle
+Joe Kelly,kellj104,1988-06-09,Anaheim,CA,USA,R,R,73,174,,13,0.54,493,92,15,0,5,0,kellc102,,Brother
+Joe Keough,keouj101,1946-01-07,Pomona,CA,USA,L,L,72,185,,6,0.636,332,863,212,9,81,87,keoum101,,Brother
+Joe Keough,keouj101,1946-01-07,Pomona,CA,USA,L,L,72,185,,6,0.636,332,863,212,9,81,87,keoum001,Matt Keough,Uncle
+Joe Klink,klinj101,1962-02-03,Johnstown,PA,USA,L,L,71,170,,5,0.0,176,2,0,0,0,0,klinb102,Branden Kline,Brother
+Joe Lansford,lansj101,1961-01-15,Santa Clara,CA,USA,R,R,77,225,,2,0.625,25,30,6,1,5,6,lansc001,Carney Lansford,Brother
+Joe McCarthy,mccaj003,1994-02-23,Scranton,PA,USA,L,L,75,220,,1,0.0,4,10,0,0,0,0,mccaj002,James McCann,Brother
+Joe Niekro,niekj001,1944-11-07,Martins Ferry,OH,USA,R,R,73,185,,21,0.408,670,927,143,1,61,37,niekp001,Phil Niekro,Brother
+Joe Niekro,niekj001,1944-11-07,Martins Ferry,OH,USA,R,R,73,185,,21,0.408,670,927,143,1,61,37,niekl001,Lance Niekro,Father
+Joe Pettini,pettj001,1955-01-26,Wheeling,WV,USA,R,R,69,165,,4,0.511,188,344,70,1,20,33,pettj102,Jay Pettibone,Son
+Joe Rosselli,rossj002,1972-05-28,Burbank,CA,USA,R,L,73,170,,1,0.4,9,10,2,0,1,0,rosst001,Tyson Ross,Brother
+Joe Sparma,sparj801,1942-02-04,Massillon,OH,USA,R,R,73,190,,3,0.29,66,95,12,0,2,3,sparg801,Glenn Sparkman,Father
+Joe Torre,torrj101,1940-07-18,Brooklyn,NY,USA,R,R,74,212,,10,0.806,1287,4598,1370,120,688,479,torrf102,,Brother
+Joel McKeon,mckej803,1963-02-25,Covington,KY,USA,L,L,72,185,,2,,43,0,0,0,0,0,mcket101,Triston McKenzie,Great Nephew
+Joel Skinner,skinj001,1961-02-21,La Jolla,CA,USA,R,R,76,198,,9,0.708,564,1441,329,17,136,80,skinb101,,Son
+Joey Cora,coraj001,1965-05-14,Caguas,,P.R.,B,R,67,150,,11,0.818,1119,3734,1035,30,294,380,coraa001,Alex Cora,Brother
+Joey Meyer,meyej101,1962-05-10,Honolulu,HI,USA,R,R,75,260,,2,0.716,156,474,119,18,74,35,meyeb001,Bob Meyer,Uncle
+Joey Terdoslavich,terdj001,1988-09-09,Sarasota,FL,USA,B,R,73,200,,3,0.62,92,145,32,1,10,15,greem001,Mike Greenwell,Nephew
+John Barfield,barfj003,1964-10-15,Pine Bluff,AR,USA,L,L,73,195,,3,,65,0,0,0,0,0,barfj001,Jesse Barfield,Son
+John Barnes,barnj102,1976-04-24,San Diego,CA,USA,R,R,74,205,,2,0.623,20,58,14,0,2,3,barnv101,,Brother
+John D'Acquisto,dacqj101,1951-12-24,San Diego,CA,USA,R,R,74,205,,10,0.386,267,181,23,1,12,18,marol101,Lou Marone,Cousin
+John Danks,dankj001,1985-04-15,Austin,TX,USA,L,L,73,210,,10,0.203,247,24,2,0,0,1,dankj002,Jordan Danks,Brother
+John Davis,davij103,1963-01-05,Chicago,IL,USA,R,R,79,215,,4,0.0,71,1,0,0,0,0,grism101,Marquis Grissom,Nephew
+John Donaldson,donaj103,1943-05-05,Charlotte,NC,USA,L,R,71,160,,4,0.704,285,818,184,4,57,92,donap101,,Brother
+John Hairston,hairj001,1944-08-27,Birmingham,AL,USA,R,R,74,200,,1,0.5,3,4,1,0,0,0,hairj101,,Brother
+John Hairston,hairj001,1944-08-27,Birmingham,AL,USA,R,R,74,200,,1,0.5,3,4,1,0,0,0,hairj002,Jerry Hairston,Father
+John Hairston,hairj001,1944-08-27,Birmingham,AL,USA,R,R,74,200,,1,0.5,3,4,1,0,0,0,hairs001,Scott Hairston,Father
+John Hairston,hairj001,1944-08-27,Birmingham,AL,USA,R,R,74,200,,1,0.5,3,4,1,0,0,0,hairs101,,Son
+John Harrell,harrj002,1947-11-27,Long Beach,CA,USA,R,R,74,190,,1,1.125,2,6,3,0,2,2,shelj001,Jim Shellenback,Nephew
+John Harris,harrj103,1954-09-13,Portland,OR,USA,L,L,75,205,,3,0.763,56,120,31,5,16,10,renih101,,Great Uncle
+John Kennedy,kennj101,1941-05-29,Chicago,IL,USA,R,R,72,185,,6,0.8,351,966,234,19,98,70,kennj106,Jerry Kenney,Brother
+John Lamb,lambj003,1946-07-20,Sharon,CT,USA,R,R,75,180,,3,0.0,47,7,0,0,0,0,lambp001,Peter Lambert,Brother
+John Lannan,lannj101,1984-09-27,Long Beach,NY,USA,L,L,76,235,,8,0.297,153,247,26,1,11,16,lannt101,,Brother
+John Lowenstein,lowej002,1947-01-27,Wolf Point,MT,USA,L,R,72,175,,16,0.741,1368,3476,881,116,441,446,lowen001,Nathaniel Lowe,Brother
+John Maine,mainj101,1981-05-08,Fredericksburg,VA,USA,R,R,76,220,,8,0.282,116,166,16,1,8,11,mainw101,,Son
+John Mayberry,maybj001,1949-02-18,Detroit,MI,USA,L,L,75,215,,15,0.837,1620,5447,1379,255,879,881,maybj101,,Son
+John Miller,millj109,1944-03-14,Alhambra,CA,USA,R,R,71,195,,1,0.566,26,38,8,1,1,2,millr113,Randy Miller,Brother
+John Milner,milnj101,1949-12-28,Atlanta,GA,USA,L,L,72,185,,12,0.795,1215,3436,855,131,498,504,milne001,Eddie Milner,Cousin
+John Mitchell,mitcj001,1965-08-11,Dickson,TN,USA,R,R,74,165,,5,0.237,51,38,4,0,1,0,mitcc001,Craig Mitchell,Brother
+John Morris,morrj103,1941-08-23,Lewes,DE,USA,R,L,74,195,,7,0.438,119,31,6,0,1,0,morrt101,,Brother
+John O'Donoghue,odonj001,1939-10-07,Kansas City,MO,USA,R,L,76,203,,4,0.204,118,21,1,0,0,1,odonj101,,Son
+John Olerud,olerj001,1968-08-05,Seattle,WA,USA,L,L,77,205,,17,0.904,2234,7592,2239,255,1230,1275,sveud001,Dale Sveum,Cousin
+John Russell,russj001,1961-01-05,Oklahoma City,OK,USA,R,R,72,200,,10,0.653,448,1087,245,34,129,84,russj003,Jeff Russell,Father
+John Shelby,shelj101,1958-02-23,Lexington,KY,USA,B,R,73,175,,11,0.773,1036,3090,739,70,313,182,shelf101,,Nephew
+John Smoltz,smolj001,1967-05-15,Detroit,MI,USA,R,R,75,210,HOF,21,0.433,735,948,151,5,61,79,gehrc101,,Cousin
+John Stephens,stepj105,1979-11-15,Sydney,NSW,Australia,R,R,73,200,,1,,12,0,0,0,0,0,stepf101,,Brother
+John Stephenson,stepj101,1941-04-13,South Portsmouth,KY,USA,L,R,71,180,,6,0.586,271,619,140,6,60,42,stepj103,Jerry Stephenson,Father
+John Valentin,valej003,1967-02-18,Mineola,NY,USA,R,R,72,170,,11,0.814,1105,3917,1093,124,558,463,valej004,Julio Valera,Brother
+John Valentin,valej003,1967-02-18,Mineola,NY,USA,R,R,72,170,,11,0.814,1105,3917,1093,124,558,463,valej006,Jose Valentin,Father
+John Wathan,wathj001,1949-10-04,Cedar Rapids,IA,USA,R,R,74,205,,10,0.661,860,2505,656,21,261,199,wathd001,Dusty Wathan,Father
+Johnny Jeter,jetej101,1944-10-24,Shreveport,LA,USA,R,R,73,180,,6,0.643,336,873,213,18,69,46,jetes001,Shawn Jeter,Father
+Jonathan Van Every,everj101,1979-11-27,Brandon,MS,USA,L,L,73,200,,3,0.774,40,47,12,2,9,5,everj102,,Brother
+Jonathan Van Every,everj101,1979-11-27,Brandon,MS,USA,L,L,73,200,,3,0.774,40,47,12,2,9,5,evert101,Tommy Everidge,Nephew
+Jordan Danks,dankj002,1986-08-07,Austin,TX,USA,L,R,77,220,,4,0.622,184,348,78,8,26,38,dankj001,John Danks,Brother
+Jordan Sheffield,shefj001,1995-06-01,Tullahoma,TN,USA,R,R,70,190,,2,,32,0,0,0,0,0,shefj002,Justus Sheffield,Brother
+Jorge Brito,britj002,1966-06-22,Monción,Santiago Rodríguez,D.R.,R,R,73,190,,2,0.484,26,65,12,0,7,3,britj001,Jim Britton,Brother
+Jorge Posada,posaj001,1970-08-17,Santurce,,P.R.,B,R,74,215,,17,0.848,1829,6092,1664,275,1065,936,posal101,,Nephew
+Jose Baez,baezj101,1953-12-31,San Cristobal,San Cristóbal,D.R.,R,R,68,160,,2,0.601,114,355,87,1,19,25,motaa001,Andy Mota,Cousin
+Jose Baez,baezj101,1953-12-31,San Cristobal,San Cristóbal,D.R.,R,R,68,160,,2,0.601,114,355,87,1,19,25,motaj001,Jose Mota,Cousin
+Jose Baez,baezj101,1953-12-31,San Cristobal,San Cristóbal,D.R.,R,R,68,160,,2,0.601,114,355,87,1,19,25,motam101,Manny Mota,Cousin
+Jose Berrios,berrj101,1994-05-27,Bayamon,,P.R.,R,R,72,205,,10,0.284,275,17,2,0,0,1,berrj103,,Father
+Jose Cabrera,cabrj002,1972-03-24,La Delgada,Santiago,D.R.,R,R,72,205,,6,0.173,198,23,2,0,0,0,cabro001,Orlando Cabrera,Brother
+Jose Cano,canoj001,1962-03-07,Boca del Soco,San Pedro de Macorís,D.R.,R,R,75,175,,1,0.0,6,6,0,0,0,0,canor001,Robinson Cano,Father
+Jose Canseco,cansj001,1964-07-02,Havana,La Habana,Cuba,R,R,76,240,,17,0.958,1887,7057,1877,462,1407,906,canso001,Ozzie Canseco,Brother
+Jose Cardenal,cardj101,1943-10-07,Matanzas,Matanzas,Cuba,R,R,70,150,,13,0.829,1592,5490,1539,105,641,529,campb101,Bert Campaneris,Cousin
+Jose Cruz,cruzj001,1947-08-08,Arroyo,,P.R.,L,L,72,170,,19,0.774,2353,7917,2251,165,1077,898,cruzj004,Julio Cruz,Father
+Jose Cruz,cruzj001,1947-08-08,Arroyo,,P.R.,L,L,72,170,,19,0.774,2353,7917,2251,165,1077,898,cruzh101,Henry Cruz,Brother
+Jose Cruz,cruzj001,1947-08-08,Arroyo,,P.R.,L,L,72,170,,19,0.774,2353,7917,2251,165,1077,898,cruzt101,Tommy Cruz,Brother
+Jose Devers,devej001,1999-12-07,Samana,Samaná,D.R.,L,R,72,174,,2,0.611,24,45,11,0,5,3,dever001,Rafael Devers,Cousin
+Jose Escobar,escoj001,1960-10-30,La Sabana,Vargas,Venezuela,R,R,70,140,,1,0.45,10,15,3,0,1,1,escoe002,Eduardo Escobar,Father
+Jose Escobar,escoj001,1960-10-30,La Sabana,Vargas,Venezuela,R,R,70,140,,1,0.45,10,15,3,0,1,1,acunl001,Luisangel Acuña,Uncle
+Jose Escobar,escoj001,1960-10-30,La Sabana,Vargas,Venezuela,R,R,70,140,,1,0.45,10,15,3,0,1,1,acunr001,Ronald Acuña Jr.,Uncle
+Jose Escobar,escoj001,1960-10-30,La Sabana,Vargas,Venezuela,R,R,70,140,,1,0.45,10,15,3,0,1,1,campv001,Vicente Campos,Uncle
+Jose Escobar,escoj001,1960-10-30,La Sabana,Vargas,Venezuela,R,R,70,140,,1,0.45,10,15,3,0,1,1,escoa003,Angel Escobar,Uncle
+Jose Escobar,escoj001,1960-10-30,La Sabana,Vargas,Venezuela,R,R,70,140,,1,0.45,10,15,3,0,1,1,escok001,Kelvim Escobar,Uncle
+Jose Guillen,guilj101,1976-05-17,San Cristobal,San Cristóbal,D.R.,R,R,71,165,,14,0.954,1650,5888,1591,214,887,321,guilf101,,Brother
+Jose Malave,malaj101,1971-05-31,Cumana,Sucre,Venezuela,R,R,74,212,,2,0.615,45,106,24,4,17,2,malac101,,Son
+Jose Martinez,martj008,1942-07-26,Cardenas,Matanzas,Cuba,R,R,72,178,,2,0.579,96,188,46,1,16,10,martc002,Carlos Martinez,Son
+Jose Mercedes,mercj001,1971-03-05,El Seibo,El Seibo,D.R.,R,R,73,180,,8,0.153,145,19,1,0,0,0,valvj001,Jose Valverde,Uncle
+Jose Molina,molij001,1975-06-03,Bayamon,,P.R.,R,R,72,250,,15,0.659,947,2546,592,39,223,154,moliy001,Yadier Molina,Brother
+Jose Molina,molij001,1975-06-03,Bayamon,,P.R.,R,R,72,250,,15,0.659,947,2546,592,39,223,154,molib001,Bob Molinaro,Brother
+Jose Mota,motaj001,1965-03-16,Santo Domingo,Distrito Nacional,D.R.,B,R,69,155,,2,0.479,19,38,8,0,2,2,baezj101,Jose Baez,Cousin
+Jose Mota,motaj001,1965-03-16,Santo Domingo,Distrito Nacional,D.R.,B,R,69,155,,2,0.479,19,38,8,0,2,2,motaa001,Andy Mota,Brother
+Jose Mota,motaj001,1965-03-16,Santo Domingo,Distrito Nacional,D.R.,B,R,69,155,,2,0.479,19,38,8,0,2,2,motam101,Manny Mota,Son
+Jose Nieves,nievj002,1975-06-16,Guacara,Carabobo,Venezuela,R,R,73,180,,5,0.627,212,530,128,9,51,23,nievj001,Juan Nieves,Brother
+Jose Peña,penaj004,1942-12-03,Ciudad Juarez,Chihuahua,México,R,R,74,190,,4,0.658,61,11,3,0,0,2,penag001,Geronimo Pena,Son
+Jose Rijo,rijoj001,1965-05-13,San Cristobal,San Cristóbal,D.R.,R,R,73,200,,14,0.439,377,445,85,2,29,8,marij101,Juan Marichal,Son-in-Law
+Jose Roman,romaj001,1963-05-21,Puerto Plata,Puerto Plata,D.R.,R,R,72,175,,3,,14,0,0,0,0,0,cruzn001,Nelson Cruz,Cousin
+Jose Santiago,santj001,1940-08-15,Juana Diaz,,P.R.,R,R,74,185,,3,0.468,42,46,9,0,3,2,cartr101,Rico Carty,Nephew
+Jose Sosa,sosaj101,1952-12-28,Santo Domingo,Distrito Nacional,D.R.,R,R,71,158,,2,1.111,35,9,3,1,3,0,aloum001,Matty Alou,Cousin
+Jose Sosa,sosaj101,1952-12-28,Santo Domingo,Distrito Nacional,D.R.,R,R,71,158,,2,1.111,35,9,3,1,3,0,rojam001,Minnie Rojas,Related To
+Jose Sosa,sosaj101,1952-12-28,Santo Domingo,Distrito Nacional,D.R.,R,R,71,158,,2,1.111,35,9,3,1,3,0,alouf101,Felipe Alou,Cousin
+Jose Sosa,sosaj101,1952-12-28,Santo Domingo,Distrito Nacional,D.R.,R,R,71,158,,2,1.111,35,9,3,1,3,0,alouj101,Jesus Alou,Cousin
+Jose Sosa,sosaj101,1952-12-28,Santo Domingo,Distrito Nacional,D.R.,R,R,71,158,,2,1.111,35,9,3,1,3,0,aloum101,Moises Alou,Cousin
+Jose Tartabull,tartj101,1938-11-27,Cienfuegos,Cienfuegos,Cuba,L,L,71,165,,3,0.614,171,418,113,0,19,15,tartd001,Danny Tartabull,Father
+Jose Uribe,uribj001,1959-01-21,San Cristobal,San Cristóbal,D.R.,B,R,70,155,,10,0.613,1038,3064,738,19,219,256,uribj002,Juan Uribe,Uncle
+Jose Valentin,valej006,1969-10-12,Manati,,P.R.,B,R,70,175,,16,0.769,1678,5539,1348,249,816,630,valej003,John Valentin,Son
+Jose Valentin,valej006,1969-10-12,Manati,,P.R.,B,R,70,175,,16,0.769,1678,5539,1348,249,816,630,valej004,Julio Valera,Nephew
+Jose Valverde,valvj001,1978-03-24,San Pedro de Macoris,San Pedro de Macorís,D.R.,R,R,76,265,,12,1.5,626,2,1,0,0,0,mercj001,Jose Mercedes,Nephew
+Josh Fields,fielj102,1982-12-14,Ada,OK,USA,R,R,74,225,,5,0.724,217,713,167,34,107,69,fiels101,,Brother
+Josh Jung,jungj001,1998-02-12,San Antonio,TX,USA,R,R,74,214,,4,0.725,325,1236,315,49,161,69,jungj002,Jace Jung,Brother
+Josh Naylor,naylj001,1997-06-22,Mississauga,ON,CAN,L,L,71,250,,7,0.974,745,2590,697,104,435,221,clard004,Doug Clarey,Cousin
+Josh Naylor,naylj001,1997-06-22,Mississauga,ON,CAN,L,L,71,250,,7,0.974,745,2590,697,104,435,221,naylb001,Bo Naylor,Brother
+Josh Palacios,palaj001,1995-07-30,Brooklyn,NY,USA,L,R,73,200,,5,0.637,207,524,117,15,64,38,palar002,Richie Palacios,Brother
+Josh Palacios,palaj001,1995-07-30,Brooklyn,NY,USA,L,R,73,200,,5,0.637,207,524,117,15,64,38,palar001,Rey Palacios,Nephew
+Josh Roenicke,roenj001,1982-08-04,Baltimore,MD,USA,R,R,75,205,,6,0.22,190,13,1,0,0,0,desmi001,Ian Desmond,Brother-in-Law
+Josh Roenicke,roenj001,1982-08-04,Baltimore,MD,USA,R,R,75,205,,6,0.22,190,13,1,0,0,0,roeng001,Gary Roenicke,Son
+Josh Roenicke,roenj001,1982-08-04,Baltimore,MD,USA,R,R,75,205,,6,0.22,190,13,1,0,0,0,roenr001,Ron Roenicke,Nephew
+Josh Sborz,sborj002,1993-12-17,Washington,DC,USA,R,R,75,215,,6,0.0,154,2,0,0,0,0,sborj001,Jay Sborz,Brother
+Josh Taylor,taylj104,1993-03-02,Phoenix,AZ,USA,L,L,77,245,,4,,138,0,0,0,0,0,taylj105,,Brother
+Josh Taylor,taylj104,1993-03-02,Phoenix,AZ,USA,L,L,77,245,,4,,138,0,0,0,0,0,taylb108,Bruce Taylor,Brother
+Josh Taylor,taylj104,1993-03-02,Phoenix,AZ,USA,L,L,77,245,,4,,138,0,0,0,0,0,taylc104,Carl Taylor,Brother
+Josh Walker,walkj102,1994-12-01,Otisville,NY,USA,L,L,78,225,,3,,27,0,0,0,0,0,walkj101,Jamie Walker,Cousin
+Josh Whitesell,whitj104,1982-04-14,Durham,NC,USA,L,L,75,220,,2,0.665,53,115,23,2,15,25,whitm103,Myron White,Father
+Joshua Fuentes,fuenj001,1993-02-19,Rancho Santa Margarita,CA,USA,R,R,74,209,,3,0.646,149,424,103,12,57,15,arenn001,Nolan Arenado,Cousin
+Josias Manzanillo,manzj001,1967-10-16,San Pedro de Macoris,San Pedro de Macorís,D.R.,R,R,72,190,,11,0.167,268,12,1,0,0,0,manzr001,Ravelo Manzanillo,Brother
+Juan Acevedo,acevj002,1970-05-05,Ciudad Juarez,Chihuahua,México,R,R,74,245,,8,0.255,367,65,6,0,0,3,marij101,Juan Marichal,Cousin
+Juan Bonilla,bonij002,1956-01-12,Santurce,,P.R.,R,R,69,170,,6,0.631,429,1462,375,7,101,116,bonie001,Eddie Bonine,Brother
+Juan Jimenez,jimej003,1949-03-08,La Torre,La Vega,D.R.,R,R,73,165,,1,,4,0,0,0,0,0,jimea001,A. J. Jimenez,Brother
+Juan Marichal,marij101,1937-10-20,Laguna Verde,Monte Cristi,D.R.,R,R,72,185,HOF,8,0.348,219,544,77,2,27,16,acevj002,Juan Acevedo,Cousin
+Juan Marichal,marij101,1937-10-20,Laguna Verde,Monte Cristi,D.R.,R,R,72,185,HOF,8,0.348,219,544,77,2,27,16,rijoj001,Jose Rijo,Father-in-Law
+Juan Nieves,nievj001,1965-01-05,Santurce,,P.R.,L,L,75,175,,3,,94,0,0,0,0,0,nievj002,Jose Nieves,Brother
+Juan Uribe,uribj002,1979-03-22,Bani,Peravia,D.R.,R,R,72,245,,16,0.802,1826,6161,1568,199,816,388,uribj001,Jose Uribe,Nephew
+Julian Javier,javij101,1936-08-09,San Francisco de Macoris,Duarte,D.R.,R,R,73,175,,5,0.648,555,1875,489,21,176,103,javis001,Stan Javier,Father
+Julio Cruz,cruzj004,1954-12-02,Brooklyn,NY,USA,B,R,69,165,,10,0.708,1156,3859,916,23,279,478,cruzh101,Henry Cruz,Nephew
+Julio Cruz,cruzj004,1954-12-02,Brooklyn,NY,USA,B,R,69,165,,10,0.708,1156,3859,916,23,279,478,cruzj001,Jose Cruz,Son
+Julio Cruz,cruzj004,1954-12-02,Brooklyn,NY,USA,B,R,69,165,,10,0.708,1156,3859,916,23,279,478,cruzt101,Tommy Cruz,Nephew
+Julio Gotay,gotaj101,1939-06-09,Fajardo,,P.R.,R,R,72,180,,2,0.584,121,246,62,1,20,11,gotar001,Ruben Gotay,Uncle
+Julio Lugo,lugoj001,1975-11-16,Barahona,Barahona,D.R.,R,R,73,175,,12,0.884,1352,4758,1279,80,475,439,lugor002,Ruddy Lugo,Brother
+Julio Navarro,navaj001,1934-01-09,Vieques,,P.R.,R,R,72,175,,1,0.334,17,6,1,0,0,0,navaj101,Jaime Navarro,Son
+Julio Solano,solaj002,1960-01-08,Agua Blanca,El Seibo,D.R.,R,R,73,160,,7,0.154,106,13,1,0,0,0,solad001,Donovan Solano,Brother
+Julio Teheran,tehej001,1991-01-27,Cartagena,Bolívar,Colombia,R,R,74,205,,13,0.339,263,382,56,1,26,9,maris001,Sugar Ray Marimon,Cousin
+Julio Valera,valej004,1968-10-13,Aguadilla,,P.R.,R,R,74,185,,5,0.4,85,5,1,0,2,0,valej006,Jose Valentin,Uncle
+Julio Valera,valej004,1968-10-13,Aguadilla,,P.R.,R,R,74,185,,5,0.4,85,5,1,0,2,0,valej003,John Valentin,Brother
+Justin Sellers,sellj002,1986-02-01,Bellflower,CA,USA,R,R,70,175,,4,0.574,99,252,50,3,17,25,sellj001,Jeff Sellers,Son
+Justin Speier,speij001,1973-11-06,Daly City,CA,USA,R,R,76,200,,12,0.353,613,17,3,0,0,0,speic001,Chris Speier,Son
+Justin Upton,uptoj001,1987-08-25,Norfolk,VA,USA,R,R,73,215,,16,0.886,1845,6721,1754,325,1003,785,uptob001,B. J. Upton,Brother
+Justus Sheffield,shefj002,1996-05-13,Tullahoma,TN,USA,L,L,70,224,,5,0.5,48,4,1,0,0,0,shefj001,Jordan Sheffield,Brother
+Kanekoa Texeira,texek001,1986-02-06,Kula,HI,USA,R,R,74,190,,2,0.0,49,1,0,0,0,0,victs001,Shane Victorino,Cousin
+Ke'Bryan Hayes,hayek001,1997-01-28,Tomball,TX,USA,R,R,70,205,,6,0.816,628,2338,591,42,225,175,hayec001,Charlie Hayes,Son
+Kean Wong,wongk002,1995-04-17,Hilo,HI,USA,L,R,69,189,,2,0.427,39,78,13,0,6,2,wongk001,Kolten Wong,Brother
+Keith Kessinger,kessk001,1967-02-19,Forrest City,AR,USA,B,R,74,185,,1,0.751,11,27,7,1,3,4,kessg001,Grae Kessinger,Uncle
+Keith Kessinger,kessk001,1967-02-19,Forrest City,AR,USA,B,R,74,185,,1,0.751,11,27,7,1,3,4,kessd101,Don Kessinger,Son
+Keith Miller,millk005,1963-06-12,Midland,MI,USA,R,R,71,175,,9,0.675,465,1326,347,12,92,100,nordw101,Wayne Nordhagen,Nephew
+Keith Mitchell,mitck002,1969-08-06,San Diego,CA,USA,R,R,70,180,,4,0.732,128,242,63,8,29,34,mitck001,Kevin Mitchell,Cousin
+Kelly Downs,downk001,1960-10-25,Ogden,UT,USA,R,R,76,195,,8,0.297,238,211,26,0,11,7,downd101,Dave Downs,Brother
+Kelvim Escobar,escok001,1976-04-11,La Guaira,Vargas,Venezuela,R,R,73,205,,12,0.222,411,27,3,0,1,0,acunl001,Luisangel Acuña,Cousin
+Kelvim Escobar,escok001,1976-04-11,La Guaira,Vargas,Venezuela,R,R,73,205,,12,0.222,411,27,3,0,1,0,acunr001,Ronald Acuña Jr.,Cousin
+Kelvim Escobar,escok001,1976-04-11,La Guaira,Vargas,Venezuela,R,R,73,205,,12,0.222,411,27,3,0,1,0,campv001,Vicente Campos,Cousin
+Kelvim Escobar,escok001,1976-04-11,La Guaira,Vargas,Venezuela,R,R,73,205,,12,0.222,411,27,3,0,1,0,escoe002,Eduardo Escobar,Cousin
+Kelvim Escobar,escok001,1976-04-11,La Guaira,Vargas,Venezuela,R,R,73,205,,12,0.222,411,27,3,0,1,0,escoa003,Angel Escobar,Cousin
+Kelvim Escobar,escok001,1976-04-11,La Guaira,Vargas,Venezuela,R,R,73,205,,12,0.222,411,27,3,0,1,0,escoj001,Jose Escobar,Nephew
+Kelvin Chapman,chapk002,1956-06-02,Willits,CA,USA,R,R,71,173,,3,0.579,172,421,94,3,34,33,dendm001,,Cousin
+Ken Boyer,boyek101,1931-05-20,Liberty,MO,USA,R,R,73,190,,2,0.946,118,279,70,6,45,19,boyec101,Clete Boyer,Brother
+Ken Boyer,boyek101,1931-05-20,Liberty,MO,USA,R,R,73,190,,2,0.946,118,279,70,6,45,19,boyec102,,Brother
+Ken Brett,bretk101,1948-09-18,Brooklyn,NY,USA,L,L,72,190,,13,0.697,385,347,91,10,44,14,bretg001,George Brett,Brother
+Ken Forsch,forsk001,1946-09-08,Sacramento,CA,USA,R,R,76,195,,16,0.322,521,383,52,0,17,16,forsb001,Bob Forsch,Brother
+Ken Griffey,grifk001,1950-04-10,Donora,PA,USA,L,L,71,190,,19,0.883,2097,7229,2143,152,859,719,grifk002,Ken Griffey Jr.,Father
+Ken Griffey Jr.,grifk002,1969-11-21,Donora,PA,USA,L,L,75,195,HOF,22,0.946,2671,9801,2781,630,1836,1312,grifk001,Ken Griffey,Son
+Ken Henderson,hendk101,1946-06-15,Carroll,IA,USA,B,R,74,180,,13,0.792,1305,4272,1111,117,554,559,dinek101,Kerry Dineen,Cousin
+Ken Landreaux,landk001,1954-12-22,Los Angeles,CA,USA,L,R,70,165,,11,0.718,1264,4101,1099,91,479,299,cabee001,Enos Cabell,Cousin
+Ken Macha,machk101,1950-09-29,Monroeville,PA,USA,R,R,74,215,,6,0.652,180,380,98,1,35,39,newhh101,,Cousin
+Kent Anderson,andek001,1963-08-12,Florence,SC,USA,R,R,73,180,,2,0.63,135,366,95,1,22,30,andem101,Mike Anderson,Brother
+Kerry Dineen,dinek101,1952-07-01,Englewood,NJ,USA,L,L,71,165,,3,0.769,16,37,12,0,2,4,hendk101,Ken Henderson,Cousin
+Kevin Campbell,campk101,1964-12-06,Marianna,AR,USA,R,R,74,225,,5,,77,0,0,0,0,0,campl101,Leonel Campos,Brother
+Kevin Cron,cronk001,1993-02-17,Placentia,CA,USA,R,R,77,255,,2,0.665,47,88,15,6,16,5,cronc001,Chris Cron,Son
+Kevin Cron,cronk001,1993-02-17,Placentia,CA,USA,R,R,77,255,,2,0.665,47,88,15,6,16,5,cronc002,C. J. Cron,Brother
+Kevin Mitchell,mitck001,1962-01-13,San Diego,CA,USA,R,R,70,186,,13,1.014,1223,4134,1173,234,760,491,mitck002,Keith Mitchell,Cousin
+Kevin Romine,romik001,1961-05-23,Exeter,NH,USA,R,R,71,185,,7,0.631,331,630,158,5,55,49,romia001,Andrew Romine,Father
+Kevin Romine,romik001,1961-05-23,Exeter,NH,USA,R,R,71,185,,7,0.631,331,630,158,5,55,49,romia002,Austin Romine,Father
+Kirby Yates,yatek001,1987-03-25,Lihue,HI,USA,L,R,70,205,,11,0.0,472,2,0,0,0,0,yatet001,Tyler Yates,Brother
+Kirk Bullinger,bullk001,1969-10-28,New Orleans,LA,USA,R,R,74,170,,5,0.2,49,4,0,0,0,1,bullj001,Jim Bullinger,Brother
+Kody Clemens,clemk001,1996-05-15,Houston,TX,USA,L,R,73,200,,4,0.741,269,718,148,33,100,50,clemr001,Roberto Clemente,Son
+Kolten Wong,wongk001,1990-10-10,Hilo,HI,USA,L,R,67,185,,11,0.766,1189,3796,973,86,405,328,wongk002,Kean Wong,Brother
+Kurt Stillwell,stilk001,1965-06-04,Glendale,CA,USA,B,R,71,165,,9,0.697,998,3125,779,34,310,274,stilr101,Royle Stillman,Son
+Kyle Drabek,drabk001,1987-12-08,Victoria,TX,USA,R,R,74,205,,7,0.0,43,2,0,0,0,0,drabd001,Doug Drabek,Son
+Kyle Karros,karrk001,2002-07-26,Los Angeles,CA,USA,R,R,77,220,,1,0.585,43,137,31,1,9,15,karre001,Eric Karros,Son
+Kyle Phillips,philk001,1984-04-03,San Diego,CA,USA,L,R,73,225,,2,0.581,41,94,18,2,12,8,philj003,J. R. Phillips,Brother
+Kyle Seager,seagk001,1987-11-03,Kannapolis,NC,USA,L,R,72,216,,11,0.763,1480,5561,1395,242,807,533,seagc001,Corey Seager,Brother
+Kyle Tucker,tuckk001,1997-01-17,Tampa,FL,USA,L,R,76,199,,8,0.865,769,2741,748,147,490,363,tuckp001,Preston Tucker,Brother
+Kyle Zimmer,zimmk001,1991-09-13,San Francisco,CA,USA,R,R,75,225,,3,,83,0,0,0,0,0,zimmb001,Bradley Zimmer,Brother
+Lance McCullers,mccul001,1964-03-08,Tampa,FL,USA,B,R,73,185,,7,0.334,312,48,5,0,4,5,mccul002,Lance McCullers Jr.,Father
+Lance McCullers Jr.,mccul002,1993-10-02,Tampa,FL,USA,L,R,73,202,,8,0.143,148,14,1,0,0,0,mccul001,Lance McCullers,Son
+Lance Niekro,niekl001,1979-01-29,Winter Haven,FL,USA,R,R,75,210,,4,0.709,195,499,123,17,79,29,niekj001,Joe Niekro,Son
+Lance Niekro,niekl001,1979-01-29,Winter Haven,FL,USA,R,R,75,210,,4,0.709,195,499,123,17,79,29,niekp001,Phil Niekro,Nephew
+Larry Bigbie,bigbl101,1977-11-04,Hobart,IN,USA,L,R,76,190,,6,0.849,392,1227,328,31,137,119,bigbc101,,Brother
+Larry Bowa,bowal001,1945-12-06,Sacramento,CA,USA,B,R,70,155,,16,0.629,2247,8418,2191,15,525,474,johnn001,Nick Johnson,Uncle
+Larry Brown,browl103,1940-03-01,Shinnston,WV,USA,R,R,70,160,,7,0.65,559,1604,364,12,102,144,browc102,Curtis Brown,Brother
+Larry Christenson,chril102,1953-11-10,Everett,WA,USA,R,R,76,215,,11,0.461,243,427,64,11,46,24,chrir101,Ryan Christenson,Brother
+Larry Haney,hanel101,1942-11-19,Charlottesville,VA,USA,R,R,74,195,,10,0.653,402,699,145,8,50,37,hanec001,Chris Haney,Father
+Larry Haney,hanel101,1942-11-19,Charlottesville,VA,USA,R,R,74,195,,10,0.653,402,699,145,8,50,37,cubbm101,Mike Cubbage,Cousin
+Larry Herndon,hernl003,1953-11-03,Sunflower,MS,USA,R,R,75,190,,14,0.731,1537,4877,1334,107,550,353,herno001,Orlando Hernandez,Half Brother
+Larry Littleton,littl101,1954-04-03,Charlotte,NC,USA,R,R,73,185,,1,0.111,26,23,0,0,1,3,coleg101,,Cousin
+Larry Sheets,sheel001,1959-12-06,Staunton,VA,USA,L,R,75,217,,8,0.757,748,2284,607,94,339,175,sheeg001,Gavin Sheets,Father
+Larry Sherry,sherl101,1935-07-25,Los Angeles,CA,USA,R,R,74,180,,1,,3,0,0,0,0,0,shern102,,Brother
+Larry Yount,younl101,1950-02-15,Houston,TX,USA,R,R,74,185,,1,,1,0,0,0,0,0,younr001,Robin Yount,Brother
+Len Gabrielson,gabrl101,1940-02-14,Oakland,CA,USA,L,R,76,210,,3,0.697,234,524,138,11,59,45,gabrl102,,Father
+Lenny Faedo,faedl001,1960-05-13,Tampa,FL,USA,R,R,72,170,,5,0.6,174,529,133,5,52,25,faeda001,Alex Faedo,Cousin
+Leo Garcia,garcl002,1962-11-06,Santiago,Santiago,D.R.,L,L,68,160,,2,0.51,54,58,10,1,2,8,garcl006,Luis Garcia,Father
+Leon Brown,browl104,1948-11-16,Sacramento,CA,USA,R,R,72,185,,1,0.514,64,70,15,0,2,4,browd102,Dee Brown,Brother
+Leonel Campos,campl101,1987-07-17,Valera,Trujillo,Venezuela,R,R,74,215,,4,,38,0,0,0,0,0,campk101,Kevin Campbell,Brother
+Lew Beasley,beasl101,1948-08-27,Sparta,VA,USA,L,R,70,172,,1,0.507,25,32,7,0,3,2,beast801,,Uncle
+Lew Krausse,kraul101,1943-04-25,Media,PA,USA,R,R,72,175,,7,0.437,214,235,31,5,18,20,kraul102,,Father
+Liam Hendriks,hendl101,1989-02-10,Perth,WA,Australia,R,R,72,235,,14,0.333,491,2,0,0,0,1,hendh103,,Brother
+Lindy McDaniel,mcdal101,1935-12-13,Hollis,OK,USA,R,R,75,195,,8,0.29,355,65,7,1,4,1,mcdav101,,Brother
+Lou Marone,marol101,1945-12-03,San Diego,CA,USA,R,L,71,185,,2,,30,0,0,0,0,0,dacqj101,John D'Acquisto,Cousin
+Lou Piniella,pinil001,1943-08-28,Tampa,FL,USA,R,R,72,182,,17,0.741,1743,5866,1705,102,766,368,magad001,Dave Magadan,Cousin
+Louie Varland,varll001,1997-12-09,St. Paul,MN,USA,L,R,73,205,,4,,112,0,0,0,0,0,varlg001,Gus Varland,Brother
+Lourdes Gurriel Jr.,gurrl001,1993-10-10,Sancti Spiritus,Sancti Spíritus,Cuba,R,R,76,215,,8,0.774,875,3288,902,129,491,199,gurry001,Yuli Gurriel,Brother
+Lucas Gilbreath,gilbl101,1996-03-05,Westminster,CO,USA,L,L,73,185,,4,,98,0,0,0,0,0,gilbc101,,Father
+Lucas Gilbreath,gilbl101,1996-03-05,Westminster,CO,USA,L,L,73,185,,4,,98,0,0,0,0,0,gilbt101,Tyler Gilbert,Father
+Luis Alexander Basabe,basal001,1996-08-26,El Vigia,Mérida,Venezuela,B,R,72,180,,1,0.476,9,14,2,0,1,4,basao001,Osleivis Basabe,Cousin
+Luis Alicea,alicl001,1965-07-29,Santurce,,P.R.,B,R,69,165,,13,0.716,1341,3971,1031,47,422,500,falui001,Irving Falu,Cousin
+Luis Garcia,garcl006,1975-05-20,San Francisco de Macoris,Duarte,D.R.,R,R,72,175,,1,0.333,8,9,1,0,0,0,garcl002,Leo Garcia,Son
+Luis Peraza,peral001,1942-06-17,Rio Piedras,,P.R.,R,R,71,185,,1,0.0,8,1,0,0,0,0,peraf001,Freddy Peralta,Brother
+Luis Silverio,silvl101,1956-10-23,Villa Gonzalez,Santiago,D.R.,R,R,71,165,,1,1.524,8,11,6,0,3,2,berra001,Angel Berroa,Father-in-Law
+Luis Tiant,tianl101,1940-11-23,Marianao,La Habana,Cuba,R,R,72,180,,15,0.434,434,293,51,2,25,7,tianl102,,Son
+Luis Urias,urial001,1997-06-03,Magdalena de Kino,Sonora,México,R,R,69,186,,8,0.757,582,1793,415,60,221,212,uriar001,Ramon Urias,Brother
+Luisangel Acuña,acunl001,2002-03-12,Caracas,Distrito Capital,Venezuela,R,R,68,181,,2,0.639,109,214,53,3,14,14,acunr001,Ronald Acuña Jr.,Brother
+Luisangel Acuña,acunl001,2002-03-12,Caracas,Distrito Capital,Venezuela,R,R,68,181,,2,0.639,109,214,53,3,14,14,campv001,Vicente Campos,Cousin
+Luisangel Acuña,acunl001,2002-03-12,Caracas,Distrito Capital,Venezuela,R,R,68,181,,2,0.639,109,214,53,3,14,14,escoa003,Angel Escobar,Cousin
+Luisangel Acuña,acunl001,2002-03-12,Caracas,Distrito Capital,Venezuela,R,R,68,181,,2,0.639,109,214,53,3,14,14,escoe002,Eduardo Escobar,Cousin
+Luisangel Acuña,acunl001,2002-03-12,Caracas,Distrito Capital,Venezuela,R,R,68,181,,2,0.639,109,214,53,3,14,14,escoj001,Jose Escobar,Nephew
+Luisangel Acuña,acunl001,2002-03-12,Caracas,Distrito Capital,Venezuela,R,R,68,181,,2,0.639,109,214,53,3,14,14,escok001,Kelvim Escobar,Cousin
+Luke Bard,bardl001,1990-11-13,Charlotte,NC,USA,R,R,75,200,,4,,55,0,0,0,0,0,bardd001,Daniel Bard,Brother
+Luke Farrell,farrl001,1991-06-07,Westlake,OH,USA,L,R,78,200,,6,0.0,69,4,0,0,0,0,farrj001,Jim Farr,Son
+Lyman Bostock,bostl101,1950-11-22,Birmingham,AL,USA,L,R,73,180,,4,0.792,526,2004,624,23,250,171,bostl102,,Son
+Lynn Jones,jonel001,1953-01-01,Meadville,PA,USA,R,R,69,175,,8,0.629,527,947,239,7,91,73,joned105,Dalton Jones,Brother
+Maicer Izturis,iztum001,1980-09-12,Barquisimeto,Lara,Venezuela,B,R,68,185,,11,0.703,909,3013,810,39,334,267,iztuc001,Cesar Izturis,Half Brother
+Manny Jimenez,jimem101,1936-11-19,San Pedro de Macoris,San Pedro de Macorís,D.R.,L,R,73,185,,2,0.761,72,72,21,1,11,6,jimee101,Eduardo Jimenez,Brother
+Manny Machado,machm101,1992-07-06,Hialeah,FL,USA,R,R,75,218,,14,0.899,1894,7424,2069,369,1144,663,newhh101,,Cousin
+Manny Mota,motam101,1938-02-18,Santo Domingo,Distrito Nacional,D.R.,R,R,70,160,,14,0.865,958,2343,726,13,259,204,motaa001,Andy Mota,Father
+Manny Mota,motam101,1938-02-18,Santo Domingo,Distrito Nacional,D.R.,R,R,70,160,,14,0.865,958,2343,726,13,259,204,motaj001,Jose Mota,Father
+Manny Mota,motam101,1938-02-18,Santo Domingo,Distrito Nacional,D.R.,R,R,70,160,,14,0.865,958,2343,726,13,259,204,baezj101,Jose Baez,Cousin
+Manuel Barrios,barrm003,1974-09-21,Cabecera,Chiriquí,Panama,R,R,72,170,,2,,5,0,0,0,0,0,flets001,Scott Fletcher,Cousin
+Marc Sullivan,sullm001,1958-07-25,Quincy,MA,USA,R,R,76,205,,5,0.495,137,360,67,5,28,18,sullh101,,Son
+Marcel Lachemann,lachm101,1941-06-13,Los Angeles,CA,USA,R,R,72,185,,3,0.091,70,10,0,0,0,1,lachb801,,Brother
+Marcel Lachemann,lachm101,1941-06-13,Los Angeles,CA,USA,R,R,72,185,,3,0.091,70,10,0,0,0,1,lachr101,Rene Lachemann,Brother
+Marcos Armas,armam001,1969-08-05,Puerto Piritu,Anzoátegui,Venezuela,R,R,77,190,,1,0.597,15,31,6,1,1,1,armat002,,Uncle
+Marcos Armas,armam001,1969-08-05,Puerto Piritu,Anzoátegui,Venezuela,R,R,77,190,,1,0.597,15,31,6,1,1,1,armat001,Tony Armas,Brother
+Marcus Giles,gilem001,1978-05-18,San Diego,CA,USA,R,R,68,180,,7,0.782,792,2934,813,76,333,318,gileb002,Brian Giles,Brother
+Marcus Lawton,lawtm001,1965-08-18,Gulfport,MS,USA,B,R,73,160,,1,0.428,10,14,3,0,0,0,lawtm002,Matt Lawton,Brother
+Mardie Cornejo,cornm101,1951-08-05,Wellington,KS,USA,R,R,75,200,,1,,25,0,0,0,0,0,cornn001,Nate Cornejo,Father
+Mario Guerrero,guerm101,1949-09-28,Santo Domingo,Distrito Nacional,D.R.,R,R,70,155,,8,0.597,697,2251,578,7,170,84,guere801,,Brother
+Mark Guthrie,guthm001,1965-09-22,Buffalo,NY,USA,R,L,76,192,,15,0.143,766,14,1,0,0,0,guthd001,Dalton Guthrie,Father
+Mark Kiefer,kiefm001,1968-11-13,Orange,CA,USA,R,R,76,175,,4,,44,0,0,0,0,0,kiefs001,Steve Kiefer,Brother
+Mark Leiter,leitm001,1963-04-13,Joliet,IL,USA,R,R,75,200,,11,0.364,335,188,21,0,14,9,leitm002,Mark Leiter Jr.,Father
+Mark Leiter,leitm001,1963-04-13,Joliet,IL,USA,R,R,75,200,,11,0.364,335,188,21,0,14,9,leitj001,Jack Leiter,Uncle
+Mark Leiter,leitm001,1963-04-13,Joliet,IL,USA,R,R,75,200,,11,0.364,335,188,21,0,14,9,leita001,Al Leiter,Brother
+Mark Leiter Jr.,leitm002,1991-03-13,Fort Lauderdale,FL,USA,R,R,72,210,,6,0.143,270,28,2,0,0,0,leitj001,Jack Leiter,Cousin
+Mark Leiter Jr.,leitm002,1991-03-13,Fort Lauderdale,FL,USA,R,R,72,210,,6,0.143,270,28,2,0,0,0,leita001,Al Leiter,Nephew
+Mark Leiter Jr.,leitm002,1991-03-13,Fort Lauderdale,FL,USA,R,R,72,210,,6,0.143,270,28,2,0,0,0,leitm001,Mark Leiter,Son
+Mark Rogers,rogem901,1986-01-30,Brunswick,ME,USA,R,R,75,240,,2,0.625,12,16,4,0,0,0,rogef101,,Brother
+Mark Ryal,ryalm001,1960-08-28,Henryetta,OK,USA,L,L,73,185,,6,0.599,127,223,47,7,31,10,ryalr001,Rusty Ryal,Father
+Mark Williams,willm102,1953-07-28,Elmira,NY,USA,L,L,72,180,,1,0.333,3,2,0,0,1,1,willb101,Billy Williams,Father
+Marquis Grissom,grism101,1967-04-17,Atlanta,GA,USA,R,R,71,190,,17,0.732,2165,8275,2251,227,967,553,davij103,John Davis,Uncle
+Marquis Grissom,grism101,1967-04-17,Atlanta,GA,USA,R,R,71,190,,17,0.732,2165,8275,2251,227,967,553,grisl101,,Brother
+Marshall Brant,branm001,1955-09-17,Garberville,CA,USA,R,R,77,185,,2,0.2,8,20,2,0,2,0,branm003,Mickey Brantley,Father
+Marshall Edwards,edwam101,1952-08-27,Fort Lewis,WA,USA,L,L,69,157,,3,0.584,160,310,80,2,23,5,edwad101,Doc Edwards,Brother
+Marshall Edwards,edwam101,1952-08-27,Fort Lewis,WA,USA,L,L,69,157,,3,0.584,160,310,80,2,23,5,edwam102,Mike Edwards,Brother
+Marty Barrett,barrm001,1958-06-23,Arcadia,CA,USA,R,R,70,175,,10,0.685,941,3378,938,18,314,304,barrt002,Tommy Barrett,Brother
+Marty Clary,clarm003,1962-04-03,Detroit,MI,USA,R,R,76,190,,3,0.223,58,60,5,0,1,4,clart001,Terry Clark,Son
+Marty Perez,perem001,1946-02-28,Visalia,CA,USA,R,R,71,160,,10,0.824,931,3131,771,22,241,245,perec001,Carlos Perez,Brother
+Marty Perez,perem001,1946-02-28,Visalia,CA,USA,R,R,71,160,,10,0.824,931,3131,771,22,241,245,perep001,Pascual Perez,Brother
+Mat Gamel,gamem001,1985-07-26,Jacksonville,FL,USA,L,R,73,220,,5,0.672,106,240,55,6,29,24,gameb001,Ben Gamel,Brother
+Matias Carrillo,carrm001,1963-02-24,Los Mochis,Sinaloa,México,L,L,71,185,,3,0.61,107,191,48,0,12,10,carrc104,Clay Carroll,Son
+Matt Childers,chilm001,1978-12-03,Douglas,GA,USA,R,R,77,215,,2,0.0,11,1,0,0,0,0,chilj001,Jason Childers,Brother
+Matt Guerrier,guerm801,1978-08-02,Cleveland,OH,USA,R,R,75,195,,11,0.25,555,3,0,0,1,1,guere801,,Son
+Matt Holliday,hollm001,1980-01-15,Stillwater,OK,USA,R,R,76,240,,15,0.968,1903,7009,2096,316,1220,802,hollj003,Jeff Holly,Father
+Matt Keough,keoum001,1955-07-03,Pomona,CA,USA,R,R,75,190,,9,1.536,217,18,6,0,0,0,keouj101,Joe Keough,Nephew
+Matt Keough,keoum001,1955-07-03,Pomona,CA,USA,R,R,75,190,,9,1.536,217,18,6,0,0,0,keoum101,,Son
+Matt Lawton,lawtm002,1971-11-30,Gulfport,MS,USA,L,R,70,180,,12,0.997,1334,4763,1273,138,631,681,lawtm001,Marcus Lawton,Brother
+Matt Maloney,malom101,1984-01-16,Sandusky,OH,USA,L,L,76,210,,4,0.461,32,19,4,0,0,1,swanm101,,Brother-in-Law
+Matt Merullo,merum001,1965-08-04,Winchester,MA,USA,L,R,74,200,,6,0.6,223,496,116,7,59,32,merul101,,Grandson
+Matt Pagnozzi,pagnm001,1982-11-10,Miami,AZ,USA,R,R,74,215,,5,0.818,43,92,25,1,13,5,pagnt001,Tom Pagnozzi,Nephew
+Matt Tuiasosopo,tuiam001,1986-05-10,Bellevue,WA,USA,R,R,74,235,,5,0.641,155,360,74,12,45,38,owinm001,Micah Owings,Brother-in-Law
+Matt Young,younm005,1958-08-09,Pasadena,CA,USA,L,L,75,205,,10,0.0,333,3,0,0,0,0,snydb001,Brian Snyder,Cousin
+Matt Young,younm005,1958-08-09,Pasadena,CA,USA,L,L,75,205,,10,0.0,333,3,0,0,0,0,snydb003,Brad Snyder,Cousin
+Matthew Batten,battm101,1995-06-22,Shelton,CT,USA,R,R,71,180,,3,0.682,59,142,34,2,12,19,heepd001,Danny Heep,Uncle
+Matty Alou,aloum001,1938-12-22,Bajos de Haina,San Cristóbal,D.R.,L,L,69,160,,7,0.916,934,3656,1136,15,300,204,rojam001,Minnie Rojas,Cousin
+Matty Alou,aloum001,1938-12-22,Bajos de Haina,San Cristóbal,D.R.,L,L,69,160,,7,0.916,934,3656,1136,15,300,204,alouf101,Felipe Alou,Son
+Matty Alou,aloum001,1938-12-22,Bajos de Haina,San Cristóbal,D.R.,L,L,69,160,,7,0.916,934,3656,1136,15,300,204,alouj101,Jesus Alou,Nephew
+Matty Alou,aloum001,1938-12-22,Bajos de Haina,San Cristóbal,D.R.,L,L,69,160,,7,0.916,934,3656,1136,15,300,204,aloum101,Moises Alou,Nephew
+Matty Alou,aloum001,1938-12-22,Bajos de Haina,San Cristóbal,D.R.,L,L,69,160,,7,0.916,934,3656,1136,15,300,204,sosaj101,Jose Sosa,Cousin
+Maury Wills,willm003,1932-10-02,Washington,DC,USA,B,R,71,170,,5,0.788,656,2505,672,7,160,204,grifb101,,Grandson
+Max Stassi,stasm001,1991-03-15,Woodland,CA,USA,R,R,70,200,,10,0.691,403,1137,241,41,128,119,stasb001,Brock Stassi,Brother
+Max Venable,venam001,1957-06-06,Phoenix,AZ,USA,L,R,70,185,,12,0.647,727,1397,337,18,128,120,venaw001,Will Venable,Father
+Mel Queen,queem101,1942-03-26,Johnson City,NY,USA,L,R,73,189,,5,0.355,111,40,6,0,3,3,queem102,,Father
+Mel Rojas,rojam801,1966-12-10,Bajos de Haina,San Cristóbal,D.R.,R,R,71,175,,10,0.254,525,59,7,0,3,0,alouf101,Felipe Alou,Son
+Mel Stottlemyre,stotm001,1941-11-13,Hazleton,MO,USA,R,R,73,178,,7,0.486,242,451,79,4,34,39,stotm101,,Son
+Mel Stottlemyre,stotm001,1941-11-13,Hazleton,MO,USA,R,R,73,178,,7,0.486,242,451,79,4,34,39,stott001,Todd Stottlemyre,Brother
+Melvin Nieves,nievm001,1971-12-28,San Juan,,P.R.,B,R,74,185,,7,0.752,458,1228,284,63,187,136,nievw001,Wil Nieves,Brother
+Micah Owings,owinm001,1982-09-28,Gainesville,GA,USA,R,R,77,220,,6,1.149,183,205,58,9,35,8,tuiam001,Matt Tuiasosopo,Brother-in-Law
+Michael Darrell-Hicks,darrm101,1997-11-13,Parkersburg,WV,USA,R,R,77,215,,1,,7,0,0,0,0,0,darrm001,Mike Darr,Father
+Michael Mariot,marim101,1988-10-20,West Hills,CA,USA,R,R,72,190,,4,,45,0,0,0,0,0,marir102,Roger Maris,Brother
+Michael Plassmeyer,plasm001,1996-11-05,St. Louis,MO,USA,L,L,74,197,,2,,3,0,0,0,0,0,plasm801,,Brother
+Michael Tonkin,tonkm001,1989-11-19,Glendale,CA,USA,R,R,79,220,,8,0.0,264,2,0,0,0,0,kubej002,Jeff Kubenka,Brother-in-Law
+Mickey Brantley,branm003,1961-06-17,Catskill,NY,USA,R,R,70,180,,4,0.707,302,1138,295,32,125,67,branm001,Marshall Brant,Son
+Mickey Lolich,lolim101,1940-09-12,Portland,OR,USA,B,L,73,170,,11,0.339,400,510,55,0,19,69,lolir101,Ron Lolich,Cousin
+Mickey Mahler,mahlm001,1952-07-30,Montgomery,AL,USA,B,L,75,189,,8,0.37,122,90,13,0,4,4,mahlr001,Rick Mahler,Brother
+Mickey Rivers,rivem002,1948-10-30,Miami,FL,USA,L,L,70,165,,15,0.795,1468,5629,1660,61,499,266,river002,Roberto Rivera,Cousin
+Mike Adamson,adamm102,1947-09-13,San Diego,CA,USA,R,R,74,185,,2,0.5,8,4,1,0,0,0,adamb103,Bob Adams,Son
+Mike Adamson,adamm102,1947-09-13,San Diego,CA,USA,R,R,74,185,,2,0.5,8,4,1,0,0,0,adamd102,Doug Adams,Nephew
+Mike Anderson,andem101,1951-06-22,Florence,SC,USA,R,R,74,200,,9,0.681,721,1490,367,28,134,161,andek001,Kent Anderson,Brother
+Mike Andrews,andrm101,1943-07-09,Los Angeles,CA,USA,R,R,75,195,,6,0.765,746,2604,670,58,276,396,andrr101,Rob Andrews,Brother
+Mike Aviles,avilm001,1981-03-13,New York,NY,USA,R,R,70,205,,10,0.741,915,3009,786,60,306,141,avilr101,Ramon Aviles,Nephew
+Mike Bacsik,bacsm001,1952-04-01,Dallas,TX,USA,R,R,74,180,,5,,73,0,0,0,0,0,bacsm101,,Son
+Mike Bell,bellm003,1968-04-22,Lewiston,NY,USA,L,L,73,175,,2,0.624,53,75,15,2,6,4,bellb001,Buddy Bell,Son
+Mike Bell,bellm003,1968-04-22,Lewiston,NY,USA,L,L,73,175,,2,0.624,53,75,15,2,6,4,belld002,Derek Bell,Brother
+Mike Bell,bellm003,1968-04-22,Lewiston,NY,USA,L,L,73,175,,2,0.624,53,75,15,2,6,4,bellg103,George Bell,Grandson
+Mike Brewer,brewm001,1959-10-24,Shreveport,LA,USA,R,R,77,190,,1,0.472,12,18,3,0,0,2,brewt001,Tony Brewer,Brother
+Mike Brumley,brumm001,1962-04-09,Oklahoma City,OK,USA,B,R,70,165,,8,0.534,295,635,131,3,38,46,brumm101,,Son
+Mike Busby,busbm101,1972-12-27,Lomita,CA,USA,R,R,76,210,,4,0.733,45,9,3,0,1,1,busbj102,,Brother
+Mike Cameron,camem001,1973-01-08,LaGrange,GA,USA,R,R,74,210,,17,0.802,1955,6839,1700,278,968,867,camed001,Daz Cameron,Father
+Mike Campbell,campm101,1964-02-17,Seattle,WA,USA,R,R,75,210,,6,0.857,51,14,5,0,3,0,camph101,,Brother
+Mike Capel,capem001,1961-10-13,Marshall,TX,USA,R,R,73,175,,3,0.0,49,2,0,0,0,0,capec001,Conner Capel,Father
+Mike Coolbaugh,coolm001,1972-06-05,Binghamton,NY,USA,R,R,73,185,,2,0.585,44,82,15,2,7,6,cools001,Scott Coolbaugh,Brother
+Mike Cubbage,cubbm101,1950-07-21,Charlottesville,VA,USA,L,R,72,180,,8,0.813,703,1951,503,34,251,215,hanec001,Chris Haney,Cousin
+Mike Cubbage,cubbm101,1950-07-21,Charlottesville,VA,USA,L,R,72,180,,8,0.813,703,1951,503,34,251,215,hanel101,Larry Haney,Cousin
+Mike Darr,darrm001,1956-03-23,Pomona,CA,USA,R,R,76,190,,1,,1,0,0,0,0,0,darrm101,Michael Darrell-Hicks,Son
+Mike Davis,davim004,1959-06-11,San Diego,CA,USA,L,L,74,175,,10,0.728,963,2999,778,91,371,236,davim002,Mike Davison,Brother
+Mike Davison,davim002,1945-08-04,Galesburg,IL,USA,L,L,73,170,,2,0.5,32,1,0,0,0,1,davim004,Mike Davis,Brother
+Mike Edwards,edwam102,1952-08-27,Fort Lewis,WA,USA,R,R,70,154,,4,0.578,317,879,220,2,49,32,edwam101,Marshall Edwards,Brother
+Mike Edwards,edwam102,1952-08-27,Fort Lewis,WA,USA,R,R,70,154,,4,0.578,317,879,220,2,49,32,edwad101,Doc Edwards,Brother
+Mike Farmer,farmm001,1968-07-03,Gary,IN,USA,B,L,73,193,,1,0.8,7,10,4,0,0,0,farmh001,Howard Farmer,Brother
+Mike Fitzgerald,fitzm002,1960-07-13,Long Beach,CA,USA,R,R,72,185,,10,0.667,848,2316,545,48,293,292,fitzt001,Tyler Fitzgerald,Father
+Mike Gallego,gallm001,1960-10-31,Whittier,CA,USA,R,R,68,160,,13,0.648,1111,2931,700,42,282,326,barna001,Austin Barnes,Uncle
+Mike Glavine,glavm001,1973-01-24,Concord,MA,USA,L,L,75,210,,1,0.286,6,7,1,0,0,0,glavt001,Tom Glavine,Brother
+Mike Gonzalez,gonzm101,1978-05-23,Corpus Christi,TX,USA,R,L,74,200,,11,1.0,509,3,1,0,2,0,gonze101,Edgar Gonzalez,Brother
+Mike Greenwell,greem001,1963-07-18,Louisville,KY,USA,L,R,72,170,,12,0.831,1269,4623,1400,130,726,460,terdj001,Joey Terdoslavich,Uncle
+Mike Hegan,hegam101,1942-07-21,Cleveland,OH,USA,L,L,73,188,,9,0.939,879,1918,480,52,224,283,hegaj101,,Son
+Mike Ignasiak,ignam001,1966-03-12,Anchorville,MI,USA,B,R,71,175,,4,,79,0,0,0,0,0,ignag101,Gary Ignasiak,Brother
+Mike Macha,machm001,1954-02-17,Victoria,TX,USA,R,R,71,180,,2,0.232,11,21,2,0,1,1,alony001,Yonder Alonso,Brother-in-Law
+Mike Madden,maddm002,1957-01-13,Denver,CO,USA,L,L,73,190,,4,0.231,71,37,3,0,2,3,maddg002,Garry Maddox,Brother
+Mike Moustakas,mousm001,1988-09-11,Los Angeles,CA,USA,L,R,72,225,,13,0.877,1427,5060,1252,215,683,399,robst101,Tom Robson,Nephew
+Mike Stenhouse,stenm001,1958-05-29,Pueblo,CO,USA,L,R,73,195,,5,0.598,207,416,79,9,40,71,stend101,Dernell Stenson,Son
+Mike Willis,willm007,1950-12-26,Oklahoma City,OK,USA,L,L,74,205,,5,,144,0,0,0,0,0,willw103,Walt Williams,Grandson
+Mike Yastrzemski,yastm001,1990-08-23,Andover,MA,USA,L,L,70,178,,7,0.91,841,2751,654,123,364,329,yastc101,Carl Yastrzemski,Grandson
+Mike Young,younm101,1960-03-20,Oakland,CA,USA,B,R,74,195,,8,0.772,635,1840,454,72,235,237,yount101,Tim Young,Brother
+Minnie Rojas,rojam001,1933-11-26,Remedios Las Villas,Villa Clara,Cuba,R,R,73,170,,1,0.2,38,10,1,0,0,0,alouf101,Felipe Alou,Nephew
+Minnie Rojas,rojam001,1933-11-26,Remedios Las Villas,Villa Clara,Cuba,R,R,73,170,,1,0.2,38,10,1,0,0,0,alouj101,Jesus Alou,Nephew
+Minnie Rojas,rojam001,1933-11-26,Remedios Las Villas,Villa Clara,Cuba,R,R,73,170,,1,0.2,38,10,1,0,0,0,aloum001,Matty Alou,Cousin
+Minnie Rojas,rojam001,1933-11-26,Remedios Las Villas,Villa Clara,Cuba,R,R,73,170,,1,0.2,38,10,1,0,0,0,aloum101,Moises Alou,Nephew
+Minnie Rojas,rojam001,1933-11-26,Remedios Las Villas,Villa Clara,Cuba,R,R,73,170,,1,0.2,38,10,1,0,0,0,sosaj101,Jose Sosa,Related To
+Mo Vaughn,vaugm001,1967-12-15,Norwalk,CT,USA,L,R,73,225,,12,0.906,1512,5532,1620,328,1064,725,vaugg001,Greg Vaughn,Cousin
+Moises Alou,aloum101,1966-07-03,Atlanta,GA,USA,R,R,75,185,,17,0.886,1942,7037,2134,332,1287,737,sosaj101,Jose Sosa,Cousin
+Moises Alou,aloum101,1966-07-03,Atlanta,GA,USA,R,R,75,185,,17,0.886,1942,7037,2134,332,1287,737,aloum001,Matty Alou,Uncle
+Moises Alou,aloum101,1966-07-03,Atlanta,GA,USA,R,R,75,185,,17,0.886,1942,7037,2134,332,1287,737,rojam001,Minnie Rojas,Uncle
+Moises Alou,aloum101,1966-07-03,Atlanta,GA,USA,R,R,75,185,,17,0.886,1942,7037,2134,332,1287,737,alouf101,Felipe Alou,Brother
+Moises Alou,aloum101,1966-07-03,Atlanta,GA,USA,R,R,75,185,,17,0.886,1942,7037,2134,332,1287,737,alouj101,Jesus Alou,Brother
+Mookie Betts,bettm001,1992-10-07,Brentwood,TN,USA,R,R,69,180,,12,0.881,1531,6083,1767,291,913,736,shumt001,Terry Shumpert,Nephew
+Mookie Wilson,wilsm001,1956-02-09,Bamberg,SC,USA,B,R,70,170,,12,0.758,1403,5094,1397,67,438,282,wilsp002,Paul Wilson,Uncle and Stepfather
+Myron White,whitm103,1957-08-01,Long Beach,CA,USA,L,L,71,180,,1,1.0,7,4,2,0,1,0,whitj104,Josh Whitesell,Son
+Nate Cornejo,cornn001,1979-09-24,Wellington,KS,USA,R,R,77,200,,4,0.0,56,4,0,0,0,0,cornm101,Mardie Cornejo,Son
+Nate Fisher,fishn101,1996-05-28,Omaha,NE,USA,L,L,73,209,,1,,1,0,0,0,0,0,fisht103,,Brother
+Nathaniel Lowe,lowen001,1995-07-07,Norfolk,VA,USA,L,R,76,220,,7,0.908,839,3018,796,107,413,376,lowej002,John Lowenstein,Brother
+Neil Allen,allen002,1958-01-24,Kansas City,KS,USA,R,R,75,185,,11,0.361,434,115,15,0,7,3,boonb002,Bret Boone,Son-in-Law
+Neil Walker,walkn001,1985-09-10,Pittsburgh,PA,USA,B,R,74,214,,12,0.834,1306,4583,1224,149,609,460,kelld001,Dick Kelley,Brother-in-Law
+Neil Walker,walkn001,1985-09-10,Pittsburgh,PA,USA,B,R,74,214,,12,0.834,1306,4583,1224,149,609,460,langc101,Chip Lang,Nephew
+Neil Walker,walkn001,1985-09-10,Pittsburgh,PA,USA,B,R,74,214,,12,0.834,1306,4583,1224,149,609,460,walkt103,Tom Walker,Son
+Nelson Cruz,cruzn001,1972-09-13,Puerto Plata,Puerto Plata,D.R.,R,R,73,175,,6,0.239,204,33,3,0,2,1,romaj001,Jose Roman,Cousin
+Nick Burdi,burdn001,1993-01-19,Hinsdale,IL,USA,R,R,75,225,,6,,36,0,0,0,0,0,burdz001,Zack Burdi,Brother
+Nick Gordon,gordn001,1995-10-24,Avon Park,FL,USA,L,R,72,160,,4,0.669,340,956,233,23,112,43,gordd002,Dave Van Gorder,Brother
+Nick Gordon,gordn001,1995-10-24,Avon Park,FL,USA,L,R,72,160,,4,0.669,340,956,233,23,112,43,gordt001,Tom Gordon,Son
+Nick Johnson,johnn001,1978-09-19,Sacramento,CA,USA,L,L,75,235,,10,0.989,832,2698,723,95,398,522,bowal001,Larry Bowa,Nephew
+Nick Maton,maton001,1997-02-18,Chatham,IL,USA,L,R,74,178,,5,0.653,210,497,100,17,67,67,matop002,Pascual Matos,Brother
+Nick Swisher,swisn001,1980-11-25,Columbus,OH,USA,B,L,72,195,,12,0.824,1527,5369,1338,245,803,817,swiss101,Steve Swisher,Son
+Nolan Arenado,arenn001,1991-04-16,Newport Beach,CA,USA,R,R,74,215,,13,0.846,1787,6807,1921,353,1184,577,fuenj001,Joshua Fuentes,Cousin
+Nolan Fontana,fontn001,1991-06-06,Winter Garden,FL,USA,L,R,71,195,,2,0.43,20,31,2,2,2,4,burdl101,,Grandson
+Nyls Nyman,nyman101,1954-03-07,Detroit,MI,USA,L,R,72,170,,4,0.568,120,357,85,2,33,11,nymac101,Chris Nyman,Brother
+Ollie Brown,browo101,1944-02-11,Tuscaloosa,AL,USA,R,R,74,178,,10,0.891,980,2872,771,82,368,256,browo102,Oscar Brown,Brother
+Omar Narvaez,narvo001,1992-02-10,Maracay,Aragua,Venezuela,L,R,71,220,,10,0.708,681,2023,509,53,206,242,narvc002,Chris Narveson,Cousin
+Omar Olivares,olivo001,1967-07-06,Mayaguez,,P.R.,R,R,73,185,,12,0.715,364,242,58,5,29,6,olive101,Edward Olivares,Son
+Onix Concepcion,conco001,1957-10-05,Dorado,,P.R.,R,R,66,160,,7,0.572,390,1041,249,3,80,47,lindj002,Jack Lind,Cousin
+Orlando Arcia,arcio002,1994-08-04,Anaco,Anzoátegui,Venezuela,R,R,72,187,,10,0.695,1014,3254,778,90,347,241,arcio001,Oswaldo Arcia,Brother
+Orlando Cabrera,cabro001,1974-11-02,Cartagena,Bolívar,Colombia,R,R,70,195,,15,0.86,1985,7562,2055,123,854,514,cabrj002,Jose Cabrera,Brother
+Orlando Hernandez,herno001,1965-10-11,,Villa Clara,Cuba,R,R,74,210,,9,0.604,220,116,18,0,5,1,hernl003,Larry Herndon,Half Brother
+Orlando Palmeiro,palmo001,1969-01-19,Hoboken,NJ,USA,L,L,71,155,,13,0.701,1206,2335,640,12,226,265,palmr001,Rafael Palmeiro,Cousin
+Oscar Brown,browo102,1946-02-08,Long Beach,CA,USA,R,R,72,175,,5,0.622,160,316,77,4,28,17,browo101,Ollie Brown,Brother
+Osleivis Basabe,basao001,2000-09-13,Bobures,Sucre,Venezuela,R,R,71,188,,1,0.587,31,87,19,1,12,6,basal001,Luis Alexander Basabe,Cousin
+Oswaldo Arcia,arcio001,1991-05-09,Anaco,Anzoátegui,Venezuela,L,R,72,230,,4,0.973,288,983,231,44,131,76,arcio002,Orlando Arcia,Brother
+Otis Nixon,nixoo001,1959-01-09,Evergreen,NC,USA,B,R,74,180,,17,0.733,1709,5115,1379,11,318,585,nixod001,Donell Nixon,Brother
+Ozzie Canseco,canso001,1964-07-02,Havana,La Habana,Cuba,R,R,74,220,,3,0.589,24,65,13,0,4,9,cansj001,Jose Canseco,Brother
+Ozzie Virgil,virgo001,1932-05-17,Monte Cristi,Monte Cristi,D.R.,R,R,73,174,,1,0.0,1,1,0,0,0,0,virgo101,,Son
+Pablo Martinez,martp001,1969-06-29,Sabana Grande de Boya,Monte Plata,D.R.,B,R,70,155,,1,1.0,4,2,1,0,0,0,martr002,Renie Martin,Brother
+Pablo Torrealba,torrp101,1948-04-28,Barquisimeto,Lara,Venezuela,L,L,70,173,,5,0.4,111,5,1,0,0,0,torrs002,Salomon Torres,Father
+Parker Meadows,meadp001,1999-11-02,Atlanta,GA,USA,L,R,77,205,,3,0.694,177,586,136,16,57,63,meada001,Austin Meadows,Brother
+Pascual Matos,matop002,1974-12-23,Barahona,Barahona,D.R.,R,R,74,180,,1,0.25,6,8,1,0,2,0,maton001,Nick Maton,Brother
+Pascual Perez,perep001,1957-05-17,San Cristobal,San Cristóbal,D.R.,R,R,74,162,,11,0.321,228,342,41,0,15,20,perec001,Carlos Perez,Brother
+Pascual Perez,perep001,1957-05-17,San Cristobal,San Cristóbal,D.R.,R,R,74,162,,11,0.321,228,342,41,0,15,20,perem001,Marty Perez,Brother
+Pat Bourque,bourp001,1947-03-23,Worcester,MA,USA,L,L,72,210,,4,1.28,201,405,87,12,61,58,bourc101,Chris Bourjos,Son
+Pat Bourque,bourp001,1947-03-23,Worcester,MA,USA,L,L,72,210,,4,1.28,201,405,87,12,61,58,conwo101,,Great Nephew
+Pat Dean,deanp101,1989-05-25,Waterbury,CT,USA,L,L,73,195,,1,,19,0,0,0,0,0,deand102,,Brother
+Pat Jacquez,jacqp101,1947-04-23,Stockton,CA,USA,R,R,72,200,,1,0.0,2,1,0,0,0,0,jacqt001,Thomas Jacquez,Father
+Pat Kelly,kellp102,1944-07-30,Philadelphia,PA,USA,L,L,73,185,,14,0.731,1377,4337,1147,76,418,588,kellc001,Casey Kelly,Father
+Pat Underwood,undep101,1957-02-09,Kokomo,IN,USA,L,L,72,175,,4,,113,0,0,0,0,0,undet001,Tom Underwood,Brother
+Pat Valaika,valap001,1992-09-09,Valencia,CA,USA,R,R,72,200,,6,0.642,374,802,177,30,92,47,valac001,Chris Valaika,Brother
+Patrick Murphy,murpp801,1995-06-10,Chandler,AZ,USA,R,R,77,211,,3,0.0,35,1,0,0,0,0,alvap001,Pedro Alvarez,Father-in-Law
+Paul Brown,browp101,1941-06-18,Fort Smith,AR,USA,R,R,73,190,,1,,2,0,0,0,0,0,browd801,Dusty Brown,Father
+Paul Brown,browp101,1941-06-18,Fort Smith,AR,USA,R,R,73,190,,1,,2,0,0,0,0,0,browj109,Jackie Brown,Brother
+Paul Quantrill,quanp001,1968-11-03,London,ON,CAN,L,R,73,175,,14,0.259,841,67,7,0,0,4,quanc001,Cal Quantrill,Father
+Paul Reuschel,reusp101,1947-01-12,Quincy,IL,USA,R,R,76,225,,5,0.177,198,32,2,0,1,2,reusr001,Rick Reuschel,Brother
+Paul Runge,rungp001,1958-05-21,Kingston,NY,USA,R,R,72,165,,8,0.644,183,345,80,4,26,54,ausaj001,Joe Ausanio,Half Brother
+Paul Siebert,siebp101,1953-06-05,Minneapolis,MN,USA,L,L,74,205,,5,0.0,87,13,0,0,0,0,siebd102,,Son
+Paul Wilson,wilsp002,1973-03-28,Orlando,FL,USA,R,R,77,235,,7,0.271,171,184,19,1,8,5,wilsm001,Mookie Wilson,Nephew and Stepson
+Pedro Alvarez,alvap001,1987-02-06,Santo Domingo,Distrito Nacional,D.R.,L,R,75,250,,9,0.757,910,2980,704,162,472,314,murpp801,Patrick Murphy,Son-in-Law
+Pedro Borbon,borbp001,1946-12-02,Mao,Valverde,D.R.,R,R,74,185,,12,0.471,593,156,32,0,7,1,borbp101,,Son
+Pep Harris,harrp001,1972-09-23,Lancaster,SC,USA,R,R,74,185,,3,,121,0,0,0,0,0,clybd001,Danny Clyburn,Cousin
+Pepe Mangual,mangp101,1952-05-23,Ponce,,P.R.,R,R,70,157,,6,0.886,319,972,235,16,83,147,laboc101,Coco Laboy,Cousin
+Pepe Mangual,mangp101,1952-05-23,Ponce,,P.R.,R,R,70,157,,6,0.886,319,972,235,16,83,147,manga101,Angel Mangual,Brother
+Pete Falcone,falcp001,1953-10-01,Brooklyn,NY,USA,L,L,74,185,,10,0.34,325,416,62,1,21,8,pignj101,,Cousin
+Pete Rose,rosep001,1941-04-14,Cincinnati,OH,USA,B,R,71,192,,19,0.818,2803,11005,3357,111,1012,1313,rosep002,,Father
+Pete Stanicek,stanp001,1963-04-18,Harvey,IL,USA,B,R,71,175,,2,0.626,113,374,91,4,26,36,stans001,Steve Stanicek,Brother
+Peter Lambert,lambp001,1997-04-18,San Dimas,CA,USA,R,R,74,208,,4,0.663,77,30,9,0,2,3,lambj003,John Lamb,Brother
+Phil Clark,clarp001,1968-05-06,Crockett,TX,USA,R,R,72,180,,5,0.743,264,543,150,17,65,27,clarj002,Jim Clark,Brother
+Phil Gagliano,gaglp101,1941-12-27,Memphis,TN,USA,R,R,73,180,,7,0.657,367,555,130,1,60,76,gaglr101,,Brother
+Phil Nevin,nevip001,1971-01-19,Fullerton,CA,USA,R,R,74,180,,12,1.021,1217,4188,1131,208,743,449,nevit001,Tyler Nevin,Father
+Phil Niekro,niekp001,1939-04-01,Blaine,OH,USA,R,R,73,180,HOF,20,0.401,740,1462,252,7,107,16,niekl001,Lance Niekro,Uncle
+Phil Niekro,niekp001,1939-04-01,Blaine,OH,USA,R,R,73,180,HOF,20,0.401,740,1462,252,7,107,16,niekj001,Joe Niekro,Brother
+Phil Roof,roofp101,1941-03-05,Paducah,KY,USA,R,R,74,190,,10,0.705,562,1379,307,30,139,119,haase101,Eric Haase,Cousin
+Phil Roof,roofp101,1941-03-05,Paducah,KY,USA,R,R,74,190,,10,0.705,562,1379,307,30,139,119,roofg101,Gene Roof,Brother
+Prentice Redman,redmp001,1979-08-23,Tuscaloosa,AL,USA,R,R,75,185,,1,0.484,15,24,3,1,2,1,redmt001,Tike Redman,Brother
+Preston Tucker,tuckp001,1990-07-06,Tampa,FL,USA,L,L,72,210,,3,0.982,243,600,133,23,68,41,tuckk001,Kyle Tucker,Brother
+Prince Fielder,fielp001,1984-05-09,Ontario,CA,USA,L,R,71,275,,12,0.887,1611,5821,1645,319,1028,847,fielc001,Cecil Fielder,Son
+Quinn Mack,mackq001,1965-09-11,Los Angeles,CA,USA,L,L,70,185,,1,0.654,5,21,5,0,2,1,macks001,Steve Macko,Brother
+Radhames Dykhoff,dykhr001,1974-09-27,Paradera,Paradera,Aruba,L,L,72,205,,1,,1,0,0,0,0,0,ponss001,Sidney Ponson,Cousin
+Rafael Belliard,bellr002,1961-10-24,Pueblo Nuevo,Valverde,D.R.,R,R,66,160,,17,0.53,1155,2301,508,2,142,136,bellr001,Rob Belloir,Cousin
+Rafael Devers,dever001,1996-10-24,Sanchez,Samaná,D.R.,L,R,72,240,,9,0.977,1143,4409,1215,235,747,470,devej001,Jose Devers,Cousin
+Rafael Palmeiro,palmr001,1964-09-24,Havana,La Habana,Cuba,L,L,72,180,,20,0.885,2831,10472,3020,569,1835,1353,palmo001,Orlando Palmeiro,Cousin
+Ralph Garcia,garcr901,1948-12-14,Los Angeles,CA,USA,R,R,72,195,,2,,11,0,0,0,0,0,carav901,Victor Caratini,Father-in-Law
+Ramon Aviles,avilr101,1952-01-22,Manati,,P.R.,R,R,69,155,,4,0.688,117,190,51,2,24,21,avilm001,Mike Aviles,Uncle
+Ramon Cabrera,cabrr001,1989-11-05,Caracas,Distrito Capital,Venezuela,B,R,68,195,,2,0.67,74,201,53,4,26,8,cabra001,Alex Cabrera,Son
+Ramon Ortiz,ortir101,1973-05-23,Cotuí,Sánchez Ramírez,D.R.,R,R,72,175,,12,0.26,308,144,11,1,4,5,ortib101,,Brother
+Ramon Urias,uriar001,1994-06-03,Magdalena de Kino,Sonora,México,R,R,72,190,,6,0.86,541,1674,431,50,215,137,urial001,Luis Urias,Brother
+Randy Brown,browr001,1943-08-29,Leesburg,FL,USA,L,R,67,170,,2,0.458,18,29,4,0,0,6,burke001,Ellis Burks,Cousin
+Randy Flores,florr001,1975-07-31,Bellflower,CA,USA,L,L,72,190,,8,0.0,350,8,0,0,0,0,florr002,Ron Flores,Brother
+Randy Hundley,hundr101,1942-06-01,Martinsville,VA,USA,R,R,71,170,,10,0.617,752,2361,544,49,258,192,hundt001,Todd Hundley,Father
+Randy Johnson,johnr102,1958-08-15,Miami,FL,USA,L,L,74,195,,2,0.723,101,254,62,10,36,32,johnb102,Bart Johnson,Brother
+Randy Miller,millr113,1953-03-18,Oxnard,CA,USA,R,R,73,180,,2,0.0,6,1,0,0,0,0,millj109,John Miller,Brother
+Randy Wolf,wolfr001,1976-08-22,Canoga Park,CA,USA,L,L,72,205,,16,0.501,405,694,128,5,58,32,wolfj901,Jackson Wolf,Brother
+Raul Mondesi,mondr003,1971-03-12,San Cristobal,San Cristóbal,D.R.,R,R,71,202,,13,0.979,1525,5814,1589,271,860,475,mondr002,Rick Monday,Son
+Ravelo Manzanillo,manzr001,1963-10-17,San Pedro de Macoris,San Pedro de Macorís,D.R.,L,L,72,210,,3,1.25,53,4,2,0,2,0,manzj001,Josias Manzanillo,Brother
+Ray Hayward,haywr101,1961-04-27,Enid,OK,USA,L,L,73,190,,3,0.0,20,5,0,0,0,0,haywr102,,Brother
+Ray Holbert,holbr001,1970-09-25,Torrance,CA,USA,R,R,72,170,,5,0.585,115,202,45,2,11,18,holba001,Aaron Holbert,Brother
+Ray Lankford,lankr001,1967-06-05,Los Angeles,CA,USA,L,L,71,180,,14,0.899,1701,5747,1561,238,874,828,nichc001,Carl Nichols,Nephew
+Ray Peters,peter801,1946-08-27,Buffalo,NY,USA,R,R,77,210,,1,,2,0,0,0,0,0,peteh101,,Son
+Reggie Sanders,sandr001,1949-09-09,Birmingham,AL,USA,R,R,74,205,,1,0.742,26,99,27,3,10,5,sandj001,Jared Sandberg,Uncle
+Rene Lachemann,lachr101,1945-05-04,Los Angeles,CA,USA,R,R,72,198,,1,0.344,19,60,9,0,4,1,lachb801,,Brother
+Rene Lachemann,lachr101,1945-05-04,Los Angeles,CA,USA,R,R,72,198,,1,0.344,19,60,9,0,4,1,lachm101,Marcel Lachemann,Brother
+Renie Martin,martr002,1955-08-30,Dover,DE,USA,R,R,76,190,,6,0.735,174,83,25,0,4,0,martp001,Pablo Martinez,Brother
+Rey Palacios,palar001,1962-11-08,Brooklyn,NY,USA,R,R,70,190,,3,0.56,101,114,22,3,17,7,palaj001,Josh Palacios,Uncle
+Rey Palacios,palar001,1962-11-08,Brooklyn,NY,USA,R,R,70,190,,3,0.56,101,114,22,3,17,7,palar002,Richie Palacios,Uncle
+Rey Quinones,quinr002,1963-11-11,Rio Piedras,,P.R.,R,R,71,160,,4,0.796,451,1533,373,29,159,89,quint001,Tom Quinlan,Brother
+Rich Amaral,amarr101,1962-04-01,Visalia,CA,USA,R,R,72,175,,10,0.695,727,1788,493,11,159,176,amarr002,Ruben Amaro,Father
+Rich Barnes,barnr104,1959-07-21,Palm Beach,FL,USA,R,L,76,186,,2,,10,0,0,0,0,0,barns101,Skeeter Barnes,Cousin
+Rich Butler,butlr002,1973-05-01,Toronto,ON,CAN,L,R,73,180,,3,0.63,86,251,56,7,22,19,butlr001,Rob Butler,Brother
+Rich Chiles,chilr101,1949-11-22,Sacramento,CA,USA,L,L,71,170,,6,0.659,284,618,157,6,76,50,kellg101,,Cousin
+Rich Chiles,chilr101,1949-11-22,Sacramento,CA,USA,L,L,71,170,,6,0.659,284,618,157,6,76,50,kellr102,Ron Keller,Cousin
+Rich Hacker,hackr101,1947-10-06,Belleville,IL,USA,B,R,72,160,,1,0.346,16,33,4,0,2,3,hackw102,,Nephew
+Rich Monteleone,montr101,1963-03-22,Tampa,FL,USA,R,R,74,205,,10,0.0,210,3,0,0,0,0,monta103,Al Montreuil,Father
+Rich Murray,murrr101,1957-07-06,Los Angeles,CA,USA,R,R,76,195,,2,0.589,57,204,44,4,25,11,murre001,Eddie Murray,Brother
+Rich Surhoff,surhr001,1962-10-03,Bronx,NY,USA,R,R,75,210,,1,,9,0,0,0,0,0,surhb001,B. J. Surhoff,Brother
+Rich Surhoff,surhr001,1962-10-03,Bronx,NY,USA,R,R,75,210,,1,,9,0,0,0,0,0,morab001,Bill Moran,Uncle
+Rich Surhoff,surhr001,1962-10-03,Bronx,NY,USA,R,R,75,210,,1,,9,0,0,0,0,0,morac001,Colin Moran,Uncle
+Richard Dotson,dotsr001,1959-01-10,Cincinnati,OH,USA,R,R,73,190,,12,,312,0,0,0,0,0,farrt101,Turk Farrell,Son
+Richie Barker,barkr101,1972-10-29,Revere,MA,USA,R,R,74,210,,1,,5,0,0,0,0,0,barkb002,Brian Bark,Grandfather
+Richie Palacios,palar002,1997-05-16,Brooklyn,NY,USA,L,R,70,180,,4,0.69,195,511,123,12,50,65,palaj001,Josh Palacios,Brother
+Richie Palacios,palar002,1997-05-16,Brooklyn,NY,USA,L,R,70,180,,4,0.69,195,511,123,12,50,65,palar001,Rey Palacios,Nephew
+Rick Dempsey,dempr001,1949-09-13,Fayetteville,TN,USA,R,R,72,190,,24,0.682,1766,4692,1093,96,471,592,zaung001,Gregg Zaun,Uncle
+Rick Mahler,mahlr001,1953-08-05,Austin,TX,USA,R,R,73,195,,13,0.433,394,581,104,1,37,20,mahlm001,Mickey Mahler,Brother
+Rick Miller,millr102,1948-04-19,Grand Rapids,MI,USA,L,L,72,175,,15,0.696,1482,3887,1046,28,369,454,millb110,Bob Miller,Brother
+Rick Monday,mondr002,1945-11-20,Batesville,AR,USA,L,L,75,193,,17,0.811,1845,5689,1513,227,715,876,mondr003,Raul Mondesi,Father
+Rick Porcello,porcr001,1988-12-27,Morristown,NJ,USA,R,R,77,205,,12,0.4,355,45,8,0,5,0,dents101,,Grandson
+Rick Reuschel,reusr001,1949-05-16,Quincy,IL,USA,R,R,75,215,,19,0.443,579,1115,187,4,79,46,reusp101,Paul Reuschel,Brother
+Rickie Weeks,weekr001,1982-09-13,Altamonte Springs,FL,USA,R,R,72,210,,14,0.764,1324,4417,1087,161,474,533,weekj001,Jemile Weeks,Brother
+Rico Carty,cartr101,1939-09-01,San Pedro de Macoris,San Pedro de Macorís,D.R.,R,R,75,200,,10,1.114,1148,3913,1160,142,627,473,santj001,Jose Santiago,Uncle
+Riley O'Brien,obrir001,1995-02-06,Seattle,WA,USA,R,R,76,180,,4,,52,0,0,0,0,0,obrie101,,Great Nephew
+Riley O'Brien,obrir001,1995-02-06,Seattle,WA,USA,R,R,76,180,,4,,52,0,0,0,0,0,obrij101,,Grandson
+Rob Andrews,andrr101,1952-12-11,Santa Monica,CA,USA,R,R,72,185,,5,0.616,493,1454,365,3,91,148,andrm101,Mike Andrews,Brother
+Rob Belloir,bellr001,1948-07-13,Heidelberg,Baden-Württemberg,West Germany,R,R,70,155,,4,0.526,81,167,36,0,13,12,bellr002,Rafael Belliard,Cousin
+Rob Butler,butlr001,1970-04-10,East York,ON,CAN,L,L,71,185,,4,0.63,109,218,53,0,21,19,butlr002,Rich Butler,Brother
+Rob Ducey,ducer101,1965-05-24,Toronto,ON,CAN,L,R,74,175,,13,0.936,703,1279,309,31,146,166,ducye101,,Brother
+Rob Ellis,ellir001,1950-07-03,Grand Rapids,MI,USA,R,R,71,180,,3,0.55,64,166,38,0,10,16,ellid003,Dock Ellis,Father
+Rob Ryan,ryanr002,1973-06-24,Havre,MT,USA,L,L,71,190,,3,0.691,55,64,15,2,7,5,ryanr003,Ryder Ryan,Brother
+Robbie Wine,winer001,1962-07-13,Norristown,PA,USA,R,R,74,190,,2,0.381,23,41,6,0,0,2,wineb101,Bobby Wine,Son
+Robert Suarez,suarr002,1991-03-01,Bolivar,Bolívar,Venezuela,R,R,74,210,,4,,207,0,0,0,0,0,suara001,Albert Suarez,Brother
+Roberto Alomar,alomr001,1968-02-05,Ponce,,P.R.,B,R,72,184,HOF,17,0.864,2379,9073,2724,210,1134,1032,aloms001,Sandy Alomar,Brother
+Roberto Alomar,alomr001,1968-02-05,Ponce,,P.R.,B,R,72,184,HOF,17,0.864,2379,9073,2724,210,1134,1032,aloms101,,Son
+Roberto Clemente,clemr001,1934-08-18,Carolina,,P.R.,R,R,71,175,HOF,5,0.893,612,2321,762,74,354,200,clemk001,Kody Clemens,Father
+Roberto Osuna,osunr001,1995-02-07,Juan Jose Rios,Sinaloa,México,R,R,74,217,,6,,314,0,0,0,0,0,osuna002,Al Osuna,Nephew
+Roberto Osuna,osunr001,1995-02-07,Juan Jose Rios,Sinaloa,México,R,R,74,217,,6,,314,0,0,0,0,0,osuna003,Antonio Osuna,Brother
+Roberto Peña,penar001,1937-04-17,Santo Domingo,Distrito Nacional,D.R.,R,R,68,170,,4,0.76,530,1720,427,11,141,98,penaf001,Francisco Peña,Uncle
+Roberto Peña,penar001,1937-04-17,Santo Domingo,Distrito Nacional,D.R.,R,R,68,170,,4,0.76,530,1720,427,11,141,98,penat002,,Uncle
+Roberto Peña,penar001,1937-04-17,Santo Domingo,Distrito Nacional,D.R.,R,R,68,170,,4,0.76,530,1720,427,11,141,98,penat001,Tony Peña,Brother
+Roberto Rivera,river002,1969-01-01,Bayamon,,P.R.,L,L,72,175,,2,,19,0,0,0,0,0,rivem002,Mickey Rivers,Cousin
+Robin Yount,younr001,1955-09-16,Danville,IL,USA,R,R,72,165,HOF,20,0.772,2856,11008,3142,251,1406,966,younl101,Larry Yount,Brother
+Robinson Cano,canor001,1982-10-22,San Pedro de Macoris,San Pedro de Macorís,D.R.,L,R,72,228,,17,0.847,2267,8773,2639,335,1306,620,canoj001,Jose Cano,Son
+Rod Booker,bookr001,1958-09-04,Los Angeles,CA,USA,L,R,72,175,,5,0.621,173,274,68,0,28,27,robij103,Jeff Robinson,Related To
+Rod Correia,corrr101,1967-09-13,Providence,RI,USA,R,R,71,185,,3,0.623,84,166,43,0,12,6,corrj101,,Father
+Rodney McCray,mccrr001,1963-09-13,Detroit,MI,USA,R,R,70,175,,3,0.481,67,14,3,0,1,1,mccrg001,Grant McCray,Father
+Roger Cedeno,ceder001,1974-08-16,Valencia,Carabobo,Venezuela,B,R,73,165,,11,0.71,1100,3174,865,40,274,319,solay001,Yangervis Solarte,Uncle
+Roger Clemens,clemr101,1962-08-04,Dayton,OH,USA,R,R,76,205,,24,0.443,709,179,31,0,12,13,cleme001,Edgard Clemente,Uncle
+Roger Kieschnick,kiesr001,1987-01-21,Dallas,TX,USA,L,R,75,225,,2,0.513,63,125,25,1,7,11,kiesb001,Brooks Kieschnick,Nephew
+Roger Maris,marir102,1934-09-10,Hibbing,MN,USA,L,R,72,197,,1,0.681,100,310,79,5,45,24,marim101,Michael Mariot,Brother
+Roger Salkeld,salkr001,1971-03-06,Burbank,CA,USA,R,R,77,215,,3,0.092,45,32,1,0,0,1,salkb101,,Grandson
+Ron Allen,aller101,1943-12-23,Wampum,PA,USA,B,R,75,205,,1,0.65,7,11,1,1,1,3,alled101,Dick Allen,Brother
+Ron Allen,aller101,1943-12-23,Wampum,PA,USA,B,R,75,205,,1,0.65,7,11,1,1,1,3,alleh104,Hank Allen,Brother
+Ron Clark,clarr101,1943-01-14,Fort Worth,TX,USA,R,R,70,175,,5,0.7,205,469,89,3,31,37,clars102,Stan Clarke,Brother
+Ron Davis,davir001,1941-10-21,Roanoke Rapids,NC,USA,R,R,72,175,,2,0.966,147,360,75,1,21,25,davii001,Ike Davis,Father
+Ron Davis,davir001,1941-10-21,Roanoke Rapids,NC,USA,R,R,72,175,,2,0.966,147,360,75,1,21,25,murfr101,,Nephew
+Ron Flores,florr002,1979-08-09,Whittier,CA,USA,L,L,71,190,,3,0.0,53,1,0,0,0,0,florr001,Randy Flores,Brother
+Ron Johnson,johnr002,1956-03-23,Long Beach,CA,USA,R,R,75,215,,3,0.662,22,46,12,0,2,7,johnc003,Charles Johnson,Father
+Ron Keller,kellr102,1943-06-03,Indianapolis,IN,USA,R,R,74,200,,1,0.0,8,1,0,0,0,0,chilr101,Rich Chiles,Cousin
+Ron Keller,kellr102,1943-06-03,Indianapolis,IN,USA,R,R,74,200,,1,0.0,8,1,0,0,0,0,kellg101,,Brother
+Ron Keller,kellr102,1943-06-03,Indianapolis,IN,USA,R,R,74,200,,1,0.0,8,1,0,0,0,0,langb102,,Nephew
+Ron LeFlore,leflr101,1948-06-16,Detroit,MI,USA,R,R,72,200,,9,0.734,1099,4458,1283,59,353,363,stevt001,Todd Steverson,Cousin
+Ron Lolich,lolir101,1946-09-19,Portland,OR,USA,R,R,73,185,,3,0.548,87,228,48,4,23,11,lolim101,Mickey Lolich,Cousin
+Ron Perranoski,perrr101,1936-04-01,Paterson,NJ,USA,L,L,72,180,,6,0.129,289,61,3,0,1,2,perzs101,Stan Perzanowski,Cousin
+Ron Roenicke,roenr001,1956-08-19,Covina,CA,USA,B,L,72,180,,8,0.893,527,1076,256,17,113,190,roenj001,Josh Roenicke,Uncle
+Ron Roenicke,roenr001,1956-08-19,Covina,CA,USA,B,L,72,180,,8,0.893,527,1076,256,17,113,190,roeng001,Gary Roenicke,Brother
+Ron Willis,willr801,1943-07-12,Willisville,TN,USA,R,R,74,185,,3,0.17,119,17,1,0,1,1,willd104,Dallas Williams,Son
+Ronald Acuña Jr.,acunr001,1997-12-18,La Guaira,Vargas,Venezuela,R,R,72,205,,8,0.908,816,3156,913,186,459,439,acunl001,Luisangel Acuña,Brother
+Ronald Acuña Jr.,acunr001,1997-12-18,La Guaira,Vargas,Venezuela,R,R,72,205,,8,0.908,816,3156,913,186,459,439,campv001,Vicente Campos,Cousin
+Ronald Acuña Jr.,acunr001,1997-12-18,La Guaira,Vargas,Venezuela,R,R,72,205,,8,0.908,816,3156,913,186,459,439,escoa003,Angel Escobar,Cousin
+Ronald Acuña Jr.,acunr001,1997-12-18,La Guaira,Vargas,Venezuela,R,R,72,205,,8,0.908,816,3156,913,186,459,439,escoe002,Eduardo Escobar,Cousin
+Ronald Acuña Jr.,acunr001,1997-12-18,La Guaira,Vargas,Venezuela,R,R,72,205,,8,0.908,816,3156,913,186,459,439,escoj001,Jose Escobar,Nephew
+Ronald Acuña Jr.,acunr001,1997-12-18,La Guaira,Vargas,Venezuela,R,R,72,205,,8,0.908,816,3156,913,186,459,439,escok001,Kelvim Escobar,Cousin
+Rondin Johnson,johnr104,1958-12-16,Bremerton,WA,USA,B,R,70,160,,1,0.581,11,31,8,0,2,0,johnr105,Roy Johnson,Father
+Ronnie Dawson,dawsr101,1995-05-19,Grove City,OH,USA,L,R,74,217,,2,0.347,4,8,1,0,0,1,dawsj101,,Brother
+Ross Grimsley,grimr101,1950-01-07,Topeka,KS,USA,L,L,75,195,,11,0.283,346,353,45,0,15,6,grimr102,,Son
+Rougned Odor,odorr001,1994-02-03,Maracaibo,Zulia,Venezuela,L,R,71,200,,10,0.71,1154,4044,930,178,568,269,odorr801,,Nephew
+Rougned Odor,odorr001,1994-02-03,Maracaibo,Zulia,Venezuela,L,R,71,200,,10,0.71,1154,4044,930,178,568,269,zambe001,Eddie Zambrano,Nephew
+Roy Foster,fostr105,1945-07-29,Bixby,OK,USA,R,R,72,185,,3,0.774,337,1016,257,45,118,110,fostw101,,Half Brother
+Roy Johnson,johnr105,1959-06-27,Parkin,AR,USA,L,L,76,205,,3,0.524,36,70,12,1,4,8,johnr104,Rondin Johnson,Son
+Roy Smalley,smalr001,1952-10-25,Los Angeles,CA,USA,B,R,73,185,,13,0.884,1653,5657,1454,163,694,771,maucg101,,Nephew
+Roy Smalley,smalr001,1952-10-25,Los Angeles,CA,USA,B,R,73,185,,13,0.884,1653,5657,1454,163,694,771,smalr101,,Son
+Roy Thomas,thomr101,1953-06-22,Quantico,VA,USA,R,R,77,215,,8,0.29,182,34,4,0,1,1,thomb101,Bobby Thompson,Brother
+Roy White,whitr001,1943-12-27,Los Angeles,CA,USA,B,R,70,160,,12,0.776,1682,6078,1670,151,717,874,manuj101,Jerry Manuel,Son-in-Law
+Royle Stillman,stilr101,1951-01-02,Santa Monica,CA,USA,L,L,71,180,,3,0.634,89,155,33,3,15,21,stilk001,Kurt Stillwell,Father
+Ruben Amaro,amarr002,1936-01-06,Nuevo Laredo,Tamaulipas,México,R,R,71,170,,2,0.473,88,68,11,0,1,13,amarr101,Rich Amaral,Son
+Ruben Gotay,gotar001,1982-12-25,Rio Piedras,,P.R.,B,R,71,175,,4,0.685,316,726,185,12,77,60,gotaj101,Julio Gotay,Nephew
+Ruddy Lugo,lugor002,1980-05-22,Barahona,Barahona,D.R.,R,R,72,210,,2,,102,0,0,0,0,0,lugoj001,Julio Lugo,Brother
+Russ Mitchell,mitcr001,1985-02-15,Rome,GA,USA,R,R,71,200,,2,0.499,40,93,14,4,7,7,willa004,Albert Williams,Cousin
+Rusty Ryal,ryalr001,1983-03-16,Ponca City,OK,USA,R,R,74,200,,2,0.721,134,266,70,6,20,14,ryalm001,Mark Ryal,Son
+Rusty Torres,torrr102,1948-09-30,Aguadilla,,P.R.,B,R,70,175,,9,0.635,654,1314,279,35,126,164,torrg101,Gleyber Torres,Father
+Ryan Brasier,brasr101,1987-08-26,Wichita Falls,TX,USA,R,R,72,227,,9,,325,0,0,0,0,0,brask101,,Brother
+Ryan Christenson,chrir101,1974-03-28,Redlands,CA,USA,R,R,71,175,,6,0.636,452,998,222,16,102,114,chril102,Larry Christenson,Brother
+Ryan Fernandez,fernr101,1998-06-11,Tampa,FL,USA,R,R,72,200,,2,,94,0,0,0,0,0,fernj101,Jared Fernandez,Brother
+Ryan Ludwick,ludwr001,1978-07-13,Satellite Beach,FL,USA,R,L,74,215,,12,0.996,1065,3549,923,154,587,339,ludwe001,Eric Ludwick,Brother
+Ryan Minor,minor001,1974-01-05,Canton,OH,USA,R,R,79,225,,4,0.487,142,317,56,5,27,20,minod001,Damon Minor,Brother
+Ryan Walker,walkr101,1995-11-26,Arlington,WA,USA,R,R,74,200,,3,,193,0,0,0,0,0,walkv801,,Brother
+Ryan Weathers,weatr001,1999-12-17,Loretto,TN,USA,R,L,73,230,,5,0.438,72,27,4,1,1,1,weatd001,David Weathers,Son
+Ryan Webb,webbr001,1986-02-05,Clearwater,FL,USA,R,R,78,245,,8,0.4,375,5,1,0,0,0,webbh101,Hank Webb,Son
+Ryan Wheeler,wheer001,1988-07-10,Torrance,CA,USA,L,R,75,230,,3,0.615,109,206,48,3,30,15,wheej001,Jason Wheeler,Brother
+Ryder Ryan,ryanr003,1995-05-11,Huntersville,NC,USA,R,R,74,205,,2,,16,0,0,0,0,0,ryanr002,Rob Ryan,Brother
+Sal Bando,bands101,1944-02-13,Cleveland,OH,USA,R,R,72,195,,14,0.764,1961,6906,1758,242,1032,1014,bandc001,Chris Bando,Brother
+Sal Butera,butes001,1952-09-25,Richmond Hill,NY,USA,R,R,72,190,,9,0.699,359,801,182,8,76,86,buted001,Drew Butera,Father
+Salomon Torres,torrs002,1972-03-11,San Pedro de Macoris,San Pedro de Macorís,D.R.,R,R,71,150,,12,0.345,499,103,15,0,1,2,torrp101,Pablo Torrealba,Son
+Sam Demel,demes101,1985-10-23,Channelview,TX,USA,R,R,72,210,,3,,72,0,0,0,0,0,dietd001,Dick Dietz,Grandfather
+Sam Gaviglio,gavis001,1990-05-22,Ashland,OR,USA,R,R,73,215,,4,0.625,98,8,2,0,0,0,houkr101,,Great Grandfather
+Sam Narron,narrs001,1981-07-12,Goldsboro,NC,USA,L,L,79,200,,1,,1,0,0,0,0,0,narrs101,,Grandson
+Sandy Alomar,aloms001,1943-10-19,Salinas,,P.R.,B,R,69,140,,11,0.698,1337,4518,1122,13,266,295,alomr001,Roberto Alomar,Brother
+Sandy Alomar,aloms001,1943-10-19,Salinas,,P.R.,B,R,69,140,,11,0.698,1337,4518,1122,13,266,295,aloms101,,Son
+Scott Alexander,alexs001,1989-07-10,Santa Rosa,CA,USA,L,L,74,195,,11,0.0,349,8,0,0,0,0,alexj001,Jason Alexander,Brother
+Scott Bankhead,banks101,1963-07-31,Raleigh,NC,USA,R,R,70,175,,10,0.444,267,9,2,0,0,0,bankd101,,Brother
+Scott Bankhead,banks101,1963-07-31,Raleigh,NC,USA,R,R,70,175,,10,0.444,267,9,2,0,0,0,bankf101,,Brother
+Scott Coolbaugh,cools001,1966-06-13,Binghamton,NY,USA,R,R,70,185,,4,0.592,167,432,93,8,41,39,coolm001,Mike Coolbaugh,Brother
+Scott Eyre,eyres001,1972-05-30,Inglewood,CA,USA,L,L,73,160,,13,0.368,617,13,2,0,0,1,eyrew001,Willie Eyre,Brother
+Scott Fletcher,flets001,1958-07-30,Fort Walton Beach,FL,USA,R,R,71,168,,15,0.742,1612,5258,1376,34,510,514,barrm003,Manuel Barrios,Cousin
+Scott Fletcher,flets001,1958-07-30,Fort Walton Beach,FL,USA,R,R,71,168,,15,0.742,1612,5258,1376,34,510,514,beckg001,Glenn Beckert,Father-in-Law
+Scott Hairston,hairs001,1980-05-25,Fort Worth,TX,USA,R,R,72,200,,11,1.012,923,2431,589,106,313,175,hairj001,John Hairston,Son
+Scott Hairston,hairs001,1980-05-25,Fort Worth,TX,USA,R,R,72,200,,11,1.012,923,2431,589,106,313,175,hairj002,Jerry Hairston,Brother
+Scott Hairston,hairs001,1980-05-25,Fort Worth,TX,USA,R,R,72,200,,11,1.012,923,2431,589,106,313,175,hairj101,,Nephew
+Scott Hairston,hairs001,1980-05-25,Fort Worth,TX,USA,R,R,72,200,,11,1.012,923,2431,589,106,313,175,hairs101,,Grandson
+Scott Heineman,heins001,1992-12-04,Pacific Palisades,CA,USA,R,R,73,220,,3,0.573,68,157,27,5,17,14,heint001,Tom Heintzelman,Brother
+Scott Northey,norts101,1946-10-15,Philadelphia,PA,USA,R,R,72,175,,1,0.748,20,61,16,1,7,7,nortr101,,Son
+Scott Sanderson,sands002,1956-07-22,Dearborn,MI,USA,R,R,77,195,,19,0.288,473,474,46,2,26,26,sandc002,Charlie Sands,Father
+Scott Spiezio,spies001,1972-09-21,Joliet,IL,USA,B,R,74,195,,12,0.747,1274,3899,996,119,549,412,spiee101,Ed Spiezio,Son
+Sean Burroughs,burrs001,1980-09-12,Atlanta,GA,USA,L,R,73,195,,7,0.69,528,1664,463,12,143,119,burrj001,Jeff Burroughs,Son
+Shane Victorino,victs001,1980-11-30,Wailuku,HI,USA,R,R,69,190,,12,0.876,1299,4630,1274,108,489,381,texek001,Kanekoa Texeira,Cousin
+Shawn Jeter,jetes001,1966-06-28,Shreveport,LA,USA,L,R,74,185,,1,0.222,13,18,2,0,0,0,jetej101,Johnny Jeter,Son
+Shawn Kelley,kells102,1984-04-26,Louisville,KY,USA,R,R,74,237,,11,0.0,494,2,0,0,0,0,kellg102,,Brother
+Shelley Duncan,duncs001,1979-09-29,Tucson,AZ,USA,R,R,77,215,,7,0.725,330,885,200,43,144,97,duncc002,Courtney Duncan,Brother
+Shelley Duncan,duncs001,1979-09-29,Tucson,AZ,USA,R,R,77,215,,7,0.725,330,885,200,43,144,97,duncd101,Dave Duncan,Son
+Sid Roberson,robes102,1971-09-07,Jacksonville,FL,USA,L,L,69,170,,1,,26,0,0,0,0,0,grifc101,,Nephew
+Sidney Ponson,ponss001,1976-11-02,Noord,Noord,Aruba,R,R,73,220,,12,0.378,298,65,9,0,1,3,dykhr001,Radhames Dykhoff,Cousin
+Sixto Lezcano,lezcs001,1953-11-28,Arecibo,,P.R.,R,R,70,165,,12,0.857,1291,4134,1122,148,591,576,lezcc101,Carlos Lezcano,Cousin
+Skeeter Barnes,barns101,1957-03-07,Cincinnati,OH,USA,R,R,71,175,,9,0.695,353,614,159,14,83,41,barnr104,Rich Barnes,Cousin
+Spencer Kieboom,kiebs001,1991-03-16,Mount Pleasant,SC,USA,R,R,72,210,,2,0.647,53,125,29,2,13,17,kiebc001,Carter Kieboom,Brother
+Spike Owen,owens001,1961-04-19,Cleburne,TX,USA,B,R,69,165,,13,0.723,1544,4930,1211,46,439,569,owend001,Dave Owen,Brother
+Stan Clarke,clars102,1960-08-09,Toledo,OH,USA,R,L,73,180,,6,,50,0,0,0,0,0,clarr101,Ron Clark,Brother
+Stan Cliburn,clibs001,1956-12-19,Jackson,MS,USA,R,R,72,195,,1,0.538,54,56,10,2,6,3,clibs101,Stew Cliburn,Brother
+Stan Javier,javis001,1964-01-09,San Francisco de Macoris,Duarte,D.R.,B,R,72,185,,17,0.851,1763,5047,1358,57,503,578,javij101,Julian Javier,Son
+Stan Perzanowski,perzs101,1950-08-25,East Chicago,IN,USA,B,R,74,170,,5,0.0,37,2,0,0,0,0,perrr101,Ron Perranoski,Cousin
+Stephen Drew,drews001,1983-03-16,Hahira,GA,USA,L,R,72,220,,12,0.817,1268,4403,1109,123,524,435,drewj001,J. D. Drew,Brother
+Stephen Drew,drews001,1983-03-16,Hahira,GA,USA,L,R,72,220,,12,0.817,1268,4403,1109,123,524,435,drewt001,Tim Drew,Brother
+Stephen Larkin,larks001,1973-07-24,Cincinnati,OH,USA,L,L,72,190,,1,0.666,1,3,1,0,0,0,larkb001,Barry Larkin,Brother
+Stephen Strasburg,stras101,1988-07-20,San Diego,CA,USA,R,R,77,239,,13,0.4,248,440,67,4,29,24,robib103,Bill Robinson,Brother-in-Law
+Steve Bedrosian,bedrs001,1957-12-06,Methuen,MA,USA,R,R,75,200,,14,0.213,732,153,15,0,2,3,bedrc001,Cam Bedrosian,Father
+Steve Busby,busbs101,1949-09-29,Burbank,CA,USA,R,R,74,205,,8,0.467,167,15,3,0,4,0,busbj101,,Cousin
+Steve Crawford,craws901,1958-04-29,Pryor,OK,USA,R,R,77,225,,10,,277,0,0,0,0,0,crawj901,Joe Crawford,Father
+Steve Dillard,dills101,1951-02-08,Memphis,TN,USA,R,R,73,180,,8,0.638,438,1013,246,13,102,76,dillt001,Tim Dillard,Father
+Steve Dreyer,dreys001,1969-11-19,Ames,IA,USA,R,R,75,185,,2,,15,0,0,0,0,0,dreyj001,Jack Dreyer,Father
+Steve Ellsworth,ellss001,1960-07-30,Chicago,IL,USA,R,R,80,220,,1,,8,0,0,0,0,0,ellsd101,Dick Ellsworth,Son
+Steve Grilli,grils101,1949-05-02,Brooklyn,NY,USA,R,R,74,170,,4,,70,0,0,0,0,0,grilj001,Jason Grilli,Father
+Steve Hammond,hamms101,1957-05-09,Atlanta,GA,USA,L,R,74,190,,1,0.562,46,126,29,1,11,4,hammc001,Chris Hammond,Brother
+Steve Johnson,johns001,1987-08-31,Baltimore,MD,USA,R,R,73,220,,4,,43,0,0,0,0,0,johnd001,Deron Johnson,Son
+Steve Jones,jones101,1941-04-22,Huntington Park,CA,USA,L,L,70,175,,2,0.384,27,9,1,0,0,2,joneg102,Gary Jones,Brother
+Steve Kiefer,kiefs001,1960-10-18,Chicago,IL,USA,R,R,73,175,,6,0.575,105,229,44,7,30,12,kiefm001,Mark Kiefer,Brother
+Steve Lombardozzi,lombs001,1960-04-26,Malden,MA,USA,R,R,72,175,,6,0.654,446,1264,294,20,107,131,lombs002,,Father
+Steve Macko,macks001,1954-09-06,Burlington,IA,USA,L,R,70,160,,2,0.597,25,60,15,0,5,4,mackq001,Quinn Mack,Brother
+Steve Soderstrom,sodes001,1972-04-03,Turlock,CA,USA,R,R,75,215,,1,0.0,3,5,0,0,0,0,sodet001,Tyler Soderstrom,Father
+Steve Stanicek,stans001,1961-06-19,Lake Forest,IL,USA,R,R,72,190,,2,0.375,13,16,3,0,1,0,stanp001,Pete Stanicek,Brother
+Steve Swisher,swiss101,1951-08-09,Parkersburg,WV,USA,R,R,74,205,,9,0.581,509,1414,305,20,124,118,swisn001,Nick Swisher,Father
+Steve Trout,trous001,1957-07-30,Detroit,MI,USA,L,L,76,195,,12,0.358,301,238,38,0,9,9,troud101,,Son
+Steve Woodard,woods102,1975-05-15,Hartselle,AL,USA,L,R,76,225,,7,0.314,162,126,15,0,6,7,vaugf101,,Nephew
+Steven Tolleson,tolls001,1983-11-01,Spartanburg,SC,USA,R,R,71,185,,4,0.671,182,331,81,6,29,24,tollw001,Wayne Tolleson,Son
+Steven Wright,wrigs101,1984-08-30,Torrance,CA,USA,R,R,74,215,,7,0.0,82,5,0,0,0,0,wrigh101,,Brother
+Steven Wright,wrigs101,1984-08-30,Torrance,CA,USA,R,R,74,215,,7,0.0,82,5,0,0,0,0,wrigg101,George Wright,Brother
+Stew Cliburn,clibs101,1956-12-19,Jackson,MS,USA,R,R,72,195,,3,,86,0,0,0,0,0,clibs001,Stan Cliburn,Brother
+Stu Pederson,pedes001,1960-01-28,Palo Alto,CA,USA,L,L,72,185,,1,0.0,8,4,0,0,1,0,pedej001,Joc Pederson,Father
+Stu Pomeranz,pomes001,1984-12-17,Dallas,TX,USA,R,R,79,220,,1,,3,0,0,0,0,0,buckg101,Gary Buckels,Great Grandfather
+Stu Pomeranz,pomes001,1984-12-17,Dallas,TX,USA,R,R,79,220,,1,,3,0,0,0,0,0,pomed001,Drew Pomeranz,Brother
+Sugar Ray Marimon,maris001,1988-09-30,Cartagena,Bolívar,Colombia,R,R,73,195,,1,0.762,16,6,2,0,0,1,tehej001,Julio Teheran,Cousin
+Tanner Rainey,raint002,1992-12-25,Hammond,LA,USA,R,R,74,244,,8,0.0,211,1,0,0,0,0,raint001,Tim Raines,Son
+Taylor Rogers,roget001,1990-12-17,Littleton,CO,USA,L,L,75,190,,10,,566,0,0,0,0,0,roget002,Tyler Rogers,Brother
+Taylor Thompson,thomt104,1987-06-18,Montgomery,AL,USA,R,R,76,240,,1,,5,0,0,0,0,0,thomh101,,Brother
+Ted Ford,fordt102,1947-02-07,Vineland,NJ,USA,R,R,70,180,,4,0.605,240,711,156,17,68,51,fordd002,Dan Ford,Grandfather
+Terry Clark,clart001,1960-10-18,Los Angeles,CA,USA,R,R,74,195,,6,1.333,91,3,2,0,0,0,clarm003,Marty Clary,Father
+Terry Francona,frant101,1959-04-22,Aberdeen,SD,USA,L,L,73,190,,10,0.652,708,1731,474,16,143,65,frant001,Tito Francona,Father
+Terry Hughes,hught102,1949-05-13,Spartanburg,SC,USA,R,R,73,185,,3,0.56,54,86,18,1,7,7,creej101,,Cousin
+Terry Kennedy,kennt001,1956-06-04,Euclid,OH,USA,L,R,75,220,,14,0.7,1491,4979,1313,113,628,365,kennb104,Buddy Kennedy,Son
+Terry Mathews,matht002,1964-10-05,Alexandria,LA,USA,L,R,74,200,,8,0.875,324,24,9,0,3,0,mathn101,,Son
+Terry Shumpert,shumt001,1966-08-16,Paducah,KY,USA,R,R,71,190,,14,0.724,854,1969,497,49,223,166,bettm001,Mookie Betts,Uncle
+Thomas Jacquez,jacqt001,1975-12-29,Stockton,CA,USA,L,L,74,195,,1,,9,0,0,0,0,0,jacqp101,Pat Jacquez,Son
+Tike Redman,redmt001,1977-03-10,Tuscaloosa,AL,USA,L,L,71,175,,6,0.701,432,1370,385,17,117,66,redmp001,Prentice Redman,Brother
+Tim Dillard,dillt001,1983-07-19,Sarasota,FL,USA,R,R,77,215,,4,1.0,73,2,1,0,0,0,dills101,Steve Dillard,Son
+Tim Drew,drewt001,1978-08-31,Valdosta,GA,USA,R,R,73,195,,5,0.125,36,7,0,0,0,1,drews001,Stephen Drew,Brother
+Tim Drew,drewt001,1978-08-31,Valdosta,GA,USA,R,R,73,195,,5,0.125,36,7,0,0,0,1,drewj001,J. D. Drew,Brother
+Tim Flannery,flant001,1957-09-29,Tulsa,OK,USA,L,R,71,175,,11,0.653,972,2473,631,9,209,277,smith106,,Nephew
+Tim Hulett,hulet001,1960-01-12,Springfield,IL,USA,R,R,72,185,,12,0.669,720,2128,529,48,220,145,hulet002,Tug Hulett,Father
+Tim Lopes,lopet001,1994-06-24,Los Angeles,CA,USA,R,R,71,180,,3,0.662,94,264,65,3,27,22,lopec001,Carlos Lopez,Brother
+Tim Raines,raint001,1959-09-16,Sanford,FL,USA,B,R,68,160,HOF,23,0.819,2502,8872,2605,170,980,1330,raint002,Tanner Rainey,Father
+Tim Worrell,worrt002,1967-07-05,Pasadena,CA,USA,R,R,76,210,,14,0.252,678,81,8,0,4,4,worrt001,Todd Worrell,Brother
+Tim Young,yount101,1973-10-15,Gulfport,MS,USA,L,L,69,170,,2,,18,0,0,0,0,0,younm101,Mike Young,Brother
+Timothy Jones,jonet901,1954-01-24,Sacramento,CA,USA,B,R,77,220,,1,0.0,3,2,0,0,0,0,jonea901,Al Jones,Brother
+Tito Francona,frant001,1933-11-04,Aliquippa,PA,USA,L,L,71,190,,3,1.088,289,617,177,8,99,88,frant101,Terry Francona,Son
+Todd Benzinger,benzt001,1963-02-11,Dayton,KY,USA,B,R,73,185,,9,0.771,924,2856,733,66,376,181,grosd101,,Nephew
+Todd Burns,burnt101,1963-07-06,Maywood,CA,USA,R,R,74,186,,6,0.0,203,3,0,0,0,0,burnj901,Jeromy Burnitz,Brother
+Todd Frazier,frazt001,1986-02-12,Point Pleasant,NJ,USA,R,R,75,215,,11,0.874,1244,4392,1059,218,640,438,frazj001,Jeff Frazier,Brother
+Todd Hundley,hundt001,1969-05-27,Martinsville,VA,USA,B,R,71,170,,14,0.763,1225,3769,883,202,599,453,hundr101,Randy Hundley,Son
+Todd Steverson,stevt001,1971-11-15,Los Angeles,CA,USA,R,R,74,194,,2,0.729,31,43,11,2,6,6,leflr101,Ron LeFlore,Cousin
+Todd Stottlemyre,stott001,1965-05-20,Sunnyside,WA,USA,L,R,75,195,,14,0.545,373,242,50,1,11,28,stotm001,Mel Stottlemyre,Brother
+Todd Stottlemyre,stott001,1965-05-20,Sunnyside,WA,USA,L,R,75,195,,14,0.545,373,242,50,1,11,28,stotm101,,Son
+Todd Worrell,worrt001,1959-09-28,Arcadia,CA,USA,R,R,77,215,,11,0.255,617,27,2,0,0,1,worrt002,Tim Worrell,Brother
+Tom Brookens,broot001,1953-08-10,Chambersburg,PA,USA,R,R,70,165,,12,0.663,1336,3865,950,71,431,281,brooi101,Ike Brookens,Cousin
+Tom Donohue,donot102,1952-11-15,Mineola,NY,USA,R,R,72,185,,2,0.51,122,325,65,5,28,10,donoj101,,Brother
+Tom Foley,folet101,1959-09-09,Fort Benning,GA,USA,L,R,73,175,,13,0.772,1108,2708,661,32,263,232,folew101,,Brother
+Tom Glavine,glavt001,1966-03-25,Concord,MA,USA,L,L,72,175,HOF,22,0.454,709,1323,246,1,90,101,glavm001,Mike Glavine,Brother
+Tom Gordon,gordt001,1967-11-18,Sebring,FL,USA,R,R,69,160,,21,0.0,893,2,0,0,0,0,gordd002,Dave Van Gorder,Father
+Tom Gordon,gordt001,1967-11-18,Sebring,FL,USA,R,R,69,160,,21,0.0,893,2,0,0,0,0,gordn001,Nick Gordon,Father
+Tom Gorman,gormt101,1957-12-16,Portland,OR,USA,L,L,76,194,,7,0.143,126,14,1,0,0,0,gormb901,,Father
+Tom Grieve,griet101,1948-03-04,Pittsfield,MA,USA,R,R,74,190,,9,0.702,670,1907,474,65,254,135,grieb001,Ben Grieve,Father
+Tom Haller,hallt102,1937-06-23,Lockport,IL,USA,L,R,76,195,,5,0.728,533,1567,424,27,184,166,hallb901,,Brother
+Tom Heintzelman,heint001,1946-11-03,St. Charles,MO,USA,R,R,73,180,,4,0.654,90,140,34,3,12,14,heins001,Scott Heineman,Brother
+Tom Paciorek,pacit001,1946-11-02,Detroit,MI,USA,R,R,76,215,,18,0.818,1392,4121,1162,86,503,245,pacij001,Jim Paciorek,Brother
+Tom Paciorek,pacit001,1946-11-02,Detroit,MI,USA,R,R,76,215,,18,0.818,1392,4121,1162,86,503,245,pacij101,,Brother
+Tom Pagnozzi,pagnt001,1962-07-30,Tucson,AZ,USA,R,R,72,190,,12,0.658,927,2896,733,44,320,189,pagnm001,Matt Pagnozzi,Uncle
+Tom Quinlan,quint001,1968-03-27,St. Paul,MN,USA,R,R,75,200,,4,0.493,42,58,9,1,5,5,quinr002,Rey Quinones,Brother
+Tom Robson,robst101,1946-01-15,Rochester,NY,USA,R,R,75,215,,2,0.507,23,48,10,0,4,5,mousm001,Mike Moustakas,Uncle
+Tom Thobe,thobt001,1969-09-03,Covington,KY,USA,L,L,78,195,,2,0.0,7,1,0,0,0,0,thobj001,J. J. Thobe,Brother
+Tom Tresh,trest101,1938-09-20,Detroit,MI,USA,B,R,73,180,,2,0.907,291,981,199,25,98,132,tresm101,,Son
+Tom Underwood,undet001,1953-12-22,Kokomo,IN,USA,R,L,71,170,,11,0.349,380,154,18,0,16,10,undep101,Pat Underwood,Brother
+Tom Walker,walkt103,1948-11-07,Tampa,FL,USA,R,R,73,188,,6,0.382,191,33,5,0,0,2,walkn001,Neil Walker,Father
+Tom Walker,walkt103,1948-11-07,Tampa,FL,USA,R,R,73,188,,6,0.382,191,33,5,0,0,2,kelld001,Dick Kelley,Father-in-Law
+Tom Walker,walkt103,1948-11-07,Tampa,FL,USA,R,R,73,188,,6,0.382,191,33,5,0,0,2,langc101,Chip Lang,Brother-in-Law
+Tommie Aaron,aarot101,1939-08-05,Mobile,AL,USA,R,R,75,190,,4,0.599,216,459,109,4,40,33,aaroh101,Hank Aaron,Brother
+Tommie Reynolds,reynt101,1941-08-15,Arizona,LA,USA,R,R,74,190,,4,0.616,283,651,153,7,47,59,robif102,Floyd Robinson,Cousin
+Tommy Barrett,barrt002,1960-04-02,San Fernando,CA,USA,B,R,69,157,,3,0.509,54,84,17,0,4,10,barrm001,Marty Barrett,Brother
+Tommy Cruz,cruzt101,1951-02-15,Arroyo,,P.R.,L,L,69,165,,2,0.0,7,2,0,0,0,0,cruzh101,Henry Cruz,Brother
+Tommy Cruz,cruzt101,1951-02-15,Arroyo,,P.R.,L,L,69,165,,2,0.0,7,2,0,0,0,0,cruzj001,Jose Cruz,Brother
+Tommy Cruz,cruzt101,1951-02-15,Arroyo,,P.R.,L,L,69,165,,2,0.0,7,2,0,0,0,0,cruzj004,Julio Cruz,Uncle
+Tommy Everidge,evert101,1983-04-20,Santa Rosa,CA,USA,R,R,72,275,,1,0.667,24,85,19,2,7,8,everj101,Jonathan Van Every,Uncle
+Tommy Everidge,evert101,1983-04-20,Santa Rosa,CA,USA,R,R,72,275,,1,0.667,24,85,19,2,7,8,everj102,,Uncle
+Tommy Helms,helmt101,1941-05-05,Charlotte,NC,USA,R,R,70,165,,10,0.631,1137,3915,1036,23,387,180,helmw001,Wes Helms,Uncle
+Tommy John,johnt104,1943-05-22,Terre Haute,IN,USA,R,L,75,180,,21,0.369,626,691,108,2,41,26,johnw901,Wallace Johnson,Brother
+Tony Armas,armat001,1953-07-02,Puerto Piritu,Anzoátegui,Venezuela,R,R,71,182,,14,0.74,1432,5164,1302,251,815,260,armam001,Marcos Armas,Brother
+Tony Armas,armat001,1953-07-02,Puerto Piritu,Anzoátegui,Venezuela,R,R,71,182,,14,0.74,1432,5164,1302,251,815,260,armat002,,Father
+Tony Blanco,blant101,1981-11-10,San Juan de la Maguana,San Juan,D.R.,R,R,74,200,,1,0.489,56,62,11,1,7,2,blanh101,Henry Blanco,Brother
+Tony Brewer,brewt001,1957-11-25,Coushatta,LA,USA,R,R,71,190,,1,0.411,24,37,4,1,4,4,brewm001,Mike Brewer,Brother
+Tony Conigliaro,conit101,1945-01-07,Revere,MA,USA,R,R,75,185,,4,0.742,382,1389,344,62,222,122,conib101,Billy Conigliaro,Brother
+Tony Gwynn,gwynt001,1960-05-09,Los Angeles,CA,USA,L,L,71,185,HOF,20,0.847,2440,9288,3141,135,1138,790,gwync001,Chris Gwynn,Brother
+Tony Gwynn,gwynt001,1960-05-09,Los Angeles,CA,USA,L,L,71,185,HOF,20,0.847,2440,9288,3141,135,1138,790,gwynt002,,Father
+Tony Perez,peret001,1942-05-14,Camagüey,Camagüey,Cuba,R,R,74,175,HOF,19,0.809,2406,8615,2415,337,1463,854,peree001,Eddie Perez,Father
+Tony Peña,penat001,1957-06-04,Monte Cristi,Monte Cristi,D.R.,R,R,72,175,,18,0.681,1988,6489,1687,107,708,455,penar001,Roberto Peña,Brother
+Tony Peña,penat001,1957-06-04,Monte Cristi,Monte Cristi,D.R.,R,R,72,175,,18,0.681,1988,6489,1687,107,708,455,penaf001,Francisco Peña,Father
+Tony Peña,penat001,1957-06-04,Monte Cristi,Monte Cristi,D.R.,R,R,72,175,,18,0.681,1988,6489,1687,107,708,455,penat002,,Father
+Tony Tarasco,tarat001,1970-12-09,New York,NY,USA,L,R,72,185,,8,0.709,457,1006,241,34,118,106,rollj001,Jimmy Rollins,Cousin
+Travis Hughes,hught103,1978-05-25,Newton,KS,USA,R,R,77,235,,3,2.0,24,1,1,0,0,0,hughe101,,Brother
+Travis Shaw,shawt001,1990-04-16,Washington Court House,OH,USA,L,R,76,230,,8,0.831,733,2374,563,114,366,275,shawj001,Jeff Shaw,Son
+Travis d'Arnaud,darnt001,1989-02-10,Long Beach,CA,USA,R,R,74,210,,13,0.757,953,3245,795,129,459,252,darnc001,Chase d'Arnaud,Brother
+Trevor Hoffman,hofft001,1967-10-13,Bellflower,CA,USA,R,R,73,200,HOF,18,0.318,1035,34,4,0,5,0,hoffg001,Guy Hoffman,Brother
+Trevor Megill,megit001,1993-12-05,Long Beach,CA,USA,L,R,80,250,,5,,197,0,0,0,0,0,megit002,Tylor Megill,Brother
+Tripp Cromer,cromt001,1967-11-21,Lake City,SC,USA,R,R,74,165,,8,0.606,196,524,118,12,48,27,cromd001,D. T. Cromer,Brother
+Triston McKenzie,mcket101,1997-08-02,Brooklyn,NY,USA,R,R,77,165,,6,1.0,88,2,1,0,0,0,mckej803,Joel McKeon,Great Uncle
+Tug Hulett,hulet002,1983-02-28,Springfield,IL,USA,L,R,70,185,,2,0.524,45,67,13,1,3,6,hulet001,Tim Hulett,Son
+Tug McGraw,mcgrt002,1944-08-30,Martinez,CA,USA,R,L,72,170,,16,0.462,769,170,31,1,18,9,johnc002,Cliff Johnson,Uncle
+Tug McGraw,mcgrt002,1944-08-30,Martinez,CA,USA,R,L,72,170,,16,0.462,769,170,31,1,18,9,mcgrf001,Fred McGriff,Cousin
+Turk Farrell,farrt101,1934-04-08,Boston,MA,USA,R,R,76,215,,2,0.312,100,9,1,0,0,1,dotsr001,Richard Dotson,Father
+Ty Waller,wallt001,1957-03-14,Fresno,CA,USA,R,R,72,180,,4,0.644,63,110,26,3,14,7,wallc001,Chad Wallach,Father
+Tyler Fitzgerald,fitzt001,1997-09-15,Springfield,IL,USA,R,R,75,205,,3,0.738,178,563,142,21,53,41,fitzm002,Mike Fitzgerald,Son
+Tyler Gilbert,gilbt101,1993-12-22,Santa Cruz,CA,USA,L,L,75,223,,5,0.0,80,9,0,0,0,0,gilbc101,,Brother
+Tyler Gilbert,gilbt101,1993-12-22,Santa Cruz,CA,USA,L,L,75,223,,5,0.0,80,9,0,0,0,0,gilbl101,Lucas Gilbreath,Son
+Tyler Goeddel,goedt001,1992-10-20,San Mateo,CA,USA,R,R,76,180,,1,0.549,92,213,41,4,16,17,goede001,Erik Goeddel,Brother
+Tyler Heineman,heint101,1991-06-19,Pacific Palisades,CA,USA,B,R,70,190,,6,0.947,176,409,98,4,35,35,heink101,,Son
+Tyler Mahle,mahlt001,1994-09-29,Newport Beach,CA,USA,R,R,75,210,,9,0.232,145,125,10,0,1,7,mahlg001,Greg Mahlberg,Brother
+Tyler Nevin,nevit001,1997-05-29,Poway,CA,USA,R,R,76,225,,4,0.615,192,511,104,12,49,61,nevip001,Phil Nevin,Son
+Tyler Pastornicky,pastt001,1989-12-13,Bradenton,FL,USA,R,R,71,180,,3,0.608,124,239,58,2,15,17,pastc101,Cliff Pastornicky,Son
+Tyler Pill,pillt001,1990-05-29,San Dimas,CA,USA,L,R,74,200,,1,0.0,7,5,0,0,0,0,pillb001,Brett Pill,Brother
+Tyler Rogers,roget002,1990-12-17,Littleton,CO,USA,R,R,75,181,,7,,420,0,0,0,0,0,roget001,Taylor Rogers,Brother
+Tyler Soderstrom,sodet001,2001-11-24,Turlock,CA,USA,L,R,73,200,,3,0.754,264,875,219,37,126,86,sodes001,Steve Soderstrom,Son
+Tyler Yates,yatet001,1977-08-07,Lihue,HI,USA,R,R,76,220,,5,0.167,239,12,1,0,0,0,yatek001,Kirby Yates,Brother
+Tylor Megill,megit002,1995-07-28,Long Beach,CA,USA,R,R,79,241,,5,0.562,88,28,6,0,0,1,megit001,Trevor Megill,Brother
+Tyson Ross,rosst001,1987-04-22,Berkeley,CA,USA,R,R,77,254,,10,0.953,209,190,38,2,13,6,rossj002,Joe Rosselli,Brother
+Vic Davalillo,davav101,1939-07-30,Cabimas,Zulia,Venezuela,L,L,67,150,,11,0.925,816,1862,517,13,161,93,davay101,,Brother
+Vic Harris,harrv102,1950-03-27,Los Angeles,CA,USA,B,R,71,165,,8,0.582,579,1610,349,13,121,160,harrb117,Billy Harris,Brother
+Vic Harris,harrv102,1950-03-27,Los Angeles,CA,USA,B,R,71,165,,8,0.582,579,1610,349,13,121,160,harrn102,,Brother
+Vicente Campos,campv001,1992-07-27,La Guaira,Vargas,Venezuela,R,R,75,230,,1,0.0,1,2,0,0,0,0,acunl001,Luisangel Acuña,Cousin
+Vicente Campos,campv001,1992-07-27,La Guaira,Vargas,Venezuela,R,R,75,230,,1,0.0,1,2,0,0,0,0,acunr001,Ronald Acuña Jr.,Cousin
+Vicente Campos,campv001,1992-07-27,La Guaira,Vargas,Venezuela,R,R,75,230,,1,0.0,1,2,0,0,0,0,escoa003,Angel Escobar,Cousin
+Vicente Campos,campv001,1992-07-27,La Guaira,Vargas,Venezuela,R,R,75,230,,1,0.0,1,2,0,0,0,0,escoe002,Eduardo Escobar,Cousin
+Vicente Campos,campv001,1992-07-27,La Guaira,Vargas,Venezuela,R,R,75,230,,1,0.0,1,2,0,0,0,0,escoj001,Jose Escobar,Nephew
+Vicente Campos,campv001,1992-07-27,La Guaira,Vargas,Venezuela,R,R,75,230,,1,0.0,1,2,0,0,0,0,escok001,Kelvim Escobar,Cousin
+Vicente Romo,romov101,1943-04-12,Santa Rosalia,Baja California Sur,México,R,R,73,180,,8,0.616,335,121,18,1,4,3,romoe101,Enrique Romo,Brother
+Victor Caratini,carav901,1993-08-17,Coamo,,P.R.,B,R,73,215,,9,0.692,721,1975,482,58,247,188,garcr901,Ralph Garcia,Son-in-Law
+Vladimir Guerrero,guerv001,1975-02-09,Nizao,Peravia,D.R.,R,R,75,235,HOF,16,0.931,2147,8155,2590,449,1496,737,guerw001,Wilton Guerrero,Brother
+Vladimir Guerrero,guerv001,1975-02-09,Nizao,Peravia,D.R.,R,R,75,235,HOF,16,0.931,2147,8155,2590,449,1496,737,guerv002,Vladimir Guerrero Jr.,Father
+Vladimir Guerrero,guerv001,1975-02-09,Nizao,Peravia,D.R.,R,R,75,235,HOF,16,0.931,2147,8155,2590,449,1496,737,guerg001,Gabriel Guerrero,Uncle
+Vladimir Guerrero Jr.,guerv002,1999-03-16,Montreal,QC,CAN,R,R,74,240,,7,0.861,975,3734,1077,183,591,430,guerg001,Gabriel Guerrero,Cousin
+Vladimir Guerrero Jr.,guerv002,1999-03-16,Montreal,QC,CAN,R,R,74,240,,7,0.861,975,3734,1077,183,591,430,guerv001,Vladimir Guerrero,Son
+Vladimir Guerrero Jr.,guerv002,1999-03-16,Montreal,QC,CAN,R,R,74,240,,7,0.861,975,3734,1077,183,591,430,guerw001,Wilton Guerrero,Nephew
+Wade Davis,daviw102,1985-09-07,Lake Wales,FL,USA,R,R,77,225,,13,0.5,558,8,2,0,0,0,anthe001,Eric Anthony,Father
+Wade Miller,millw101,1976-09-13,Reading,PA,USA,R,R,74,185,,9,0.389,155,273,47,0,17,4,milla101,Alan Mills,Father
+Wallace Johnson,johnw901,1956-12-25,Gary,IN,USA,B,R,72,173,,9,0.665,428,569,145,5,59,52,johnt104,Tommy John,Brother
+Wally Whitehurst,whitw103,1964-04-11,Shreveport,LA,USA,R,R,75,180,,7,0.37,163,107,16,0,3,7,whitd102,Dan Whitmer,Brother
+Wally Whitehurst,whitw103,1964-04-11,Shreveport,LA,USA,R,R,75,180,,7,0.37,163,107,16,0,3,7,white104,Ed Whitson,Cousin
+Walt Williams,willw103,1943-12-19,Brownwood,TX,USA,R,R,66,165,,8,0.683,728,2089,574,30,158,109,willm007,Mike Willis,Grandfather
+Wayne Edwards,edwaw101,1964-03-07,Burbank,CA,USA,L,L,77,185,,3,,62,0,0,0,0,0,edwat101,,Son
+Wayne Franklin,franw002,1974-03-09,Wilmington,DE,USA,L,L,74,195,,7,0.36,143,70,11,0,5,3,aybae001,Erick Aybar,Nephew
+Wayne Franklin,franw002,1974-03-09,Wilmington,DE,USA,L,L,74,195,,7,0.36,143,70,11,0,5,3,aybaw001,Willy Aybar,Nephew
+Wayne Garrett,garrw101,1947-12-03,Brooksville,FL,USA,L,R,71,175,,10,0.805,1092,3285,786,61,340,561,garra101,Adrian Garrett,Brother
+Wayne Nordhagen,nordw101,1948-07-04,Thief River Falls,MN,USA,R,R,74,205,,8,0.947,502,1423,401,39,205,54,millk005,Keith Miller,Uncle
+Wayne Tolleson,tollw001,1955-11-22,Spartanburg,SC,USA,B,R,69,160,,10,0.739,863,2322,559,9,133,219,tolls001,Steven Tolleson,Father
+Wayne Tyrone,tyrow101,1950-08-01,Alice,TX,USA,R,R,73,185,,1,0.56,30,57,13,1,8,3,tyroj101,Jim Tyrone,Brother
+Wes Helms,helmw001,1976-05-12,Gastonia,NC,USA,R,R,76,230,,13,0.723,1212,2711,694,75,374,220,helmt101,Tommy Helms,Nephew
+Wil Nieves,nievw001,1977-09-25,San Juan,,P.R.,R,R,71,190,,12,0.649,427,1164,281,10,114,61,nievm001,Melvin Nieves,Brother
+Will Clark,clarw102,1964-03-13,New Orleans,LA,USA,L,L,74,190,,15,0.941,1976,7173,2176,284,1205,937,hackm101,,Cousin
+Will Clark,clarw102,1964-03-13,New Orleans,LA,USA,L,L,74,190,,15,0.941,1976,7173,2176,284,1205,937,hackw101,,Cousin
+Will Clark,clarw102,1964-03-13,New Orleans,LA,USA,L,L,74,190,,15,0.941,1976,7173,2176,284,1205,937,clard102,Dave Clark,Brother
+Will Clark,clarw102,1964-03-13,New Orleans,LA,USA,L,L,74,190,,15,0.941,1976,7173,2176,284,1205,937,clarj102,Jack Clark,Brother
+Will Venable,venaw001,1982-10-29,Greenbrae,CA,USA,L,L,75,205,,9,0.791,967,2836,707,81,307,254,venam001,Max Venable,Son
+Will Wagner,wagnw001,1998-07-29,Houston,TX,USA,L,R,72,210,,2,0.924,79,211,54,2,18,21,wagnb001,Billy Wagner,Son
+William Contreras,contw002,1997-12-24,Puerto Cabello,Carabobo,Venezuela,R,R,72,180,,6,0.805,599,2208,602,85,315,283,contw001,Willson Contreras,Brother
+Willie Davis,daviw001,1940-04-15,Mineral Springs,AR,USA,L,L,74,180,,10,0.807,1371,5268,1514,99,617,240,davij001,Jody Davis,Cousin
+Willie Eyre,eyrew001,1978-07-21,Fountain Valley,CA,USA,R,R,72,235,,4,0.0,111,1,0,0,0,0,eyres001,Scott Eyre,Brother
+Willie Harris,harrw001,1978-06-22,Cairo,GA,USA,L,R,69,195,,12,0.673,1046,2441,580,39,212,306,rilee001,Ernie Riles,Nephew
+Willie Mueller,muelw102,1956-08-30,West Bend,WI,USA,R,R,76,220,,2,,6,0,0,0,0,0,mueld101,,Father
+Willson Contreras,contw001,1992-05-13,Puerto Cabello,Carabobo,Venezuela,R,R,73,225,,10,0.811,1078,3700,954,172,548,419,contw002,William Contreras,Brother
+Willy Aybar,aybaw001,1983-03-09,Bani,Peravia,D.R.,B,R,71,205,,5,0.892,405,1219,315,33,157,142,aybae001,Erick Aybar,Brother
+Willy Aybar,aybaw001,1983-03-09,Bani,Peravia,D.R.,B,R,71,205,,5,0.892,405,1219,315,33,157,142,franw002,Wayne Franklin,Uncle
+Wilton Guerrero,guerw001,1974-10-24,Don Gregorio,Peravia,D.R.,B,R,71,145,,8,0.88,678,1678,473,11,127,64,guerg001,Gabriel Guerrero,Uncle
+Wilton Guerrero,guerw001,1974-10-24,Don Gregorio,Peravia,D.R.,B,R,71,145,,8,0.88,678,1678,473,11,127,64,guerv002,Vladimir Guerrero Jr.,Uncle
+Wilton Guerrero,guerw001,1974-10-24,Don Gregorio,Peravia,D.R.,B,R,71,145,,8,0.88,678,1678,473,11,127,64,guerv001,Vladimir Guerrero,Brother
+Yadier Molina,moliy001,1982-07-13,Bayamon,,P.R.,R,R,71,225,,19,0.726,2226,7817,2168,176,1022,542,molib001,Bob Molinaro,Brother
+Yadier Molina,moliy001,1982-07-13,Bayamon,,P.R.,R,R,71,225,,19,0.726,2226,7817,2168,176,1022,542,molij001,Jose Molina,Brother
+Yan Gomes,gomey001,1987-07-19,Sao Paulo,Sao Paulo,Brazil,R,R,74,212,,13,0.77,1118,3756,923,137,517,216,hamma001,Atlee Hammaker,Son-in-Law
+Yangervis Solarte,solay001,1987-07-03,Valencia,Carabobo,Venezuela,B,R,71,220,,6,0.862,670,2407,620,75,307,189,ceder001,Roger Cedeno,Nephew
+Yonder Alonso,alony001,1987-04-08,Havana,La Habana,Cuba,L,R,73,230,,10,0.915,1072,3362,872,100,426,366,machm001,Mike Macha,Brother-in-Law
+Yorman Bazardo,bazay001,1984-07-11,Maracay,Aragua,Venezuela,R,R,74,230,,4,0.0,25,11,0,0,0,0,bazae001,Eduard Bazardo,Brother
+Yuli Gurriel,gurry001,1984-06-09,Sancti Spiritus,Sancti Spíritus,Cuba,R,R,72,215,,10,0.76,943,3434,956,98,471,227,gurrl001,Lourdes Gurriel Jr.,Brother
+Zach Neal,nealz001,1988-11-09,Columbia,SC,USA,R,R,75,220,,4,0.0,45,2,0,0,0,0,wittb001,Bobby Witt,Son-in-Law
+Zach Neal,nealz001,1988-11-09,Columbia,SC,USA,R,R,75,220,,4,0.0,45,2,0,0,0,0,wittb002,Bobby Witt Jr.,Brother-in-Law
+Zach Plesac,plesz001,1995-01-21,Crown Point,IN,USA,R,R,75,220,,6,,87,0,0,0,0,0,alexb001,Blaze Alexander,Cousin
+Zach Plesac,plesz001,1995-01-21,Crown Point,IN,USA,R,R,75,220,,6,,87,0,0,0,0,0,alexc001,CJ Alexander,Cousin
+Zach Plesac,plesz001,1995-01-21,Crown Point,IN,USA,R,R,75,220,,6,,87,0,0,0,0,0,plesd001,Dan Plesac,Nephew
+Zack Britton,britz001,1987-12-22,Panorama City,CA,USA,L,L,73,200,,12,1.75,442,8,5,1,2,0,britb801,Bernardo Brito,Brother
+Zack Burdi,burdz001,1995-03-09,Downers Grove,IL,USA,R,R,75,210,,3,,18,0,0,0,0,0,burdn001,Nick Burdi,Brother
+Zack Segovia,segoz001,1983-04-11,Dallas,TX,USA,R,R,74,245,,2,0.0,9,2,0,0,0,0,coled001,Dave Coleman,Son-in-Law

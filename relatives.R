@@ -1,6 +1,6 @@
 # =============================================================================
 # Builds a player-keyed relatives network from:
-#   - mlb_1968_2025_enriched.json  (output of script ops_id.R)
+#   - mlb_1968_2025_relatives.json  (output of script retro_id.R)
 #   - relatives.csv                (Lahman id1 / relation / id2)
 #
 #
@@ -28,11 +28,41 @@
 
 library(jsonlite)
 
-PLAYERS_JSON  <- "mlb_1968_2025_enriched.json"
+PLAYERS_JSON  <- "mlb_1968_2025_relatives.json"
 RELATIVES_CSV <- "relatives.csv"
 NETWORK_OUT   <- "relatives_network.json"
 
 `%||%` <- function(a, b) if (!is.null(a)) a else b
+
+# ── Relation inversion table ──────────────────────────────────────────────────
+INVERT_RELATION <- c(
+  "Father"              = "Son",
+  "Son"                 = "Father",
+  "Brother"             = "Brother",
+  "Half Brother"        = "Half Brother",
+  "Step Brother"        = "Step Brother",
+  "Brother-in-Law"      = "Brother-in-Law",
+  "Grandfather"         = "Grandson",
+  "Grandson"            = "Grandfather",
+  "Great Uncle"         = "Great Nephew",
+  "Great Nephew"        = "Great Uncle",
+  "Great Grandson"      = "Great Grandfather",
+  "Great Grandfather"   = "Great Grandson",
+  "Uncle"               = "Nephew",
+  "Nephew"              = "Uncle",
+  "Father-in-Law"       = "Son-in-Law",
+  "Son-in-Law"          = "Father-in-Law",
+  "Step Father"         = "Step Son",
+  "Step Son"            = "Step Father",
+  "Uncle and Stepfather"= "Nephew and Stepson",
+  "Cousin"              = "Cousin",
+  "Related To"          = "Related To"
+)
+
+invert_relation <- function(relation) {
+  inv <- INVERT_RELATION[relation]
+  ifelse(is.na(inv), relation, inv)   # fall back to original if not in table
+}
 
 # ── Load ----------------------------------------------------------------------
 cat("Loading files...\n")
@@ -105,10 +135,8 @@ for (i in seq_along(players)) {
   nm     <- names(players)[i]
   own_id <- p$id1
   
-  # Skip players with no Lahman ID (not in relatives.csv)
   if (is.null(own_id) || is.na(own_id)) next
   
-  # Direct ID match against relatives.csv — no slug approximation
   rows_id1 <- rel_df[rel_df$id1 == own_id, , drop = FALSE]
   rows_id2 <- rel_df[rel_df$id2 == own_id, , drop = FALSE]
   
@@ -126,7 +154,7 @@ for (i in seq_along(players)) {
     tie_name        <- id_to_name[[tie_id]] %||% NA_character_
     ties[[tie_idx]] <- list(lahman_id = tie_id,
                             tie_name  = tie_name,
-                            relation  = rows_id1$relation[j])
+                            relation  = rows_id1$relation[j])   
     tie_idx <- tie_idx + 1L
   }
   for (j in seq_len(nrow(rows_id2))) {
@@ -136,7 +164,7 @@ for (i in seq_along(players)) {
     tie_name        <- id_to_name[[tie_id]] %||% NA_character_
     ties[[tie_idx]] <- list(lahman_id = tie_id,
                             tie_name  = tie_name,
-                            relation  = rows_id2$relation[j])
+                            relation  = invert_relation(rows_id2$relation[j]))   
     tie_idx <- tie_idx + 1L
   }
   
@@ -166,7 +194,7 @@ cat("  Done —", round(file.size(NETWORK_OUT) / 1e6, 1), "MB\n")
 
 # ── Sanity check --------------------------------------------------------------
 cat("\nSanity checks:\n")
-for (nm in c("Barry Bonds", "Bobby Bonds", "Felipe Alou", "Moises Alou")) {
+for (nm in c("Barry Bonds", "Bobby Bonds", "Ken Griffey", "Ken Griffey Jr.")) {
   entry <- network[[nm]]
   if (!is.null(entry)) {
     cat(sprintf("  %-20s  id1=%-12s  ties=%d\n",
