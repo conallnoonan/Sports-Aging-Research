@@ -5,7 +5,7 @@
 #   Identity       : name
 #   Bio            : birth_date, birth_city, birth_state, birth_country,
 #                    bats, throws, height_in, weight_lbs, hall_of_fame
-#   Career summary : seasons_played, career_ops, career_g,
+#   Career summary : seasons_played, career_ops, career_g, foreign_born
 #                    career_ab, career_h, career_hr, career_rbi, career_bb
 #   Season         : season, age, multi_team, team, lg, row_type
 #   Stats          : G, AB, PA, H, 2B, 3B, HR, R, RBI, BB, SO,
@@ -40,6 +40,8 @@ cat("  Batting rows :", nrow(batting), "\n")
 cat("  People rows  :", nrow(people),  "\n")
 
 # ── 2. Suffix display name lookup ─────────────────────────────────────────────
+# Lahman People does not store suffixes (Jr., Sr., II, III, IV).
+# This lookup maps playerID -> correct display name for all affected players.
 SUFFIX_NAMES <- c(
   "rivasal01" = "Alfonso Rivas III",
   "wittbo02"  = "Bobby Witt Jr.",
@@ -81,9 +83,9 @@ hof_inducted <- hof |>
 
 bio <- people |>
   select(playerID, nameFirst, nameLast,
-         birthYear, birthMonth, birthDay,
-         birthCity, birthState, birthCountry,
-         bats, throws, height, weight) |>
+                birthYear, birthMonth, birthDay,
+                birthCity, birthState, birthCountry,
+                bats, throws, height, weight) |>
   mutate(
     name = ifelse(
       playerID %in% names(SUFFIX_NAMES),
@@ -93,7 +95,7 @@ bio <- people |>
         ifelse(is.na(nameLast),  "", nameLast)
       ))
     ),
-    birth_date = case_when(
+    birth_date = dplyr::case_when(
       !is.na(birthYear) & !is.na(birthMonth) & !is.na(birthDay) ~
         sprintf("%04d-%02d-%02d", as.integer(birthYear),
                 as.integer(birthMonth),
@@ -108,11 +110,21 @@ bio <- people |>
     birth_state   = birthState,
     birth_country = birthCountry,
     height_in     = as.integer(height),
-    weight_lbs    = as.integer(weight)
+    weight_lbs    = as.integer(weight),
+    # 0 = born in USA, 1 = born abroad, NA = birth country unknown
+    # Note: Puerto Rico ("P.R.") is treated as foreign-born (= 1) since
+    # Lahman stores it separately from "USA". Adjust if your research
+    # treats PR as domestic.
+    foreign_born  = dplyr::case_when(
+      is.na(birthCountry)      ~ NA_integer_,
+      birthCountry == "USA"    ~ 0L,
+      TRUE                     ~ 1L
+    )
   ) |>
   left_join(hof_inducted, by = "playerID") |>
   select(playerID, name, birth_date, birth_city, birth_state,
-         birth_country, bats, throws, height_in, weight_lbs, hall_of_fame)
+                birth_country, foreign_born, bats, throws,
+                height_in, weight_lbs, hall_of_fame)
 
 # ── 4. Compute season-level stats ─────────────────────────────────────────────
 cat("Computing season stats...\n")
@@ -174,7 +186,7 @@ stint_rows <- stats |>
 total_rows <- stint_rows |>
   group_by(
     playerID, name, season,
-    birth_date, birth_city, birth_state, birth_country,
+    birth_date, birth_city, birth_state, birth_country, foreign_born,
     bats, throws, height_in, weight_lbs, hall_of_fame, birthYear
   ) |>
   summarise(
@@ -261,7 +273,7 @@ final <- all_rows |>
   left_join(career_summary, by = "playerID") |>
   select(
     name,
-    birth_date, birth_city, birth_state, birth_country,
+    birth_date, birth_city, birth_state, birth_country, foreign_born,
     bats, throws, height_in, weight_lbs, hall_of_fame,
     seasons_played, career_ops,
     career_g, career_ab, career_h, career_hr, career_rbi, career_bb,
@@ -286,6 +298,11 @@ cat("    seasons_played:", bb$seasons_played, "\n")
 cat("    career_ops    :", bb$career_ops,     "\n")
 cat("    career_hr     :", bb$career_hr,      "\n")
 cat("    birth_country :", bb$birth_country,  "\n")
+cat("    foreign_born  :", bb$foreign_born,   "\n")
+
+cat("\n  Foreign born distribution:\n")
+print(table(final |> distinct(name, foreign_born) |> pull(foreign_born),
+            useNA = "ifany"))
 
 cat("\n  Suffix players present:\n")
 for (nm in c("Ken Griffey Jr.", "Vladimir Guerrero Jr.", "Fernando Tatis Jr.")) {
