@@ -55,13 +55,13 @@ INPUT_CSV   = "mlb_1968_2025_with_bio.csv"
 OUTPUT_JSON = "mlb_1968_2025_with_bio.json"
 
 STAT_COLS = ["G", "AB", "PA", "H", "2B", "3B", "HR",
-             "R", "RBI", "BB", "SO", "BA", "OBP", "SLG", "OPS"]
+             "R", "RBI", "BB", "SO", "BA", "OBP", "SLG", "OPS", "WAR"]
 
 BIO_COLS = ["birth_date", "birth_city", "birth_state", "birth_country",
             "bats", "throws", "height_in", "weight_lbs", "hall_of_fame"]
 
 CAREER_COLS = ["seasons_played", "career_ops", "career_g",
-               "career_ab", "career_h", "career_hr", "career_rbi", "career_bb"]
+               "career_ab", "career_h", "career_hr", "career_rbi", "career_bb", "career_war"]
 
 TOTALS_TOKENS = {"TOTAL", "TOT", "2TM", "3TM", "4TM"}
 
@@ -225,6 +225,7 @@ for nm in ["Barry Bonds", "Derek Jeter", "Ken Griffey Jr.", "Fernando Tatis Jr."
         print(f"    career_ops : {cs['career_ops']}")
         print(f"    career_hr  : {cs['career_hr']}")
         print(f"    birth_country: {p['bio']['birth_country']}")
+        print(f"    career_war : {cs['career_war']}")
     else:
         print(f"\n  {nm}: NOT FOUND")
 

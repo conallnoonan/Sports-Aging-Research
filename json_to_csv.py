@@ -30,7 +30,7 @@ BIO_COLS = ["birth_date", "birth_city", "birth_state", "birth_country",
             "bats", "throws", "height_in", "weight_lbs", "hall_of_fame"]
 
 CAREER_COLS = ["seasons_played", "career_ops", "career_g", "career_ab",
-               "career_h", "career_hr", "career_rbi", "career_bb"]
+               "career_h", "career_hr", "career_rbi", "career_bb", "career_war"]
 
 # ── helpers ───────────────────────────────────────────────────────────────────
 
@@ -114,7 +114,7 @@ for col in int_cols:
         df[col] = pd.to_numeric(df[col], errors="coerce").astype("Int64")
 
 # Float columns
-float_cols = ["career_ops"]
+float_cols = ["career_ops", "career_wars"]
 for col in float_cols:
     if col in df.columns:
         df[col] = pd.to_numeric(df[col], errors="coerce")

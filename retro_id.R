@@ -124,8 +124,16 @@ matched_players <- list()
 for (nm in player_names_vec) {
   lid <- id_lookup[nm]
   if (is.na(lid)) next
-  p      <- players[[nm]]
-  p$id1  <- unname(lid)
+  p     <- players[[nm]]
+  p$id1 <- unname(lid)
+  
+  # Ensure career_war is present in career_summary.
+  # If the source JSON already has it, pass it through;
+  # if not (older JSON), set to NA so the field is always present.
+  if (!is.null(p$career_summary)) {
+    p$career_summary$career_war <- p$career_summary$career_war %||% NA_real_
+  }
+  
   matched_players[[nm]] <- p
 }
 
@@ -146,8 +154,9 @@ for (chk in checks) {
   p   <- matched_players[[chk$name]]
   got <- if (!is.null(p)) (p$id1 %||% "NA") else "NOT IN OUTPUT"
   ok  <- identical(got, chk$expected)
-  cat(sprintf("  %-25s  expected=%-12s  got=%-12s  [%s]\n",
-              chk$name, chk$expected, got,
+  cw  <- if (!is.null(p)) p$career_summary$career_war %||% "NA" else "NA"
+  cat(sprintf("  %-25s  expected=%-12s  got=%-12s  career_war=%-8s  [%s]\n",
+              chk$name, chk$expected, got, cw,
               if (ok) "OK" else "WARN"))
 }
 
