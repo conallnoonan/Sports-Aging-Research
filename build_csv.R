@@ -35,10 +35,10 @@ OUTPUT_CSV <- "mlb_1968_2025_with_bio.csv"
 # ── 1. Load Lahman tables ─────────────────────────────────────────────────────
 cat("Loading Lahman tables...\n")
 
-batting     <- Lahman::Batting     |> filter(yearID >= START_YEAR, yearID <= END_YEAR)
+batting     <- Lahman::Batting     %>% filter(yearID >= START_YEAR, yearID <= END_YEAR)
 people      <- Lahman::People
 hof         <- Lahman::HallOfFame
-appearances <- Lahman::Appearances |> filter(yearID >= START_YEAR)
+appearances <- Lahman::Appearances %>% filter(yearID >= START_YEAR)
 
 cat("  Batting rows     :", nrow(batting),     "\n")
 cat("  People rows      :", nrow(people),      "\n")
@@ -60,7 +60,7 @@ cat("Building non-pitcher filter...\n")
 NON_PITCH_COLS <- c("G_c", "G_1b", "G_2b", "G_3b", "G_ss",
                     "G_lf", "G_cf", "G_rf", "G_of", "G_dh")
 
-appearances_filtered <- appearances |>
+appearances_filtered <- appearances %>%
   mutate(
     G_nonpitch = rowSums(across(all_of(NON_PITCH_COLS), ~ replace_na(.x, 0))),
     G_p_filled = replace_na(G_p, 0),
@@ -68,9 +68,9 @@ appearances_filtered <- appearances |>
   )
 
 # Set of (playerID, yearID) pairs to retain
-nonpitch_keys <- appearances_filtered |>
-  filter(keep) |>
-  select(playerID, yearID) |>
+nonpitch_keys <- appearances_filtered %>%
+  filter(keep) %>%
+  select(playerID, yearID) %>%
   distinct()
 
 app_max_year <- max(appearances$yearID)
@@ -82,8 +82,8 @@ cat("  Non-pitcher player-seasons :", nrow(nonpitch_keys), "\n")
 # Labels: C, 1B, 2B, 3B, SS, OF, DH
 # Note: G_lf/G_cf/G_rf are collapsed into OF since Lahman's G_of
 # already captures total outfield games; we use G_of as the OF total.
-position_keys <- appearances_filtered |>
-  filter(keep) |>
+position_keys <- appearances_filtered %>%
+  filter(keep) %>%
   mutate(
     pos_games = list(
       c(C   = replace_na(G_c,   0),
@@ -97,8 +97,8 @@ position_keys <- appearances_filtered |>
   )
 
 # Vectorised primary position: find column with max games per row
-pos_df <- appearances_filtered |>
-  filter(keep) |>
+pos_df <- appearances_filtered %>%
+  filter(keep) %>%
   transmute(
     playerID,
     yearID,
@@ -159,11 +159,11 @@ cat("Fetching WAR from Baseball Reference...\n")
 fetch_war_file <- function(url, label) {
   tryCatch({
     raw <- readr::read_csv(url, show_col_types = FALSE)
-    raw |>
-      select(player_ID, year_ID, WAR) |>
-      rename(bbrefID = player_ID, season = year_ID) |>
+    raw %>%
+      select(player_ID, year_ID, WAR) %>%
+      rename(bbrefID = player_ID, season = year_ID) %>%
       mutate(season = as.integer(season),
-             WAR    = as.numeric(WAR)) |>
+             WAR    = as.numeric(WAR)) %>%
       filter(season >= START_YEAR, season <= END_YEAR)
   }, error = function(e) {
     cat("  WARNING: could not fetch", label, "—", conditionMessage(e), "\n")
@@ -185,15 +185,15 @@ all_war_raw <- bind_rows(bat_war, pitch_war)
 
 if (nrow(all_war_raw) > 0) {
   # Build bbrefID -> playerID bridge from Lahman People
-  id_bridge <- people |>
-    filter(!is.na(bbrefID), !is.na(playerID)) |>
-    select(playerID, bbrefID) |>
+  id_bridge <- people %>%
+    filter(!is.na(bbrefID), !is.na(playerID)) %>%
+    select(playerID, bbrefID) %>%
     distinct()
   
-  war_df <- all_war_raw |>
-    left_join(id_bridge, by = "bbrefID") |>
-    filter(!is.na(playerID)) |>
-    group_by(playerID, season) |>
+  war_df <- all_war_raw %>%
+    left_join(id_bridge, by = "bbrefID") %>%
+    filter(!is.na(playerID)) %>%
+    group_by(playerID, season) %>%
     summarise(WAR = round(sum(WAR, na.rm = TRUE), 2), .groups = "drop")
   
   cat("  WAR rows fetched:", nrow(war_df), "\n")
@@ -241,16 +241,16 @@ SUFFIX_NAMES <- c(
 # ── 3. Build bio from People ──────────────────────────────────────────────────
 cat("Building bio from People...\n")
 
-hof_inducted <- hof |>
-  filter(inducted == "Y", category == "Player") |>
-  distinct(playerID) |>
+hof_inducted <- hof %>%
+  filter(inducted == "Y", category == "Player") %>%
+  distinct(playerID) %>%
   mutate(hall_of_fame = "HOF")
 
-bio <- people |>
+bio <- people %>%
   select(playerID, nameFirst, nameLast,
          birthYear, birthMonth, birthDay,
          birthCity, birthState, birthCountry,
-         bats, throws, height, weight) |>
+         bats, throws, height, weight) %>%
   mutate(
     name = ifelse(
       playerID %in% names(SUFFIX_NAMES),
@@ -282,8 +282,8 @@ bio <- people |>
       birthCountry == "USA"    ~ 0L,
       TRUE                     ~ 1L
     )
-  ) |>
-  left_join(hof_inducted, by = "playerID") |>
+  ) %>%
+  left_join(hof_inducted, by = "playerID") %>%
   select(playerID, name, birth_date, birth_city, birth_state,
          birth_country, foreign_born, bats, throws,
          height_in, weight_lbs, hall_of_fame)
@@ -295,9 +295,9 @@ cat("Computing season stats...\n")
 # For seasons covered by Appearances, keep only non-pitcher player-seasons.
 # For seasons beyond Appearances coverage (2022+), keep all batting rows
 # since the universal DH rule makes pitcher batting essentially non-existent.
-batting_filtered <- batting |>
-  left_join(nonpitch_keys |> rename(yearID = yearID),
-            by = c("playerID", "yearID")) |>
+batting_filtered <- batting %>%
+  left_join(nonpitch_keys %>% rename(yearID = yearID),
+            by = c("playerID", "yearID")) %>%
   filter(
     yearID > app_max_year |                              # beyond Appearances: keep all
       playerID %in% nonpitch_keys$playerID[              # within Appearances: non-pitchers
@@ -306,11 +306,11 @@ batting_filtered <- batting |>
   )
 
 # Cleaner approach: semi_join for covered years, bind with uncovered years
-batting_covered   <- batting |>
-  filter(yearID <= app_max_year) |>
+batting_covered   <- batting %>%
+  filter(yearID <= app_max_year) %>%
   semi_join(nonpitch_keys, by = c("playerID", "yearID"))
 
-batting_uncovered <- batting |>
+batting_uncovered <- batting %>%
   filter(yearID > app_max_year)
 
 batting_filtered  <- bind_rows(batting_covered, batting_uncovered)
@@ -318,7 +318,7 @@ batting_filtered  <- bind_rows(batting_covered, batting_uncovered)
 cat("  Batting rows before filter:", nrow(batting), "\n")
 cat("  Batting rows after filter :", nrow(batting_filtered), "\n")
 
-stats <- batting_filtered |>
+stats <- batting_filtered %>%
   mutate(
     PA  = AB + BB + coalesce(HBP, 0L) + coalesce(SF, 0L),
     TB  = H  + coalesce(X2B, 0L) +
@@ -335,16 +335,16 @@ stats <- batting_filtered |>
     SLG = ifelse(AB > 0, round(TB / AB, 3), NA_real_),
     OPS = ifelse(!is.na(OBP) & !is.na(SLG),
                  round(OBP + SLG, 3), NA_real_)
-  ) |>
+  ) %>%
   rename(
     season = yearID,
     team   = teamID,
     lg     = lgID,
     `2B`   = X2B,
     `3B`   = X3B
-  ) |>
-  left_join(bio, by = "playerID") |>
-  left_join(people |> select(playerID, birthYear), by = "playerID") |>
+  ) %>%
+  left_join(bio, by = "playerID") %>%
+  left_join(people %>% select(playerID, birthYear), by = "playerID") %>%
   mutate(
     age = ifelse(!is.na(birthYear),
                  as.integer(season - birthYear),
@@ -354,7 +354,7 @@ stats <- batting_filtered |>
 # ── 5. Join season WAR onto stats ────────────────────────────────────────────
 cat("Joining season WAR...\n")
 
-stats <- stats |>
+stats <- stats %>%
   left_join(war_df, by = c("playerID", "season"))
 
 if (nrow(war_df) > 0) {
@@ -367,15 +367,15 @@ if (nrow(war_df) > 0) {
 # ── 6. Join primary position onto stats ──────────────────────────────────────
 cat("Joining primary position...\n")
 
-stats <- stats |>
+stats <- stats %>%
   left_join(
-    pos_df |> rename(season = yearID),
+    pos_df %>% rename(season = yearID),
     by = c("playerID", "season")
   )
 
 # For seasons beyond Appearances coverage, set primary_pos to NA
 # (position data not available from Lahman for those years)
-stats <- stats |>
+stats <- stats %>%
   mutate(primary_pos = ifelse(season > app_max_year, NA_character_, primary_pos))
 
 cat("  primary_pos NA count (beyond Appearances):",
@@ -384,31 +384,31 @@ cat("  primary_pos NA count (beyond Appearances):",
 # ── 7. Build row_type and multi-team flags ────────────────────────────────────
 cat("Building row types...\n")
 
-stint_counts <- stats |>
-  group_by(playerID, season) |>
+stint_counts <- stats %>%
+  group_by(playerID, season) %>%
   summarise(n_stints = n(), .groups = "drop")
 
-stats <- stats |>
-  left_join(stint_counts, by = c("playerID", "season")) |>
+stats <- stats %>%
+  left_join(stint_counts, by = c("playerID", "season")) %>%
   mutate(multi_team = n_stints > 1)
 
-single_rows <- stats |>
-  filter(!multi_team) |>
-  mutate(row_type = "single") |>
+single_rows <- stats %>%
+  filter(!multi_team) %>%
+  mutate(row_type = "single") %>%
   select(-n_stints)
 
-stint_rows <- stats |>
-  filter(multi_team) |>
-  mutate(row_type = "stint") |>
+stint_rows <- stats %>%
+  filter(multi_team) %>%
+  mutate(row_type = "stint") %>%
   select(-n_stints)
 
-total_rows <- stint_rows |>
+total_rows <- stint_rows %>%
   group_by(
     playerID, name, season,
     birth_date, birth_city, birth_state, birth_country, foreign_born,
     bats, throws, height_in, weight_lbs, hall_of_fame, birthYear,
     primary_pos
-  ) |>
+  ) %>%
   summarise(
     age   = first(age),
     team  = "TOTAL",
@@ -437,7 +437,7 @@ total_rows <- stint_rows |>
               sum(AB,       na.rm = TRUE), 3),
       NA_real_),
     .groups = "drop"
-  ) |>
+  ) %>%
   mutate(
     BA         = ifelse(AB > 0, round(H / AB, 3), NA_real_),
     OPS        = ifelse(!is.na(OBP) & !is.na(SLG),
@@ -451,16 +451,16 @@ cat("  Stint rows :", nrow(stint_rows),  "\n")
 cat("  Total rows :", nrow(total_rows),  "\n")
 
 # ── 7. Combine all rows ───────────────────────────────────────────────────────
-all_rows <- bind_rows(single_rows, stint_rows, total_rows) |>
+all_rows <- bind_rows(single_rows, stint_rows, total_rows) %>%
   arrange(name, season, row_type)
 
 # ── 8. Career summaries ───────────────────────────────────────────────────────
 cat("Computing career summaries...\n")
 
-for_career <- all_rows |> filter(row_type %in% c("single", "total"))
+for_career <- all_rows %>% filter(row_type %in% c("single", "total"))
 
-career_ops_df <- for_career |>
-  group_by(playerID) |>
+career_ops_df <- for_career %>%
+  group_by(playerID) %>%
   summarise(
     career_ops = {
       obp_num <- sum(OBP * PA, na.rm = TRUE)
@@ -474,8 +474,8 @@ career_ops_df <- for_career |>
     .groups = "drop"
   )
 
-career_summary <- for_career |>
-  group_by(playerID) |>
+career_summary <- for_career %>%
+  group_by(playerID) %>%
   summarise(
     seasons_played = n_distinct(season),
     career_war     = ifelse(all(is.na(WAR)), NA_real_,
@@ -487,14 +487,14 @@ career_summary <- for_career |>
     career_rbi     = sum(RBI, na.rm = TRUE),
     career_bb      = sum(BB,  na.rm = TRUE),
     .groups = "drop"
-  ) |>
+  ) %>%
   left_join(career_ops_df, by = "playerID")
 
 # ── 9. Final join and column order ────────────────────────────────────────────
 cat("Building final output...\n")
 
-final <- all_rows |>
-  left_join(career_summary, by = "playerID") |>
+final <- all_rows %>%
+  left_join(career_summary, by = "playerID") %>%
   select(
     name,
     birth_date, birth_city, birth_state, birth_country, foreign_born,
@@ -504,7 +504,7 @@ final <- all_rows |>
     season, age, multi_team, team, lg, row_type, primary_pos,
     G, AB, PA, H, `2B`, `3B`, HR, R, RBI, BB, SO,
     BA, OBP, SLG, OPS, WAR
-  ) |>
+  ) %>%
   arrange(name, season, row_type)
 
 # ── 10. Sanity checks ─────────────────────────────────────────────────────────
@@ -517,7 +517,7 @@ cat("\n  Season range  :", min(final$season), "-", max(final$season), "\n")
 cat("  Unique players:", n_distinct(final$name), "\n")
 
 cat("\n  Barry Bonds:\n")
-bb <- final |> filter(name == "Barry Bonds") |> slice(1)
+bb <- final %>% filter(name == "Barry Bonds") %>% slice(1)
 cat("    seasons_played:", bb$seasons_played, "\n")
 cat("    career_war    :", bb$career_war,     "\n")
 cat("    career_ops    :", bb$career_ops,     "\n")
@@ -526,11 +526,11 @@ cat("    birth_country :", bb$birth_country,  "\n")
 cat("    foreign_born  :", bb$foreign_born,   "\n")
 
 cat("\n  WAR check (Barry Bonds 2004):\n")
-bb04 <- final |> filter(name == "Barry Bonds", season == 2004)
+bb04 <- final %>% filter(name == "Barry Bonds", season == 2004)
 cat("    WAR:", bb04$WAR, "\n")
 
 cat("\n  Foreign born distribution:\n")
-print(table(final |> distinct(name, foreign_born) |> pull(foreign_born),
+print(table(final %>% distinct(name, foreign_born) %>% pull(foreign_born),
             useNA = "ifany"))
 
 cat("\n  Position filter check:\n")
@@ -543,7 +543,7 @@ cat("    Cal Ripken (SS) present:",
 
 cat("\n  Primary position distribution (single rows only):\n")
 print(table(
-  final |> filter(row_type == "single") |> pull(primary_pos),
+  final %>% filter(row_type == "single") %>% pull(primary_pos),
   useNA = "ifany"
 ))
 
@@ -555,8 +555,8 @@ for (nm in c("Ken Griffey Jr.", "Vladimir Guerrero Jr.", "Fernando Tatis Jr.")) 
 
 cat("\n  Multi-team example (Aaron Boone 2003):\n")
 print(
-  final |>
-    filter(name == "Aaron Boone", season == 2003) |>
+  final %>%
+    filter(name == "Aaron Boone", season == 2003) %>%
     select(name, season, team, row_type, G, AB, H, OPS)
 )
 
