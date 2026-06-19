@@ -7,7 +7,7 @@
 # Output columns:
 #   Identity       : name
 #   Bio            : birth_date, birth_city, birth_state, birth_country,
-#                    bats, throws, height_in, weight_lbs, hall_of_fame
+#                    bats, throws, height_in, weight_lbs, hall_of_fame, foreign_born
 #   Career summary : seasons_played, career_war, career_ops, career_g,
 #                    career_ab, career_h, career_hr, career_rbi, career_bb
 #   Season         : season, age, multi_team, team, lg, row_type, primary_pos
@@ -140,7 +140,8 @@ pos_df <- appearances_filtered %>%
       
       TRUE ~ NA_character_
     )
-  )
+  ) %>% 
+  distinct(playerID, yearID, .keep_all = TRUE)
 
 cat("  Primary position distribution:\n")
 print(table(pos_df$primary_pos, useNA = "ifany"))
@@ -191,7 +192,7 @@ if (nrow(all_war_raw) > 0) {
     distinct()
   
   war_df <- all_war_raw %>%
-    left_join(id_bridge, by = "bbrefID") %>%
+    left_join(id_bridge, by = "bbrefID", relationship = "many-to-many") %>%
     filter(!is.na(playerID)) %>%
     group_by(playerID, season) %>%
     summarise(WAR = round(sum(WAR, na.rm = TRUE), 2), .groups = "drop")
