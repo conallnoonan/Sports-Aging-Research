@@ -24,9 +24,9 @@ import itertools
 
 # ── 1. Load data ──────────────────────────────────────────────────────────────
 print("Loading data...")
-df = pd.read_csv("mlb_outfielders_1968_2025.csv")
-print(f"  {len(df):,} player-seasons | {df['Name'].nunique():,} unique players "
-      f"| seasons {df['Season'].min()}–{df['Season'].max()}")
+df = pd.read_csv("mlb_1968_2025_with_bio.csv")
+print(f"  {len(df):,} player-seasons | {df['name'].nunique():,} unique players "
+      f"| seasons {df['season'].min()}–{df['season'].max()}")
 
 
 # ── 2. Build the co-roster graph ──────────────────────────────────────────────
@@ -35,13 +35,13 @@ print("\nBuilding co-roster graph...")
 G = nx.Graph()
 
 # Add all players as nodes (with career WAR as an attribute)
-career_war = df.groupby("Name")["WAR"].sum().round(2)
+career_war = df.groupby("name")["WAR"].sum().round(2)
 for player, war in career_war.items():
     G.add_node(player, career_war=war)
 
 # For each team-season, connect every pair of players who shared a roster
-for (team, season), group in df.groupby(["Team", "Season"]):
-    players = group["Name"].tolist()
+for (team, season), group in df.groupby(["team", "season"]):
+    players = group["name"].tolist()
     for p1, p2 in itertools.combinations(players, 2):
         if G.has_edge(p1, p2):
             G[p1][p2]["weight"] += 1        # increment shared seasons
@@ -91,10 +91,10 @@ print("\n  10 largest communities:")
 for comm_id, members in sorted_communities[:10]:
     # Find the era this community belongs to
     comm_players   = set(members)
-    comm_df        = df[df["Name"].isin(comm_players)]
-    era_start      = comm_df["Season"].min()
-    era_end        = comm_df["Season"].max()
-    top_war        = comm_df.groupby("Name")["WAR"].sum().nlargest(3).index.tolist()
+    comm_df        = df[df["name"].isin(comm_players)]
+    era_start      = comm_df["season"].min()
+    era_end        = comm_df["season"].max()
+    top_war        = comm_df.groupby("name")["WAR"].sum().nlargest(3).index.tolist()
     print(f"    Community {comm_id:>3} | {len(members):>4} players "
           f"| era {era_start}–{era_end} "
           f"| top WAR: {', '.join(top_war)}")
@@ -107,29 +107,46 @@ print(f"\n  Louvain modularity score: {modularity:.4f}  "
 # ── 5. Girvan-Newman on a subgraph ────────────────────────────────────────────
 # GN is O(m²n) — run it only on a tractable subgraph.
 # Here we take the 2000s decade as a representative slice.
+
+def extract_subgraph(G, num_nodes=100):
+    """
+    Extract a smaller subgraph from the main graph for Girvan-Newman.
+    This function selects the largest connected component and limits the number of nodes.
+    """
+    largest_cc = max(nx.connected_components(G), key=len)
+    subgraph = G.subgraph(largest_cc)
+
+    if len(subgraph) > num_nodes:
+        nodes = list(subgraph.nodes)[:num_nodes]
+        subgraph = subgraph.subgraph(nodes)
+
+    return subgraph
+
 print("\nRunning Girvan-Newman on 2000–2009 subgraph...")
 
-decade_players = df[df["Season"].between(2000, 2009)]["Name"].unique()
+decade_players = df[df["season"].between(2000, 2009)]["name"].unique()
 subG = G.subgraph(decade_players).copy()
+
+if len(subG.nodes) > 500 or len(subG.edges) > 5000:
+    print("Warning: Subgraph is too large for Girvan-Newman. Extracting smaller subgraph...")
+    subG = extract_subgraph(subG, num_nodes=200)
 
 print(f"  Subgraph: {subG.number_of_nodes()} nodes, {subG.number_of_edges()} edges")
 
-# Girvan-Newman yields a generator; each next() call removes one edge
 gn_communities = girvan_newman(subG)
 
-# Pull the first split (2 communities) and the 5-community level
 target_k = 5
 gn_result = None
 for communities in itertools.islice(gn_communities, target_k - 1):
-    gn_result = communities               # keep the last yielded level
+    gn_result = communities
 
 gn_communities_list = sorted(gn_result, key=len, reverse=True)
 
 print(f"\n  Girvan-Newman at k={target_k} communities (2000–2009 subgraph):")
 for i, comm in enumerate(gn_communities_list):
-    comm_df  = df[df["Name"].isin(comm) & df["Season"].between(2000, 2009)]
-    top_war  = comm_df.groupby("Name")["WAR"].sum().nlargest(3).index.tolist()
-    top_teams = comm_df["Team"].value_counts().head(3).index.tolist()
+    comm_df  = df[df["name"].isin(comm) & df["season"].between(2000, 2009)]
+    top_war  = comm_df.groupby("name")["WAR"].sum().nlargest(3).index.tolist()
+    top_teams = comm_df["team"].value_counts().head(3).index.tolist()
     print(f"    GN Community {i+1}: {len(comm):>4} players "
           f"| top WAR: {', '.join(top_war)} "
           f"| dominant teams: {', '.join(top_teams)}")
@@ -138,7 +155,6 @@ for i, comm in enumerate(gn_communities_list):
 # ── 6. Visualise Louvain communities (top 6 communities, 15 players each) ────
 print("\nGenerating visualisation...")
 
-# Sample a manageable subgraph for plotting
 sample_nodes = []
 for _, members in sorted_communities[:6]:
     sample_nodes.extend(members[:15])
@@ -146,7 +162,6 @@ for _, members in sorted_communities[:6]:
 vis_G   = G.subgraph(sample_nodes).copy()
 vis_pos = nx.spring_layout(vis_G, seed=42, k=0.6)
 
-# Map community id → colour
 unique_comms = list({partition[n] for n in vis_G.nodes()})
 colour_map   = cm.get_cmap("tab10", len(unique_comms))
 comm_colours = {c: colour_map(i) for i, c in enumerate(unique_comms)}
