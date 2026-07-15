@@ -5,12 +5,13 @@
 #   all batting rows since the universal DH rule means pitchers rarely bat.
 #
 # Output columns:
-#   Identity       : name
+#   Identity       : playerID, name
 #   Bio            : birth_date, birth_city, birth_state, birth_country,
 #                    bats, throws, height_in, weight_lbs, hall_of_fame, foreign_born
 #   Career summary : seasons_played, career_war, career_ops, career_g,
 #                    career_ab, career_h, career_hr, career_rbi, career_bb
-#   Season         : season, age, multi_team, team, lg, row_type, primary_pos
+#   Season         : season, age, multi_team, team, lg, row_type, primary_pos,
+#                    all_star
 #   Stats          : G, AB, PA, H, 2B, 3B, HR, R, RBI, BB, SO,
 #                    BA, OBP, SLG, OPS, WAR
 #
@@ -39,10 +40,12 @@ batting     <- Lahman::Batting     %>% filter(yearID >= START_YEAR, yearID <= EN
 people      <- Lahman::People
 hof         <- Lahman::HallOfFame
 appearances <- Lahman::Appearances %>% filter(yearID >= START_YEAR)
+allstar     <- Lahman::AllstarFull %>% filter(yearID >= START_YEAR, yearID <= END_YEAR)
 
 cat("  Batting rows     :", nrow(batting),     "\n")
 cat("  People rows      :", nrow(people),      "\n")
 cat("  Appearances rows :", nrow(appearances), "\n")
+cat("  AllstarFull rows :", nrow(allstar),     "\n")
 
 # ── 2. Build non-pitcher player-season keys ──────────────────────────────────
 # Strategy: a player-season is kept if games at non-pitching positions
@@ -306,7 +309,6 @@ batting_filtered <- batting %>%
       ]
   )
 
-# Cleaner approach: semi_join for covered years, bind with uncovered years
 batting_covered   <- batting %>%
   filter(yearID <= app_max_year) %>%
   semi_join(nonpitch_keys, by = c("playerID", "yearID"))
@@ -491,18 +493,34 @@ career_summary <- for_career %>%
   ) %>%
   left_join(career_ops_df, by = "playerID")
 
+# ── 8b. Build All-Star flag ───────────────────────────────────────────────────
+# AllstarFull lists one row per player per All-Star game appearance/selection
+# (a handful of years had two games, so distinct() collapses those to one
+# flag per player-season). Binary: 1 = selected as an All-Star that season,
+# 0 = not.
+cat("Building All-Star flag...\n")
+
+allstar_seasons <- allstar %>%
+  distinct(playerID, yearID) %>%
+  rename(season = yearID) %>%
+  mutate(all_star = 1L)
+
+cat("  Player-seasons with an All-Star selection:", nrow(allstar_seasons), "\n")
+
 # ── 9. Final join and column order ────────────────────────────────────────────
 cat("Building final output...\n")
 
 final <- all_rows %>%
   left_join(career_summary, by = "playerID") %>%
+  left_join(allstar_seasons, by = c("playerID", "season")) %>%
+  mutate(all_star = ifelse(is.na(all_star), 0L, all_star)) %>%
   select(
-    name,
+    playerID, name,
     birth_date, birth_city, birth_state, birth_country, foreign_born,
     bats, throws, height_in, weight_lbs, hall_of_fame,
     seasons_played, career_war, career_ops,
     career_g, career_ab, career_h, career_hr, career_rbi, career_bb,
-    season, age, multi_team, team, lg, row_type, primary_pos,
+    season, age, multi_team, team, lg, row_type, primary_pos, all_star,
     G, AB, PA, H, `2B`, `3B`, HR, R, RBI, BB, SO,
     BA, OBP, SLG, OPS, WAR
   ) %>%
@@ -529,6 +547,10 @@ cat("    foreign_born  :", bb$foreign_born,   "\n")
 cat("\n  WAR check (Barry Bonds 2004):\n")
 bb04 <- final %>% filter(name == "Barry Bonds", season == 2004)
 cat("    WAR:", bb04$WAR, "\n")
+cat("    all_star:", bb04$all_star, "\n")
+
+cat("\n  All-Star flag distribution:\n")
+print(table(final$all_star, useNA = "ifany"))
 
 cat("\n  Foreign born distribution:\n")
 print(table(final %>% distinct(name, foreign_born) %>% pull(foreign_born),
