@@ -122,9 +122,9 @@ def extract_subgraph(G, num_nodes=100):
 
     return subgraph
 
-print("\nRunning Girvan-Newman on 2000–2009 subgraph...")
+print("\nRunning Girvan-Newman on 2005-2009 subgraph...")
 
-decade_players = df[df["season"].between(2000, 2009)]["name"].unique()
+decade_players = df[df["season"].between(2005, 2009)]["name"].unique()
 subG = G.subgraph(decade_players).copy()
 
 if len(subG.nodes) > 500 or len(subG.edges) > 5000:
@@ -172,6 +172,23 @@ nx.draw_networkx_nodes(vis_G, vis_pos, node_color=node_colours,
                        node_size=200, alpha=0.9, ax=ax)
 nx.draw_networkx_edges(vis_G, vis_pos, alpha=0.2, width=0.8, ax=ax)
 nx.draw_networkx_labels(vis_G, vis_pos, font_size=6, ax=ax)
+
+# Add a legend for the communities (eras)
+legend_labels = []
+for comm_id, color in comm_colours.items():
+    # Get the era range for this community
+    comm_players = [n for n in vis_G.nodes() if partition[n] == comm_id]
+    comm_df = df[df["name"].isin(comm_players)]
+    era_start = comm_df["season"].min()
+    era_end = comm_df["season"].max()
+    legend_labels.append((f"Community {comm_id} ({era_start}–{era_end})", color))
+
+# Create legend handles
+from matplotlib.patches import Patch
+legend_handles = [Patch(facecolor=color, edgecolor="black", label=label)
+                  for label, color in legend_labels]
+
+ax.legend(handles=legend_handles, loc="best", fontsize=10, title="Eras by Community")
 
 ax.set_title("MLB Outfielder Co-Roster Communities (Louvain)\n"
              "Top 6 communities · 15 players each · 1968–2025",
