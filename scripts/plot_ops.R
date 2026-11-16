@@ -1,3 +1,4 @@
+library(ggplot2)
 
 ggplot(grouped, aes(x = age, y = median_ops)) +
   geom_smooth() +

@@ -30,8 +30,8 @@ library(tidyr)
 library(readr)
 
 START_YEAR <- 1968
-END_YEAR   <- 2025
-OUTPUT_CSV <- "mlb_1968_2025_with_bio.csv"
+END_YEAR   <- 2026
+OUTPUT_CSV <- "mlb_1968_2026_with_bio.csv"
 
 # ── 1. Load Lahman tables ─────────────────────────────────────────────────────
 cat("Loading Lahman tables...\n")
@@ -162,7 +162,7 @@ cat("Fetching WAR from Baseball Reference...\n")
 
 fetch_war_file <- function(url, label) {
   tryCatch({
-    raw <- readr::read_csv(url, show_col_types = FALSE)
+    raw <- readr::read_csv(url, na = c("", "NA", "NULL"), show_col_types = FALSE)
     raw %>%
       select(player_ID, year_ID, WAR) %>%
       rename(bbrefID = player_ID, season = year_ID) %>%
@@ -299,16 +299,6 @@ cat("Computing season stats...\n")
 # For seasons covered by Appearances, keep only non-pitcher player-seasons.
 # For seasons beyond Appearances coverage (2022+), keep all batting rows
 # since the universal DH rule makes pitcher batting essentially non-existent.
-batting_filtered <- batting %>%
-  left_join(nonpitch_keys %>% rename(yearID = yearID),
-            by = c("playerID", "yearID")) %>%
-  filter(
-    yearID > app_max_year |                              # beyond Appearances: keep all
-      playerID %in% nonpitch_keys$playerID[              # within Appearances: non-pitchers
-        nonpitch_keys$yearID == yearID                   # for that specific season
-      ]
-  )
-
 batting_covered   <- batting %>%
   filter(yearID <= app_max_year) %>%
   semi_join(nonpitch_keys, by = c("playerID", "yearID"))

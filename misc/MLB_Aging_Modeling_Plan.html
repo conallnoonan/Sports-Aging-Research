@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MLB Aging Modeling Plan</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@300;400;500;600&display=swap');
+
+  :root {
+    --dirt:       #C4955A;
+    --pine:       #1B3A2D;
+    --chalk:      #F5F2EB;
+    --ink:        #1A1A1A;
+    --leather:    #8B5E3C;
+    --grass:      #2D5A3D;
+    --scorecard:  #FDFAF3;
+    --rule:       #D4C9B0;
+    --muted:      #7A7060;
+    --accent:     #B8341B;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--chalk);
+    color: var(--ink);
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  /* ── HEADER ── */
+  header {
+    background: var(--pine);
+    padding: 64px 0 48px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  header::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 59px,
+      rgba(255,255,255,0.03) 59px,
+      rgba(255,255,255,0.03) 60px
+    );
+  }
+
+  .header-inner {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 40px;
+    position: relative;
+  }
+
+  .eyebrow {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--dirt);
+    margin-bottom: 20px;
+  }
+
+  header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(36px, 5vw, 58px);
+    font-weight: 900;
+    color: var(--chalk);
+    line-height: 1.1;
+    margin-bottom: 20px;
+  }
+
+  header h1 em {
+    color: var(--dirt);
+    font-style: normal;
+  }
+
+  .header-meta {
+    display: flex;
+    gap: 32px;
+    margin-top: 32px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+  }
+
+  .meta-item {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    color: rgba(245,242,235,0.5);
+    letter-spacing: 0.08em;
+  }
+
+  .meta-item span {
+    display: block;
+    color: var(--chalk);
+    font-size: 13px;
+    margin-top: 2px;
+  }
+
+  /* ── LAYOUT ── */
+  main {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 40px 80px;
+  }
+
+  /* ── SECTION ── */
+  .section {
+    margin-top: 64px;
+  }
+
+  .section-label {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--dirt);
+    margin-bottom: 12px;
+  }
+
+  .section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--pine);
+    margin-bottom: 18px;
+    padding-bottom: 14px;
+    border-bottom: 2px solid var(--rule);
+  }
+
+  .section h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    font-weight: 700;
+    color: var(--pine);
+    margin: 28px 0 10px;
+  }
+
+  p { margin-bottom: 14px; color: #2E2A22; }
+
+  /* ── CHALLENGE CARD ── */
+  .challenge-card {
+    background: var(--pine);
+    color: var(--chalk);
+    border-radius: 4px;
+    padding: 32px 36px;
+    margin: 28px 0;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .challenge-card::after {
+    content: '⚾';
+    position: absolute;
+    right: 24px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 72px;
+    opacity: 0.07;
+  }
+
+  .challenge-card p {
+    color: rgba(245,242,235,0.85);
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .challenge-card strong {
+    color: var(--dirt);
+  }
+
+  /* ── TENSION BAR ── */
+  .tension {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: 16px;
+    align-items: center;
+    margin: 24px 0;
+  }
+
+  .tension-item {
+    background: var(--scorecard);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    padding: 16px 20px;
+  }
+
+  .tension-item.bad { border-left: 3px solid var(--accent); }
+  .tension-item.good { border-left: 3px solid var(--grass); }
+
+  .tension-item .t-label {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+
+  .tension-item.bad .t-label { color: var(--accent); }
+  .tension-item.good .t-label { color: var(--grass); }
+
+  .tension-item p { margin: 0; font-size: 13px; color: var(--muted); }
+  .tension-vs { font-family: 'Playfair Display', serif; font-weight: 900; color: var(--rule); font-size: 22px; text-align: center; }
+
+  /* ── CODE BLOCK ── */
+  pre {
+    background: #141E18;
+    border-radius: 4px;
+    padding: 24px 28px;
+    overflow-x: auto;
+    margin: 20px 0;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12.5px;
+    line-height: 1.75;
+    border-left: 3px solid var(--dirt);
+  }
+
+  code { font-family: 'IBM Plex Mono', monospace; }
+
+  pre code { color: #D4CFBF; }
+
+  .cm  { color: #6A8A6A; }   /* comment  */
+  .kw  { color: #C4955A; }   /* keyword  */
+  .fn  { color: #7EB8A0; }   /* function */
+  .st  { color: #B8C98A; }   /* string   */
+  .nm  { color: #D4CFBF; }   /* normal   */
+  .op  { color: #8BA0A0; }   /* operator */
+
+  /* ── PREDICTOR TABLE ── */
+  .pred-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 20px 0;
+  }
+
+  .pred-card {
+    background: var(--scorecard);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    padding: 18px 20px;
+  }
+
+  .pred-card .pred-name {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    color: var(--pine);
+    font-weight: 500;
+    margin-bottom: 4px;
+  }
+
+  .pred-card .pred-type {
+    font-size: 10px;
+    font-family: 'IBM Plex Mono', monospace;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 2px 8px;
+    border-radius: 2px;
+    display: inline-block;
+    margin-bottom: 8px;
+  }
+
+  .type-fixed { background: rgba(29,58,45,0.1); color: var(--pine); }
+  .type-random { background: rgba(184,52,27,0.1); color: var(--accent); }
+  .type-interaction { background: rgba(196,149,90,0.15); color: var(--leather); }
+
+  .pred-card p { margin: 0; font-size: 12.5px; color: var(--muted); line-height: 1.5; }
+
+  /* ── SUMMARY TABLE ── */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 13px;
+  }
+
+  thead tr {
+    background: var(--pine);
+    color: var(--chalk);
+  }
+
+  thead th {
+    padding: 10px 16px;
+    text-align: left;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+
+  tbody tr { border-bottom: 1px solid var(--rule); }
+  tbody tr:nth-child(even) { background: var(--scorecard); }
+
+  tbody td {
+    padding: 10px 16px;
+    vertical-align: top;
+    color: #2E2A22;
+  }
+
+  tbody td:first-child {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    color: var(--grass);
+    white-space: nowrap;
+  }
+
+  /* ── CALLOUT ── */
+  .callout {
+    background: var(--scorecard);
+    border: 1px solid var(--rule);
+    border-left: 4px solid var(--dirt);
+    border-radius: 0 4px 4px 0;
+    padding: 18px 22px;
+    margin: 20px 0;
+  }
+
+  .callout .callout-label {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--dirt);
+    margin-bottom: 6px;
+  }
+
+  .callout p { margin: 0; font-size: 13.5px; }
+
+  /* ── STEPS ── */
+  .steps { margin: 20px 0; }
+
+  .step {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 18px;
+    align-items: flex-start;
+  }
+
+  .step-num {
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    background: var(--pine);
+    color: var(--dirt);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    font-weight: 500;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2px;
+  }
+
+  .step-body p { margin: 0; font-size: 13.5px; }
+  .step-body strong { color: var(--pine); }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--pine);
+    color: rgba(245,242,235,0.4);
+    text-align: center;
+    padding: 28px 40px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    margin-top: 80px;
+  }
+
+  hr {
+    border: none;
+    border-top: 1px solid var(--rule);
+    margin: 40px 0;
+  }
+
+  @media (max-width: 600px) {
+    main { padding: 0 20px 60px; }
+    .header-inner { padding: 0 20px; }
+    .pred-grid { grid-template-columns: 1fr; }
+    .tension { grid-template-columns: 1fr; }
+    .tension-vs { display: none; }
+    .header-meta { flex-wrap: wrap; gap: 16px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="eyebrow">Statistical Methodology · Baseball Research</div>
+    <h1>MLB Aging<br><em>Modeling Plan</em></h1>
+    <div class="header-meta">
+      <div class="meta-item">Coverage<span>1968 – 2025</span></div>
+      <div class="meta-item">Primary Language<span>R</span></div>
+      <div class="meta-item">Data Format<span>JSON / CSV</span></div>
+      <div class="meta-item">Framework<span>Mixed Effects (lme4)</span></div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ── SECTION 1: Core Challenge ── -->
+  <div class="section">
+    <div class="section-label">Section 01</div>
+    <h2>The Core Statistical Challenge</h2>
+
+    <div class="challenge-card">
+      <p>Your data has a <strong>nested / hierarchical structure</strong>: season observations nested within players, players nested within teams and countries of origin, and outcomes measured repeatedly over time. Standard OLS regression is inappropriate — observations from the same player are correlated, violating the independence assumption. Every method in this plan is chosen to address that structure explicitly.</p>
+    </div>
+
+    <p>The three nesting levels to keep in mind throughout:</p>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">L1</div>
+        <div class="step-body"><p><strong>Season observations</strong> — one row per player per year, carrying WAR, OPS, BA, RBI, and other performance metrics.</p></div>
+      </div>
+      <div class="step">
+        <div class="step-num">L2</div>
+        <div class="step-body"><p><strong>Players</strong> — biographical data, birthplace, career length, network connections. Each player contributes multiple seasons.</p></div>
+      </div>
+      <div class="step">
+        <div class="step-num">L3</div>
+        <div class="step-body"><p><strong>Teams / Cities</strong> — diaspora population, market size, organizational context. Shared by all players on a roster in a given year.</p></div>
+      </div>
+    </div>
+
+    <h3>The Overfitting Tension</h3>
+    <div class="tension">
+      <div class="tension-item bad">
+        <div class="t-label">Underfitting</div>
+        <p>Too few joinpoints or predictors. Misses real trend changes; produces biased estimates of aging and contextual effects.</p>
+      </div>
+      <div class="tension-vs">vs</div>
+      <div class="tension-item good">
+        <div class="t-label">Target Zone</div>
+        <p>Model complexity justified by data structure, epidemiological reasoning, and penalized model selection criteria (BIC, LRT).</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── SECTION 2: Primary Approach ── -->
+  <div class="section">
+    <div class="section-label">Section 02</div>
+    <h2>Primary Approach: Mixed Effects Models</h2>
+
+    <p>The <code>lme4</code> package is the primary modeling tool. A <strong>Linear Mixed Effects Model</strong> partitions variance into fixed effects (your substantive predictors) and random effects (player-level and team-level variance not explained by those predictors).</p>
+
+    <h3>Base Model</h3>
+    <pre><code><span class="cm"># Install and load required packages</span>
+<span class="fn">library</span>(<span class="st">lme4</span>)
+<span class="fn">library</span>(<span class="st">tidyverse</span>)
+<span class="fn">library</span>(<span class="st">jsonlite</span>)
+
+<span class="cm"># Load from JSON and flatten nested season arrays</span>
+raw <span class="op">&lt;-</span> <span class="fn">fromJSON</span>(<span class="st">"players.json"</span>, flatten <span class="op">=</span> <span class="kw">TRUE</span>)
+
+players_long <span class="op">&lt;-</span> raw <span class="op">|&gt;</span>
+  <span class="fn">unnest</span>(cols <span class="op">=</span> <span class="fn">c</span>(seasons)) <span class="op">|&gt;</span>        <span class="cm"># one row per player-season</span>
+  <span class="fn">mutate</span>(
+    age                <span class="op">=</span> season_year <span class="op">-</span> birth_year,
+    foreign_born       <span class="op">=</span> country_of_birth <span class="op">!=</span> <span class="st">"USA"</span>,
+    log_connections    <span class="op">=</span> <span class="fn">log1p</span>(network_connections),
+    diaspora_pop_log   <span class="op">=</span> <span class="fn">log1p</span>(diaspora_population)
+  )
+
+<span class="cm"># Base mixed model: season-level WAR</span>
+model_base <span class="op">&lt;-</span> <span class="fn">lmer</span>(WAR <span class="op">~</span>
+    age <span class="op">+</span> <span class="fn">I</span>(age<span class="op">^</span><span class="nm">2</span>) <span class="op">+</span>               <span class="cm"># quadratic aging curve</span>
+    foreign_born <span class="op">+</span>               <span class="cm"># binary: born outside USA</span>
+    log_connections <span class="op">+</span>            <span class="cm"># career network size (log-scaled)</span>
+    diaspora_pop_log <span class="op">+</span>           <span class="cm"># co-ethnic population in city</span>
+    <span class="fn">log</span>(career_length) <span class="op">+</span>          <span class="cm"># experience proxy</span>
+    (<span class="nm">1</span> <span class="op">|</span> player_id) <span class="op">+</span>             <span class="cm"># random intercept per player</span>
+    (<span class="nm">1</span> <span class="op">|</span> team_id),                 <span class="cm"># random intercept per team</span>
+  data <span class="op">=</span> players_long,
+  REML <span class="op">=</span> <span class="kw">TRUE</span>
+)
+
+<span class="fn">summary</span>(model_base)</code></pre>
+
+    <div class="callout">
+      <div class="callout-label">Why REML = TRUE?</div>
+      <p>Restricted Maximum Likelihood produces unbiased estimates of variance components (the random effects). Use <code>REML = FALSE</code> only when comparing models with different fixed effects via likelihood ratio test — then switch back to REML for the final model.</p>
+    </div>
+  </div>
+
+  <!-- ── SECTION 3: Aging Curve ── -->
+  <div class="section">
+    <div class="section-label">Section 03</div>
+    <h2>Modeling the Aging Curve</h2>
+
+    <p>Age is a confounder for nearly every effect you care about. A foreign-born player effect could be entirely an age or experience artifact if not controlled carefully. The baseball aging curve is nonlinear — performance peaks around age 27–28 and declines — so model age with a spline rather than a linear or simple quadratic term.</p>
+
+    <pre><code><span class="fn">library</span>(<span class="st">splines</span>)
+
+model_aging <span class="op">&lt;-</span> <span class="fn">lmer</span>(WAR <span class="op">~</span>
+    <span class="fn">ns</span>(age, df <span class="op">=</span> <span class="nm">4</span>) <span class="op">+</span>              <span class="cm"># natural cubic spline, 4 df</span>
+    foreign_born <span class="op">+</span>
+    log_connections <span class="op">+</span>
+    diaspora_pop_log <span class="op">+</span>
+    (<span class="nm">1</span> <span class="op">+</span> age <span class="op">|</span> player_id),           <span class="cm"># random slope: each player ages differently</span>
+  data <span class="op">=</span> players_long
+)
+</code></pre>
+
+    <div class="callout">
+      <div class="callout-label">Random Slope Interpretation</div>
+      <p>The <code>(1 + age | player_id)</code> term gives each player their own aging trajectory. Some players peak early, others late, and some sustain performance longer. This is empirically realistic and prevents the fixed age effect from being contaminated by between-player heterogeneity in career arc shape.</p>
+    </div>
+
+    <h3>Spline vs. Polynomial: Why the Spline Wins</h3>
+    <p>A quadratic term <code>I(age^2)</code> constrains the peak and decline to a symmetric parabola, which is biologically implausible — most players decline faster than they ascended. Natural cubic splines via <code>ns(age, df=4)</code> allow flexible, asymmetric curvature while remaining well-behaved at the tails of the age distribution.</p>
+  </div>
+
+  <!-- ── SECTION 4: Predictors ── -->
+  <div class="section">
+    <div class="section-label">Section 04</div>
+    <h2>Predictor Specifications</h2>
+
+    <div class="pred-grid">
+      <div class="pred-card">
+        <div class="pred-name">foreign_born</div>
+        <div class="pred-type type-fixed">Fixed · Between-Player</div>
+        <p>Binary (US vs. non-US birthplace). Time-stable, so its effect is estimated between players. Consider decomposing into <code>region_of_origin</code> for more granularity.</p>
+      </div>
+      <div class="pred-card">
+        <div class="pred-name">network_connections</div>
+        <div class="pred-type type-fixed">Fixed · Log-Transformed</div>
+        <p>Likely right-skewed and grows mechanically with career length. Log-transform and residualize against <code>career_length</code> to isolate the network effect.</p>
+      </div>
+      <div class="pred-card">
+        <div class="pred-name">diaspora_population</div>
+        <div class="pred-type type-interaction">Level-3 · Cross-Level</div>
+        <p>City-level variable, same for all players on a team in a given year. Use as a cross-level interaction with <code>foreign_born</code> — does a larger co-ethnic community moderate immigrant player performance?</p>
+      </div>
+      <div class="pred-card">
+        <div class="pred-name">player_id / team_id</div>
+        <div class="pred-type type-random">Random Effects</div>
+        <p>Absorb stable unobserved between-player differences (innate talent) and team-level organizational factors not captured by other predictors.</p>
+      </div>
+    </div>
+
+    <h3>Handling Network Connections</h3>
+    <pre><code><span class="cm"># Residualize connections against career length</span>
+players_long <span class="op">&lt;-</span> players_long <span class="op">|&gt;</span>
+  <span class="fn">mutate</span>(
+    log_connections <span class="op">=</span> <span class="fn">log1p</span>(network_connections),
+    connections_resid <span class="op">=</span> <span class="fn">residuals</span>(
+      <span class="fn">lm</span>(log_connections <span class="op">~</span> career_length, data <span class="op">=</span> players_long)
+    )
+  )</code></pre>
+
+    <h3>Cross-Level Interaction: Diaspora × Foreign-Born</h3>
+    <pre><code>model_crosslevel <span class="op">&lt;-</span> <span class="fn">lmer</span>(WAR <span class="op">~</span>
+    <span class="fn">ns</span>(age, df <span class="op">=</span> <span class="nm">4</span>) <span class="op">+</span>
+    foreign_born <span class="op">*</span> diaspora_pop_log <span class="op">+</span>   <span class="cm"># cross-level interaction</span>
+    connections_resid <span class="op">+</span>
+    (<span class="nm">1</span> <span class="op">+</span> age <span class="op">|</span> player_id) <span class="op">+</span>
+    (<span class="nm">1</span> <span class="op">|</span> team_id),
+  data <span class="op">=</span> players_long
+)</code></pre>
+
+    <h3>Granular Origin Decomposition</h3>
+    <pre><code>model_origin <span class="op">&lt;-</span> <span class="fn">lmer</span>(WAR <span class="op">~</span>
+    <span class="fn">ns</span>(age, df <span class="op">=</span> <span class="nm">4</span>) <span class="op">+</span>
+    region_of_origin <span class="op">+</span>                  <span class="cm"># Latin America, Asia, etc.</span>
+    years_in_us_minors <span class="op">+</span>               <span class="cm"># acculturation proxy</span>
+    diaspora_pop_log <span class="op">+</span>
+    connections_resid <span class="op">+</span>
+    (<span class="nm">1</span> <span class="op">+</span> age <span class="op">|</span> player_id) <span class="op">+</span>
+    (<span class="nm">1</span> <span class="op">|</span> team_id),
+  data <span class="op">=</span> players_long
+)</code></pre>
+  </div>
+
+  <!-- ── SECTION 5: Model Selection ── -->
+  <div class="section">
+    <div class="section-label">Section 05</div>
+    <h2>Model Comparison &amp; Selection</h2>
+
+    <p>Build models incrementally and compare using likelihood ratio tests and information criteria. BIC imposes a heavier per-parameter penalty than AIC (since log(n) &gt; 2 for any n &gt; 7) and is the preferred criterion when overfitting is a concern.</p>
+
+    <pre><code><span class="fn">library</span>(<span class="st">lmerTest</span>)  <span class="cm"># adds p-values via Satterthwaite df approximation</span>
+
+<span class="cm"># Build up incrementally</span>
+m0 <span class="op">&lt;-</span> <span class="fn">lmer</span>(WAR <span class="op">~</span> <span class="fn">ns</span>(age, df<span class="op">=</span><span class="nm">4</span>) <span class="op">+</span> (<span class="nm">1</span> <span class="op">+</span> age <span class="op">|</span> player_id),
+         data <span class="op">=</span> players_long, REML <span class="op">=</span> <span class="kw">FALSE</span>)
+
+m1 <span class="op">&lt;-</span> <span class="fn">lmer</span>(WAR <span class="op">~</span> <span class="fn">ns</span>(age, df<span class="op">=</span><span class="nm">4</span>) <span class="op">+</span> foreign_born <span class="op">+</span>
+         (<span class="nm">1</span> <span class="op">+</span> age <span class="op">|</span> player_id),
+         data <span class="op">=</span> players_long, REML <span class="op">=</span> <span class="kw">FALSE</span>)
+
+m2 <span class="op">&lt;-</span> <span class="fn">lmer</span>(WAR <span class="op">~</span> <span class="fn">ns</span>(age, df<span class="op">=</span><span class="nm">4</span>) <span class="op">+</span> foreign_born <span class="op">+</span>
+         connections_resid <span class="op">+</span>
+         (<span class="nm">1</span> <span class="op">+</span> age <span class="op">|</span> player_id),
+         data <span class="op">=</span> players_long, REML <span class="op">=</span> <span class="kw">FALSE</span>)
+
+m3 <span class="op">&lt;-</span> <span class="fn">lmer</span>(WAR <span class="op">~</span> <span class="fn">ns</span>(age, df<span class="op">=</span><span class="nm">4</span>) <span class="op">+</span> foreign_born <span class="op">*</span> diaspora_pop_log <span class="op">+</span>
+         connections_resid <span class="op">+</span>
+         (<span class="nm">1</span> <span class="op">+</span> age <span class="op">|</span> player_id) <span class="op">+</span> (<span class="nm">1</span> <span class="op">|</span> team_id),
+         data <span class="op">=</span> players_long, REML <span class="op">=</span> <span class="kw">FALSE</span>)
+
+<span class="cm"># Sequential likelihood ratio tests</span>
+<span class="fn">anova</span>(m0, m1, m2, m3)
+<span class="fn">AIC</span>(m0, m1, m2, m3)
+<span class="fn">BIC</span>(m0, m1, m2, m3)
+</code></pre>
+
+    <div class="callout">
+      <div class="callout-label">REML = FALSE for LRT Comparisons</div>
+      <p>Likelihood ratio tests require ML estimation (<code>REML = FALSE</code>) when comparing models with <em>different fixed effects</em>. Switch back to <code>REML = TRUE</code> for the final selected model's parameter estimates and standard errors.</p>
+    </div>
+  </div>
+
+  <!-- ── SECTION 6: Non-Continuous Outcomes ── -->
+  <div class="section">
+    <div class="section-label">Section 06</div>
+    <h2>Non-Continuous Outcomes</h2>
+
+    <p>WAR and OPS are continuous — linear mixed models work well. For binary or count outcomes, switch to <code>glmer()</code> with the appropriate family.</p>
+
+    <pre><code><span class="cm"># Binary outcome: All-Star selection, injury indicator</span>
+<span class="fn">glmer</span>(allstar <span class="op">~</span>
+    <span class="fn">ns</span>(age, df<span class="op">=</span><span class="nm">4</span>) <span class="op">+</span> foreign_born <span class="op">+</span> connections_resid <span class="op">+</span>
+    (<span class="nm">1</span> <span class="op">|</span> player_id),
+  family <span class="op">=</span> <span class="fn">binomial</span>,
+  data <span class="op">=</span> players_long
+)
+
+<span class="cm"># Count outcome: games played, plate appearances</span>
+<span class="fn">glmer</span>(games_played <span class="op">~</span>
+    <span class="fn">ns</span>(age, df<span class="op">=</span><span class="nm">4</span>) <span class="op">+</span> foreign_born <span class="op">+</span>
+    (<span class="nm">1</span> <span class="op">|</span> player_id),
+  family <span class="op">=</span> <span class="fn">poisson</span>,
+  data <span class="op">=</span> players_long
+)
+</code></pre>
+  </div>
+
+  <!-- ── SECTION 7: Unit of Analysis ── -->
+  <div class="section">
+    <div class="section-label">Section 07</div>
+    <h2>Critical Decision: Unit of Analysis</h2>
+
+    <p>The most important methodological choice before fitting any model is clarifying what question you are actually asking. These two framings require different modeling strategies even with identical data.</p>
+
+    <div class="tension">
+      <div class="tension-item bad">
+        <div class="t-label">Between-Player</div>
+        <p>"Do foreign-born players have higher WAR on average than domestic players?" — answered by comparing player career means; random intercepts absorb within-player variance.</p>
+      </div>
+      <div class="tension-vs">or</div>
+      <div class="tension-item good">
+        <div class="t-label">Within-Player</div>
+        <p>"Does a player perform better in seasons when their network connections are larger?" — requires fixed effects (within-player) estimation, treating each player as their own control.</p>
+      </div>
+    </div>
+
+    <p>For within-player causal questions, consider a <strong>fixed effects panel model</strong> via the <code>plm</code> package, which differences out all stable between-player heterogeneity entirely:</p>
+
+    <pre><code><span class="fn">library</span>(<span class="st">plm</span>)
+
+panel_data <span class="op">&lt;-</span> <span class="fn">pdata.frame</span>(players_long,
+                           index <span class="op">=</span> <span class="fn">c</span>(<span class="st">"player_id"</span>, <span class="st">"season_year"</span>))
+
+fe_model <span class="op">&lt;-</span> <span class="fn">plm</span>(WAR <span class="op">~</span>
+    age <span class="op">+</span> connections_resid <span class="op">+</span> diaspora_pop_log,
+  data   <span class="op">=</span> panel_data,
+  model  <span class="op">=</span> <span class="st">"within"</span>    <span class="cm"># player fixed effects</span>
+)
+
+<span class="fn">summary</span>(fe_model)
+</code></pre>
+
+    <div class="callout">
+      <div class="callout-label">Trade-off</div>
+      <p>Fixed effects panel models eliminate all time-stable predictors including <code>foreign_born</code> (which doesn't change within a career). Use mixed effects (<code>lmer</code>) when you want to estimate both stable and time-varying predictors. Use fixed effects (<code>plm</code>) when you want the cleanest within-player causal estimate for time-varying predictors like network connections or diaspora population (which changes as a player moves teams).</p>
+    </div>
+  </div>
+
+  <!-- ── SECTION 8: Stack Summary ── -->
+  <div class="section">
+    <div class="section-label">Section 08</div>
+    <h2>Recommended Tool Stack</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Goal</th>
+          <th>Package / Function</th>
+          <th>Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Primary modeling</td>
+          <td>lme4::lmer()</td>
+          <td>Mixed effects; handles all nesting levels</td>
+        </tr>
+        <tr>
+          <td>P-values for fixed effects</td>
+          <td>lmerTest</td>
+          <td>Satterthwaite df approximation</td>
+        </tr>
+        <tr>
+          <td>Nonlinear aging curve</td>
+          <td>splines::ns()</td>
+          <td>Natural cubic spline; prefer over polynomial</td>
+        </tr>
+        <tr>
+          <td>Binary / count outcomes</td>
+          <td>lme4::glmer()</td>
+          <td>family = binomial or poisson</td>
+        </tr>
+        <tr>
+          <td>Within-player panel models</td>
+          <td>plm::plm()</td>
+          <td>model = "within" for fixed effects</td>
+        </tr>
+        <tr>
+          <td>Model comparison</td>
+          <td>anova(), AIC(), BIC()</td>
+          <td>Use REML=FALSE for LRT between fixed-effect specs</td>
+        </tr>
+        <tr>
+          <td>JSON ingestion</td>
+          <td>jsonlite::fromJSON()</td>
+          <td>flatten=TRUE; unnest() for season arrays</td>
+        </tr>
+        <tr>
+          <td>Data wrangling</td>
+          <td>tidyverse</td>
+          <td>mutate(), unnest(), residuals()</td>
+        </tr>
+        <tr>
+          <td>Random effects visualization</td>
+          <td>sjPlot::plot_model()</td>
+          <td>type="re" for forest plots of random effects</td>
+        </tr>
+        <tr>
+          <td>Aging curve visualization</td>
+          <td>ggplot2 + ggeffects</td>
+          <td>ggpredict() for marginal effect plots</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</main>
+
+<footer>
+  MLB Aging Modeling Plan &nbsp;·&nbsp; Generated with Claude &nbsp;·&nbsp; Data Coverage 1968–2025
+</footer>
+
+</body>
+</html>

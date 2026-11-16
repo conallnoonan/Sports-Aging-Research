@@ -68,7 +68,7 @@ team_crosswalk <- tribble(
   "OAK",   "Oakland",       "US",     "San Francisco-Oakland",    1998,        2024,
   "SFN",   "San Francisco", "US",     "San Francisco-Oakland",    1998,        NA,
   "SEA",   "Seattle",       "US",     "Seattle-Tacoma",           1998,        NA,
-  "TEX",   "Texas",         "US",     "Dallas-Fort Worth",        1998,        NA,
+  "TEX",   "Arlington",     "US",     "Dallas-Fort Worth",        1998,        NA,
   "ATL",   "Atlanta",       "US",     "Atlanta-Sandy Springs",    1998,        NA,
   "MIA",   "Miami",         "US",     "Miami-Fort Lauderdale",    2012,        NA,
   "FLO",   "Miami",         "US",     "Miami-Fort Lauderdale",    1998,        2011,
@@ -95,19 +95,30 @@ us_patterns <- team_crosswalk %>%
   distinct(metro_pattern) %>%
   pull(metro_pattern)
 
-# The OMB revised CBSA delineations in Feb 2013 based on 2010 Census
-# results, and the Census Bureau applied the new names starting with
-# the 2013 5-year ACS vintage. ACS releases for years 2009-2012 still
-# use the OLD names below for these four metros. Everything else in
-# the crosswalk above only matches on the first two words of the CBSA
-# name, which happen to be stable across the 2013 (and 2018) renames --
-# these four are the exceptions where the first word pair itself changed.
+# The OMB revised CBSA delineations in Feb 2013 (based on 2010 Census
+# results) and again in July 2023 (based on the 2020 Census), and the
+# Census Bureau applied the new names starting with the corresponding
+# ACS vintages. Everything else in the crosswalk above only matches on
+# the first two words of the CBSA name, which happen to be stable across
+# most renames (which just change or drop a later principal city) --
+# the variants below are the exceptions where the matched portion of the
+# name itself changed across one of these revisions.
 legacy_metro_patterns <- tribble(
   ~metro_pattern,          ~name_variant,
   "New York-Newark",       "New York-Northern New Jersey-Long Island",
   "Chicago-Naperville",    "Chicago-Joliet-Naperville",
   "Baltimore-Columbia",    "Baltimore-Towson",
-  "Houston-The Woodlands", "Houston-Sugar Land-Baytown"
+  "Houston-The Woodlands", "Houston-Sugar Land-Baytown",
+  # July 2023 OMB delineation update (based on the 2020 Census) renamed
+  # several more metros -- these are the post-2023 names:
+  "Houston-The Woodlands", "Houston-Pasadena-The Woodlands",
+  "Cleveland-Elyria",      "Cleveland, OH",
+  # San Diego's canonical pattern above ("San Diego-Chula Vista") only
+  # applies from 2019 onward; before that it was "San Diego-Carlsbad"
+  # (2012-2018) or "San Diego-Carlsbad-San Marcos" (through 2011) --
+  # this single variant covers both, since "San Diego-Carlsbad" is a
+  # substring of the older name too.
+  "San Diego-Chula Vista", "San Diego-Carlsbad"
 )
 
 metro_name_variants <- bind_rows(
@@ -143,12 +154,13 @@ us_metro_pop <- map_dfr(YEARS, fetch_acs_year) %>%
 # ------------------------------------------------------------
 # Table 17-10-0148-01: Population estimates, July 1, by census
 # metropolitan area and census agglomeration (2021 boundaries).
+# This series runs annually back well before 1998, so no interpolation
+# is needed on the Canadian side.
 
 # Using EXACT GEO string matches here rather than a substring/regex match,
 # now that we know the real format from inspecting `distinct(ca_raw, GEO)`:
 # StatCan labels these as "<City> (CMA), <Province>" -- e.g.
-# "Toronto (CMA), Ontario" -- not the "<City>, <Province>" format I'd
-# assumed earlier.
+# "Toronto (CMA), Ontario".
 ca_geo_lookup <- tribble(
   ~metro_pattern, ~geo_name,
   "Toronto",      "Toronto (CMA), Ontario"
@@ -227,9 +239,9 @@ team_year_pop <- team_year_pop %>%
   arrange(year, .by_group = TRUE) %>%
   mutate(
     metro_population_lag3avg = (
-      lag(metro_population, 1) +
-        lag(metro_population, 2) +
-        lag(metro_population, 3)
+      dplyr::lag(metro_population, 1) +
+        dplyr::lag(metro_population, 2) +
+        dplyr::lag(metro_population, 3)
     ) / 3
   ) %>%
   ungroup()

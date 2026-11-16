@@ -1,0 +1,307 @@
+---
+title: "SVM Notes"
+author: "Conall Noonan"
+date: 'r Sys.Date()'
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## SVM Notes
+
+### Intro
+
+- main objective of SVM: find the optimal hyperplane which linearly separates the data points in two component by maximizing the margin
+
+### Linear Algebra Refresher
+
+- vector: the mathematical quantity with both magnitude and direction
+
+- points in 2D plane can be represented as a vector between origin and the point
+
+- length of vectors(norms): how far a vector is from origin
+
+  - Length of vector $x(x_1, x_2, x_3)$ is calculated as:
+
+    $||x|| = \sqrt{x_1^2 + x_2^2 + x_3^2}$
+
+- direction of vectors:
+
+  - direction of vector $x(x_1, x_2, x_3)$ is calculated as:
+
+    ${\dfrac{x_1}{||x||}, \dfrac{x_2}{||x||}, \dfrac{x_3}{||x||}}$
+
+- dot product: dot product between two vectors is a scalar quantity, tells how vectors are related
+
+- Two vectors u and v, dot product is calculated as:
+
+  $\vec{u} \cdot \vec{v} = |u \parallel v\cos(\theta)$
+
+  $= x_1 \times x_2 + y_1 \times y_2$
+
+- hyper-plane: the plane that linearly divides the n-dimensional data points in two components.
+
+  - in case of 2D the hyper-plane is a line, in case of 3D it is a plane
+
+  - also called an n-dimensional line
+
+- if the data points are not linearly separable add an extra dimension to the data points to make them separable
+
+- use $Z = X^2 + Y^2$ $\rightarrow$ Kernel Trick
+
+- the optimal hyper-plane is the one that divides the data points best
+
+- if suboptimal hyper-plane is chosen if an unseen instance is in the training data, test error will shoot up
+
+### How to choose the Optimal Hyperplane
+
+- Margin and Support Vectors: the distance between the hyperplane and the optimal hyperplane is the margin, or an area with no data points(mostly)
+
+- if the optimal hyperplane is close to data points the margin is small, will perform well on training data, but will not on unseen data
+
+- goal is to maximize the margin for performance on unseen data
+
+- **In SVM goal is to choose optimal hyperplane to maximize margin**
+
+### Mathematical Interpretation of Optimal Hyperplane
+
+- we have *l* training examples where each example *x* are of *D* dimension and each have labels of either $y = +1 \space \text{or} \space y = -1$ class, and the examples are linearly separable
+
+- Our training data is then in form:
+
+  $\{x_i, y_i \} \space \text{where} \space i = 1 \dots L, y_i \in \{-1, 1\} , x \in \mathbb{R}^D$
+
+- We consider *D*=2 to keep the explanation simple and the data points linearly separable
+
+- Support vectors are closest to the optimal hyperplane and the aim of the SVM is to orient the hyperplane as far as possible from the closest member of both classes
+
+- SVM can be formatted as:
+
+  $w.x_i + b \geq 1 \space \text{for} \space y_i=+1$
+
+  $w.x_i + b \leq -1 \space \text{for} \space y_i=-1$
+
+  *combining the two equations gives us:*
+
+  $y_i(w.x_i+b)-1\geq0 \space \text{for} \space y_i=+1, -1$
+
+- We have two hyperplanes *H1* and *H2* passing through the support vectors of *+1* and *-1* classes so:
+
+$w.x+b =-1:H1$
+
+$w.x+b=1:H2$
+
+- and the distance between hyperplane *H1* and origin is $(-1-b)/ |w|$ and the distance between hyperplane *H2* and origin is $(1-b)/|w|$
+
+- This means the margin can be given as:
+
+  $M = (1-b)/|w|-(-1-b)/|w|$
+
+  $M = 2/|w|$
+
+- where $M$ is twice the margin
+
+- margin can be written as $1/|w|$
+
+- SVM objective, simply put, is maximizing the term $1 / |w|$
+
+- or:
+
+  $\text{max} \dfrac{1}{\parallel w \parallel}$
+
+  *which can be written as l2 optimization are often more stable than l1 optimization so again the above equation can be written as*
+
+  $\text{min} \dfrac{\parallel w \parallel ^2}{2} \text{such that} \space y_i(w_.x_i+b)-1\geq0 \space \text{for} \space i = 1 \dots l$
+
+### Basic Optimization Algorithm Terms
+
+**Unconstrained Optimization**
+
+Example:
+
+$\text{Find critical points of }f(x, y), \text{if }f(x, y) = x^2+ y2$
+
+$\text{Sol: } \partial f / \partial x = 2x = 0$
+
+$x = y=0$
+
+$\text{so, minimum value of f is at }(0, 0)$
+
+- Same function as finding maxima and minima in calculus
+
+- Difference this time is we are calculating for multivariate variables
+
+### Constrained Optimization
+
+Example:
+
+$\text{Consider same example as above, but with constraints x+ y =3,}$
+
+$\text{so in this type of situation, lagrange's multiplier come out as rescue and helps to find the extremum by formulating the above problem as}$
+
+$\text{Find minimum value of y, if }f(x, y) = x^2+y^2 \text{such that } x+y-3=0$
+
+$\text{Sol: }1 = x^2 + y^2- \lambda(x+ y -3)$
+
+$\partial l/ \partial x = 2x - \lambda=0$
+
+$\partial l / \partial y = 2y - \lambda = 0$
+
+$\partial l / \partial \lambda = x + y -3 = 0$
+
+$\text{so solving x = y = 3/2 and } \lambda = 3$
+
+- Essentially we calculate the maxima and minima of a function by taking into consideration the given constraints on the variables
+
+### Optimization
+
+- SVM learning algorithm pseudo code(assume x is data point, and y are its corresponding labels)
+
+$\text{layman term SVM optimization can be written as: }$
+
+$\text{if }y_i(w.x_i+b) -1 =0:$
+
+$then (x_i, y_i) \text{ are support vectors}$
+
+$\text{then save the parameters w, b}$
+
+$\text{else if }y_i(w.x_i + b) - 1 > 0:$
+
+$\text{then save parameters w, b}$
+
+$\text{else if }y_i(w.x_i + b) - 1 < 0:$
+
+$\text{then update the parameters w, b}$
+
+- How do we Update w and b? Gradient Descent?
+
+- Nope
+
+- because the problem of SVM optimization is one of constrained optimization, we use dual optimization algorithm to solve the problem
+
+- because it is constrained optimization, we use Lagrange multipliers to solve
+
+- Break the formula into 3 parts:
+
+1.  formulate SVM optimization mathematically
+
+2.  find gradient with respect to learning parameters
+
+3.  find the value of parameters that minimize $\parallel w \parallel$
+
+$\text{min } \parallel w \parallel^2 \text{such that }y_i(w.x_i+b) - 1 \geq 0 \text{ for} i = 1..l$
+
+$\text{minimizing } \parallel w \parallel^2 \text{ is equivalent to minimizing } \dfrac{\parallel w \parallel^2}{2}$
+
+$l = \text{min}\dfrac{\parallel w \parallel}{2} \text{such that }y_i(w.x_i+b) - 1 \geq 0 \text{ for } i = 1..l$
+
+- The above problem is the primal optimization problem
+
+- Lagrange method is required to convert the constrained optimization problem into an unconstrained optimization problem
+
+- The goal of the above equation is to get the optimal values of $w$ and $b$
+
+$\text{so using lagrange multipliers }\lambda \text{ we can write,}$
+
+$l = \dfrac{\parallel w \parallel^2}{2} - \overset{l}{\underset{i=1}{\sum}} \lambda_i(y_i(x.x_i+b) -1)$
+
+$l = \dfrac{\parallel w \parallel^2}{2} - \overset{1}{\underset{i=1}{\sum}} \lambda_i(y_i(w.x_i+b))- \overset{1}{\underset{i=1}{\sum}} \lambda_i$
+
+$\partial l/ \partial w=w - \overset{1}{\underset{i=1}{\sum}} \lambda_i.y_i.x_i=0$
+
+$\partial l/ \partial \lambda = \overset{1}{\underset{i=1}{\sum}}y_i(w.x_i+b)-1=0$
+
+$\partial l/ \partial b = \overset{1}{\underset{i=1}{\sum}} \lambda_i.y_i = 0$
+
+- simple task of finding minima with respect to variable ($\lambda$)
+
+$\overset{1}{\underset{i=1}{\sum}} \lambda_i.y_i=0$
+
+$w = \overset{1}{\underset{i=1}{\sum}}\lambda_i.y_i.x_i$
+
+- from above formula we are only able to find the optimal value of $w$ and that is dependent on $\lambda$ so we need to find the optimal value of $\lambda$ too
+
+- finding optimal value of $b$ is dependent on both $w$ and $\lambda$
+
+- How do we find value of $\lambda$?
+
+- the above formula is an optimization problem itself, but not one that is helpful to find the optimal value -- it is a primal optimization problem
+
+- if primal optimization doesn't result in a solution, we switch to dual optimization(guaranteed solution), conveniently this switches to maximizing the loss function
+
+- Again we divide the problem into three parts
+
+  - 
+
+    1.  Problem formulation and substitution value from primal optimization
+
+  - 
+
+    2.  Simplify the loss function equation after substitution
+
+  - 
+
+    3.  Final optimization formula to get the value of $\lambda$
+
+$l_d = \dfrac{\parallel w \parallel^2}{2} - \overset{l}{\underset{i=1}{\sum}} \lambda_i(y_i(w.x_i+b))+ \overset{l}{\underset{i=1}{\sum}} \lambda_i$
+
+$\text{substituting the value of } w = \overset{l}{\underset{i=1}{\sum}} \lambda_i.y_i.x_i \text{ into the above equation}$
+
+$l_d = \dfrac{\overset{l}{\underset{i=1}{\sum}} \parallel \lambda_i.y_i.x_i \parallel^2}{2} - \overset{l}{\underset{j=1}{\sum}} \overset{l}{\underset{i=1}{\sum}} \lambda_jy_j(\parallel \lambda_i . y_i . x_i \parallel.x_j+b) + \overset{l}{\underset{i=1}{\sum}} \lambda_i$
+
+**Part 1: Formulation from Primal and Substitution**
+
+- The equation above is a dual optimization problem
+
+$l_d = \dfrac{\overset{l}{\underset{i=1}{\sum}}(\lambda_i.y_i.x_i)^T.(\lambda_i.y_i.x_i)}{2}-\overset{l}{\underset{j=1}{\sum}}\overset{l}{\underset{i=1}{\sum}}\lambda_j\lambda_iy_jy_ix_jx_i+ \overset{l}{\underset{j=1}{\sum}}\overset{l}{\underset{i=1}{\sum}}\lambda_jy_j-\overset{l}{\underset{i=1}{\sum}}\lambda_i$
+
+$\text{since constraint is } \lambda \geq 0, \overset{l}{\underset{i=1}{\sum}}\lambda_i.y_i = 0 \text{ , so 3rd term becomes zero, it can be written as:}$
+
+$l_d = \overset{l}{\underset{i=1}{\sum}} \lambda_i - \dfrac{\overset{l}{\underset{i.j=1}{\sum}}\lambda_j\lambda_iy_jy_ix_ix_j}{2}$
+
+
+**Part 2: Simplification**
+
+- Simplified equation of the above dual optimization problem
+
+$\text{where }K(i, j) = y_jy_ix_ix_j \text{ , so in vector form }K = y^Ty.x^Tx \text{ , so:}$
+
+$\max l_d = \overset{l}{\underset{i=1}{\sum}} \lambda_i - \dfrac{\lambda^T \lambda K}{2}$
+
+- This is the final optimization problem to find the maximum value of $\lambda$ 
+
+- Added one term, $K$ which is the dot product of input variable $x$
+
+- This maximization operation can be solved with SMO(sequential minimization optimization) algorithms
+
+- Once we get the value of $\lambda$, we can we get w from the equation below:
+
+$w = \overset{l}{\underset{i=1}{\sum}} \lambda_i.y_i.x_i$
+
+- using value of $w, \lambda$ we find $b$ by:
+
+$\text{any support vector }x_s\text{ will have the following form:}$
+
+$y_s(w.x_s+b)-1 = 0$
+
+$\text{substituting the va;ue of W, }$
+
+$y_s({\underset{m \in s}{\sum}}\lambda_my_mx_m.x_s+b)-1 = 0$
+
+$\text{where s denotes the indices of support vectors, multiply both sides by } y_s:$
+
+$y_sy_s({\underset{m \in s}{\sum}}\lambda_my_mx_m.x_s+b) = y_s$
+
+$\text{Since }y_sy_s=1,$
+
+${\underset{m \in s}{\sum}}\lambda_my_mx_m.x_S$
+
+$\text{Instead of using arbitrary support vector, use the average of all support vectors,}$
+
+$b = \dfrac{{\underset{s \in S}{\sum}}(y_s - {\underset{m \in S}{\sum}}\lambda_my_mx_m.x_s)}{N_s}$
+
+- As we now have values for both $w$ and $b$, the optimal hyperplane that seperates the data points can be written as,
+
+$w.x + b = 0$
