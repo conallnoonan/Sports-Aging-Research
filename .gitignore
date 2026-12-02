@@ -1,0 +1,31 @@
+# ── Secrets / API keys ───────────────────────────────────────────────
+scripts/can_census_key.R
+**/CensusAPIKey.R
+*_key.R
+.Renviron
+.env
+
+# ── Local-only folders and files ─────────────────────────────────────
+biodata.zip
+misc/
+misc_notes/
+data/biodata/
+data/_recovered_from_git_history/
+
+# ── R ────────────────────────────────────────────────────────────────
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# ── Python / Jupyter ─────────────────────────────────────────────────
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# ── OS / editor ──────────────────────────────────────────────────────
+.DS_Store
+.vscode/
+.idea/
